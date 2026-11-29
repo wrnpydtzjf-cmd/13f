@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-28T20:55:38Z",
-  "dateFrom": "20251128",
-  "dateTo": "20261128",
+  "updatedAt": "2026-11-29T05:36:52Z",
+  "dateFrom": "20251129",
+  "dateTo": "20261129",
   "count": 72,
   "companies": [
     {
@@ -2693,7 +2693,8 @@
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无独立市值和上市后价格数据，暂不构成可判断的格林布拉特信号。",
         "en": "The spinoff is still in progress — no independent market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals."
-      }
+      },
+      "parentMarketCap": 8.0
     },
     {
       "ticker": "NFLX",
@@ -2943,7 +2944,7 @@
       "cik": "773840",
       "aiSummary": "霍尼韦尔推进纯分拆，签署协议并完成交割，子公司将独立运营上市。",
       "parentMarketCap": 728.3,
-      "marketCap": 500.4,
+      "marketCap": 531.3,
       "nameCN": "霍尼韦尔",
       "spinoffPricePerf": [
         {
@@ -2956,12 +2957,12 @@
           "spinoffPriceAtSpin": 219.66,
           "spinoffPriceNow": 167.6,
           "spinoffChangePct": -23.7,
-          "updatedAt": "2026-11-28"
+          "updatedAt": "2026-11-29"
         }
       ],
       "greenblattNote": {
-        "zh": "分拆标的市值约为母公司的68.7%，规模不算典型的'机构抛售'目标，上市后表现为-23.7%。",
-        "en": "At roughly 68.7% of parent market cap, this isn't the classic small-orphan target for institutional dumping. Post-listing performance is -23.7%."
+        "zh": "分拆标的市值约为母公司的73.0%，规模不算典型的'机构抛售'目标，上市后表现为-23.7%。",
+        "en": "At roughly 73.0% of parent market cap, this isn't the classic small-orphan target for institutional dumping. Post-listing performance is -23.7%."
       }
     },
     {

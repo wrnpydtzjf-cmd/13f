@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:43:37.935851Z",
+  "updated": "2026-11-29T05:25:22.592536Z",
   "quotes": {
     "HCC": {
       "c": 85.21,
@@ -100,6 +100,13 @@
     }
   },
   "exitPerf": {
+    "GS": {
+      "entryQuarter": "2013 Q2",
+      "entryPrice": 151.25,
+      "exitQuarter": "2014 Q2",
+      "exitPrice": 127.4,
+      "changePct": -15.8
+    },
     "GOOG": {
       "entryQuarter": "2015 Q4",
       "entryPrice": 758.87,
@@ -113,13 +120,6 @@
       "exitQuarter": "2016 Q3",
       "exitPrice": 146.28,
       "changePct": 11.3
-    },
-    "GS": {
-      "entryQuarter": "2013 Q2",
-      "entryPrice": 151.25,
-      "exitQuarter": "2014 Q2",
-      "exitPrice": 127.4,
-      "changePct": -15.8
     },
     "C": {
       "entryQuarter": "2013 Q2",
