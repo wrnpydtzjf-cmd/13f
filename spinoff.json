@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T05:35:42Z",
+  "updatedAt": "2026-11-29T21:19:05Z",
   "dateFrom": "20251129",
   "dateTo": "20261129",
   "count": 41,
@@ -1786,7 +1786,6 @@
       "_status": "announced",
       "marketCap": null,
       "parentMarketCap": 27.7,
-      "lastUpdated": "2026-11-29T05:37:34Z",
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
         "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
