@@ -1,56 +1,9 @@
 {
-  "updatedAt": "2026-11-30T06:09:14Z",
-  "dateFrom": "20251130",
-  "dateTo": "20261130",
-  "count": 72,
+  "updatedAt": "2026-12-01T03:42:32Z",
+  "dateFrom": "20251201",
+  "dateTo": "20261201",
+  "count": 71,
   "companies": [
-    {
-      "ticker": "DAN",
-      "name": "DANA Inc  (DAN)",
-      "spinoffName": "Eaton, Eaton Ohio, Eaton HoldCo",
-      "spinoffTicker": "",
-      "type": "splitoff",
-      "exchange": "NYSE/Nasdaq",
-      "recordDate": "",
-      "distributionDate": "",
-      "announcements": [
-        {
-          "date": "2026-11-18",
-          "title": "分拆进展公告（2026-11-18）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=26780&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-07-10",
-          "title": "重大协议签订、分拆进展公告（2026-07-10）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=26780&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-06-11",
-          "title": "SEC 8-K: DANA Inc  (DAN) spin-off filing",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=26780&type=8-K&dateb=&owner=include&count=10"
-        },
-        {
-          "date": "2026-01-08",
-          "title": "分拆进展公告（2026-01-08）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=26780&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-01-02",
-          "title": "交割完成、投资者关系公告（2026-01-02）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=26780&type=8-K&dateb=&owner=include&count=40"
-        }
-      ],
-      "status": "completed",
-      "source": "edgar",
-      "cik": "26780",
-      "aiSummary": "德纳公司推进换股分拆，预计 2026 年 1 月 8 日公告进展并分拆业务。",
-      "parentMarketCap": 26.8,
-      "nameCN": "德纳公司",
-      "greenblattNote": {
-        "zh": "数据尚不足以判断是否符合格林布拉特分拆筛选特征，建议关注后续市值和价格数据。",
-        "en": "Not enough data yet to assess this against Greenblatt's spinoff criteria — worth watching for market-cap and price data as it becomes available."
-      }
-    },
     {
       "ticker": "SPGI",
       "name": "S&P Global Inc.  (SPGI)",
@@ -2952,17 +2905,17 @@
           "spinoff": "HONA",
           "spinoffDate": "2026-06-29",
           "parentPriceAtSpin": 226.407,
-          "parentPriceNow": 228.48,
-          "parentChangePct": 0.9,
+          "parentPriceNow": 228.18,
+          "parentChangePct": 0.8,
           "spinoffPriceAtSpin": 219.66,
-          "spinoffPriceNow": 167.6,
-          "spinoffChangePct": -23.7,
-          "updatedAt": "2026-11-30"
+          "spinoffPriceNow": 164.74,
+          "spinoffChangePct": -25.0,
+          "updatedAt": "2026-12-01"
         }
       ],
       "greenblattNote": {
-        "zh": "分拆标的市值约为母公司的73.0%，规模不算典型的'机构抛售'目标，上市后表现为-23.7%。",
-        "en": "At roughly 73.0% of parent market cap, this isn't the classic small-orphan target for institutional dumping. Post-listing performance is -23.7%."
+        "zh": "分拆标的市值约为母公司的73.0%，规模不算典型的'机构抛售'目标，上市后表现为-25.0%。",
+        "en": "At roughly 73.0% of parent market cap, this isn't the classic small-orphan target for institutional dumping. Post-listing performance is -25.0%."
       }
     },
     {
