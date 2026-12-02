@@ -1,93 +1,93 @@
 {
-  "updated": "2026-12-01T03:33:34.600482Z",
+  "updated": "2026-12-02T11:35:46.738091Z",
   "quotes": {
     "BN": {
-      "c": 41.76,
-      "h": 42.04,
-      "l": 41.39,
-      "o": 41.45,
-      "pc": 41.37,
-      "t": 1796072400
+      "c": 41.78,
+      "h": 42.47,
+      "l": 41.75,
+      "o": 41.81,
+      "pc": 41.76,
+      "t": 1796158800
     },
     "AMZN": {
-      "c": 258.74,
-      "h": 261.19,
-      "l": 255.63,
-      "o": 256.69,
-      "pc": 254.12,
-      "t": 1796072400
+      "c": 262.48,
+      "h": 262.96,
+      "l": 251.11,
+      "o": 254.2,
+      "pc": 258.74,
+      "t": 1796158800
     },
     "UBER": {
-      "c": 65.84,
-      "h": 66.49,
-      "l": 65.18,
-      "o": 66.49,
-      "pc": 66.63,
-      "t": 1796072400
+      "c": 65.96,
+      "h": 66.33,
+      "l": 64.64,
+      "o": 65.58,
+      "pc": 65.84,
+      "t": 1796158800
     },
     "MSFT": {
-      "c": 487.2,
-      "h": 495.9,
-      "l": 485.79,
-      "o": 494,
-      "pc": 492.85,
-      "t": 1796072400
+      "c": 475.46,
+      "h": 484.8,
+      "l": 471.96,
+      "o": 484.3,
+      "pc": 487.2,
+      "t": 1796158800
     },
     "QSR": {
-      "c": 76.21,
-      "h": 76.36,
-      "l": 74.79,
-      "o": 76.3,
-      "pc": 76.66,
-      "t": 1796072400
+      "c": 75.31,
+      "h": 76.31,
+      "l": 74.63,
+      "o": 75.92,
+      "pc": 76.21,
+      "t": 1796158800
     },
     "META": {
-      "c": 633.47,
-      "h": 641.85,
-      "l": 621.8,
-      "o": 630.83,
-      "pc": 628.96,
-      "t": 1796072400
+      "c": 647.97,
+      "h": 652.55,
+      "l": 631.79,
+      "o": 633.85,
+      "pc": 633.47,
+      "t": 1796158800
     },
     "HHH": {
-      "c": 78.49,
-      "h": 79.97,
-      "l": 78.29,
-      "o": 79.46,
-      "pc": 79.64,
-      "t": 1796072400
+      "c": 78.98,
+      "h": 79.41,
+      "l": 77.84,
+      "o": 78.47,
+      "pc": 78.49,
+      "t": 1796158800
     },
     "SEG": {
-      "c": 19.38,
-      "h": 19.92,
-      "l": 19.31,
-      "o": 19.92,
-      "pc": 19.76,
-      "t": 1796072400
+      "c": 19.72,
+      "h": 20,
+      "l": 18.72,
+      "o": 19.33,
+      "pc": 19.38,
+      "t": 1796158800
     },
     "GOOG": {
-      "c": 291.78,
-      "h": 292.46,
-      "l": 275.95,
-      "o": 275.95,
-      "pc": 272.44,
-      "t": 1796072400
+      "c": 296.6,
+      "h": 298.15,
+      "l": 291.25,
+      "o": 291.77,
+      "pc": 291.78,
+      "t": 1796158800
     },
     "HTZ": {
-      "c": 1.19,
-      "h": 1.21,
-      "l": 1.08,
-      "o": 1.13,
-      "pc": 1.13,
-      "t": 1796072400
+      "c": 1.16,
+      "h": 1.34,
+      "l": 1.15,
+      "o": 1.18,
+      "pc": 1.19,
+      "t": 1796158800
     },
     "GOOGL": {
-      "c": 295.16,
-      "h": 296,
-      "l": 278.3,
-      "o": 278.46,
-      "pc": 274.96,
-      "t": 1796072400
+      "c": 299.98,
+      "h": 301.68,
+      "l": 294.55,
+      "o": 295.29,
+      "pc": 295.16,
+      "t": 1796158800
     }
   },
   "costBasis": {
@@ -269,26 +269,12 @@
     }
   },
   "exitPerf": {
-    "LOW": {
-      "entryQuarter": "2018 Q2",
-      "entryPrice": 73.97,
-      "exitQuarter": "2023 Q4",
-      "exitPrice": 208.05,
-      "changePct": 181.3
-    },
-    "SBUX": {
-      "entryQuarter": "2018 Q4",
-      "entryPrice": 49.75,
-      "exitQuarter": "2020 Q4",
-      "exitPrice": 91.06,
-      "changePct": 83.0
-    },
-    "ZTS": {
-      "entryQuarter": "2014 Q3",
-      "entryPrice": 32.14,
-      "exitQuarter": "2016 Q3",
-      "exitPrice": 47.66,
-      "changePct": 48.3
+    "NKE": {
+      "entryQuarter": "2017 Q4",
+      "entryPrice": 70.9,
+      "exitQuarter": "2024 Q4",
+      "exitPrice": 82.66,
+      "changePct": 16.6
     },
     "A": {
       "entryQuarter": "2019 Q4",
@@ -297,12 +283,12 @@
       "exitPrice": 139.81,
       "changePct": 113.3
     },
-    "HLT": {
-      "entryQuarter": "2018 Q4",
-      "entryPrice": 73.72,
-      "exitQuarter": "2025 Q4",
-      "exitPrice": 287.76,
-      "changePct": 290.3
+    "PG": {
+      "entryQuarter": "2013 Q2",
+      "entryPrice": 52.2,
+      "exitQuarter": "2013 Q4",
+      "exitPrice": 58.92,
+      "changePct": 12.9
     },
     "ADP": {
       "entryQuarter": "2017 Q2",
@@ -311,12 +297,19 @@
       "exitPrice": 143.92,
       "changePct": 72.1
     },
-    "APD": {
-      "entryQuarter": "2013 Q2",
-      "entryPrice": 69.21,
-      "exitQuarter": "2017 Q1",
-      "exitPrice": 116.45,
-      "changePct": 68.3
+    "SBUX": {
+      "entryQuarter": "2018 Q4",
+      "entryPrice": 49.75,
+      "exitQuarter": "2020 Q4",
+      "exitPrice": 91.06,
+      "changePct": 83.0
+    },
+    "BRK.B": {
+      "entryQuarter": "2019 Q2",
+      "entryPrice": 193.36,
+      "exitQuarter": "2020 Q1",
+      "exitPrice": 226.04,
+      "changePct": 16.9
     },
     "MDLZ": {
       "entryQuarter": "2015 Q3",
@@ -325,19 +318,26 @@
       "exitPrice": 34.08,
       "changePct": 7.7
     },
-    "NKE": {
-      "entryQuarter": "2017 Q4",
-      "entryPrice": 70.9,
-      "exitQuarter": "2024 Q4",
-      "exitPrice": 82.66,
-      "changePct": 16.6
-    },
     "DPZ": {
       "entryQuarter": "2021 Q1",
       "entryPrice": 313.98,
       "exitQuarter": "2022 Q2",
       "exitPrice": 370.72,
       "changePct": 18.1
+    },
+    "HLT": {
+      "entryQuarter": "2018 Q4",
+      "entryPrice": 73.72,
+      "exitQuarter": "2025 Q4",
+      "exitPrice": 287.76,
+      "changePct": 290.3
+    },
+    "LOW": {
+      "entryQuarter": "2018 Q2",
+      "entryPrice": 73.97,
+      "exitQuarter": "2023 Q4",
+      "exitPrice": 208.05,
+      "changePct": 181.3
     },
     "CP": {
       "entryQuarter": "2023 Q2",
@@ -346,13 +346,6 @@
       "exitPrice": 79.79,
       "changePct": 7.1
     },
-    "PG": {
-      "entryQuarter": "2013 Q2",
-      "entryPrice": 52.2,
-      "exitQuarter": "2013 Q4",
-      "exitPrice": 58.92,
-      "changePct": 12.9
-    },
     "CMG": {
       "entryQuarter": "2016 Q3",
       "entryPrice": 57.18,
@@ -360,12 +353,19 @@
       "exitPrice": 54.43,
       "changePct": -4.8
     },
-    "BRK.B": {
-      "entryQuarter": "2019 Q2",
-      "entryPrice": 193.36,
-      "exitQuarter": "2020 Q1",
-      "exitPrice": 226.04,
-      "changePct": 16.9
+    "ZTS": {
+      "entryQuarter": "2014 Q3",
+      "entryPrice": 32.14,
+      "exitQuarter": "2016 Q3",
+      "exitPrice": 47.66,
+      "changePct": 48.3
+    },
+    "APD": {
+      "entryQuarter": "2013 Q2",
+      "entryPrice": 69.21,
+      "exitQuarter": "2017 Q1",
+      "exitPrice": 116.45,
+      "changePct": 68.3
     }
   }
 }
