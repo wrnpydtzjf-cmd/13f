@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T05:53:19.409294Z",
+  "updated": "2026-12-05T21:08:08.314274Z",
   "quotes": {
     "AAPL": {
       "c": 345.87,
@@ -614,26 +614,33 @@
     }
   },
   "exitPerf": {
+    "USB": {
+      "entryQuarter": "2016 Q2",
+      "entryPrice": 30.33,
+      "exitQuarter": "2022 Q4",
+      "exitPrice": 37.74,
+      "changePct": 24.4
+    },
+    "BAC": {
+      "entryQuarter": "2017 Q3",
+      "entryPrice": 20.09,
+      "exitQuarter": "2026 Q3",
+      "exitPrice": 63.67,
+      "changePct": 216.9
+    },
+    "STNE": {
+      "entryQuarter": "2018 Q4",
+      "entryPrice": 15.09,
+      "exitQuarter": "2023 Q3",
+      "exitPrice": 11.63,
+      "changePct": -22.9
+    },
     "ATVI": {
       "entryQuarter": "2021 Q4",
       "entryPrice": 77.07,
       "exitQuarter": "2023 Q2",
       "exitPrice": 84.3,
       "changePct": 9.4
-    },
-    "RH": {
-      "entryQuarter": "2019 Q3",
-      "entryPrice": 192.96,
-      "exitQuarter": "2022 Q4",
-      "exitPrice": 290.32,
-      "changePct": 50.5
-    },
-    "HPQ": {
-      "entryQuarter": "2022 Q1",
-      "entryPrice": 28.12,
-      "exitQuarter": "2023 Q4",
-      "exitPrice": 27.16,
-      "changePct": -3.4
     },
     "PARA": {
       "entryQuarter": "2022 Q1",
@@ -656,26 +663,19 @@
       "exitPrice": 98.48,
       "changePct": 23.7
     },
-    "STNE": {
-      "entryQuarter": "2018 Q4",
-      "entryPrice": 15.09,
-      "exitQuarter": "2023 Q3",
-      "exitPrice": 11.63,
-      "changePct": -22.9
+    "HPQ": {
+      "entryQuarter": "2022 Q1",
+      "entryPrice": 28.12,
+      "exitQuarter": "2023 Q4",
+      "exitPrice": 27.16,
+      "changePct": -3.4
     },
-    "BAC": {
-      "entryQuarter": "2017 Q3",
-      "entryPrice": 20.09,
-      "exitQuarter": "2026 Q3",
-      "exitPrice": 63.67,
-      "changePct": 216.9
-    },
-    "USB": {
-      "entryQuarter": "2016 Q2",
-      "entryPrice": 30.33,
+    "RH": {
+      "entryQuarter": "2019 Q3",
+      "entryPrice": 192.96,
       "exitQuarter": "2022 Q4",
-      "exitPrice": 37.74,
-      "changePct": 24.4
+      "exitPrice": 290.32,
+      "changePct": 50.5
     }
   }
 }
