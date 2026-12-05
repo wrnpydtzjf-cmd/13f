@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:21:21.998367Z",
+  "updated": "2026-12-05T05:52:01.617721Z",
   "quotes": {
     "PDD": {
       "c": 83.94,
@@ -176,20 +176,6 @@
     }
   },
   "exitPerf": {
-    "BRK.B": {
-      "entryQuarter": "2022 Q1",
-      "entryPrice": 303.26,
-      "exitQuarter": "2026 Q1",
-      "exitPrice": 505.82,
-      "changePct": 66.8
-    },
-    "OXY": {
-      "entryQuarter": "2024 Q2",
-      "entryPrice": 57.97,
-      "exitQuarter": "2026 Q1",
-      "exitPrice": 61.61,
-      "changePct": 6.3
-    },
     "BAC": {
       "entryQuarter": "2020 Q1",
       "entryPrice": 22.44,
@@ -197,12 +183,26 @@
       "exitPrice": 55.2,
       "changePct": 146.0
     },
+    "BRK.B": {
+      "entryQuarter": "2022 Q1",
+      "entryPrice": 303.26,
+      "exitQuarter": "2026 Q1",
+      "exitPrice": 505.82,
+      "changePct": 66.8
+    },
     "TME": {
       "entryQuarter": "2026 Q1",
       "entryPrice": 9.17,
       "exitQuarter": "2026 Q3",
       "exitPrice": 9.57,
       "changePct": 4.4
+    },
+    "OXY": {
+      "entryQuarter": "2024 Q2",
+      "entryPrice": 57.97,
+      "exitQuarter": "2026 Q1",
+      "exitPrice": 61.61,
+      "changePct": 6.3
     }
   }
 }
