@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-06T05:51:23Z",
+  "updatedAt": "2026-12-06T21:16:32Z",
   "dateFrom": "20251206",
   "dateTo": "20261206",
-  "count": 76,
+  "count": 75,
   "companies": [
     {
       "ticker": "FDX",
@@ -176,67 +176,6 @@
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无独立市值和上市后价格数据，暂不构成可判断的格林布拉特信号。",
         "en": "The spinoff is still in progress — no independent market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals."
-      }
-    },
-    {
-      "ticker": "BDX",
-      "name": "BECTON DICKINSON & CO  (BDX)",
-      "spinoffName": "BD MedSurg (NewCo)",
-      "spinoffTicker": "TBD",
-      "type": "spinoff",
-      "exchange": "NYSE/Nasdaq",
-      "recordDate": "",
-      "distributionDate": "",
-      "announcements": [
-        {
-          "date": "2026-12-01",
-          "title": "分拆进展公告（2026-12-01）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=10795&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-05-20",
-          "title": "重大协议签订（2026-05-20）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=10795&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-05-12",
-          "title": "分拆进展公告（2026-05-12）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=10795&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-02-25",
-          "title": "分拆进展公告（2026-02-25）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=10795&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-02-10",
-          "title": "分拆进展公告（2026-02-10）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=10795&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-02-09",
-          "title": "SEC 8-K: BECTON DICKINSON & CO  (BDX) spin-off filing",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=10795&type=8-K&dateb=&owner=include&count=10"
-        },
-        {
-          "date": "2026-01-30",
-          "title": "SEC 8-K: BECTON DICKINSON & CO  (BDX) spin-off filing",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=10795&type=8-K&dateb=&owner=include&count=10"
-        },
-        {
-          "date": "2024-05-16",
-          "title": "Becton Dickinson announces plan to spin off MedSurg segment"
-        }
-      ],
-      "status": "in_progress",
-      "source": "edgar",
-      "cik": "10795",
-      "parentMarketCap": 589.9,
-      "nameCN": "碧迪",
-      "lastUpdated": "2026-12-06T05:52:39Z",
-      "greenblattNote": {
-        "zh": "母公司市值约590亿美元，规模较大，是标普型指数成分股分拆时常见的'机构强制卖压'候选，建议关注分拆完成、独立上市后的股价表现。",
-        "en": "Parent market cap is around $590B — the kind of larger, index-eligible parent where Greenblatt's institutional forced-selling dynamic often plays out post-spinoff. Worth watching price action once the spinoff lists independently."
       }
     },
     {
@@ -1625,15 +1564,15 @@
           "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2128626&type=8-K&dateb=&owner=include&count=10"
         }
       ],
-      "status": "in_progress",
+      "status": "completed",
       "source": "edgar",
       "cik": "2128626",
       "parentMarketCap": 468.0,
       "nameCN": "",
-      "lastUpdated": "2026-12-06T05:52:39Z",
+      "lastUpdated": "2026-12-06T21:17:15Z",
       "greenblattNote": {
-        "zh": "母公司市值约468亿美元，规模较大，是标普型指数成分股分拆时常见的'机构强制卖压'候选，建议关注分拆完成、独立上市后的股价表现。",
-        "en": "Parent market cap is around $468B — the kind of larger, index-eligible parent where Greenblatt's institutional forced-selling dynamic often plays out post-spinoff. Worth watching price action once the spinoff lists independently."
+        "zh": "数据尚不足以判断是否符合格林布拉特分拆筛选特征，建议关注后续市值和价格数据。",
+        "en": "Not enough data yet to assess this against Greenblatt's spinoff criteria — worth watching for market-cap and price data as it becomes available."
       }
     },
     {
@@ -1769,7 +1708,6 @@
       "aiSummary": "华纳兄弟探索推进分拆，旗下华纳兄弟探照灯等娱乐业务将独立运营。",
       "parentMarketCap": 654.3,
       "nameCN": "华纳兄弟探索",
-      "lastUpdated": "2026-12-06T05:52:39Z",
       "greenblattNote": {
         "zh": "母公司市值约654亿美元，规模较大，是标普型指数成分股分拆时常见的'机构强制卖压'候选，建议关注分拆完成、独立上市后的股价表现。",
         "en": "Parent market cap is around $654B — the kind of larger, index-eligible parent where Greenblatt's institutional forced-selling dynamic often plays out post-spinoff. Worth watching price action once the spinoff lists independently."
@@ -2952,7 +2890,6 @@
       "aiSummary": "奈飞推进分拆，旗下 Netflix 流媒体服务业务将独立上市运营。",
       "parentMarketCap": 3269.7,
       "nameCN": "奈飞",
-      "lastUpdated": "2026-12-06T05:52:39Z",
       "greenblattNote": {
         "zh": "母公司市值约3270亿美元，规模较大，是标普型指数成分股分拆时常见的'机构强制卖压'候选，建议关注分拆完成、独立上市后的股价表现。",
         "en": "Parent market cap is around $3270B — the kind of larger, index-eligible parent where Greenblatt's institutional forced-selling dynamic often plays out post-spinoff. Worth watching price action once the spinoff lists independently."
