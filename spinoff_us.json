@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T06:11:10Z",
-  "dateFrom": "20251207",
-  "dateTo": "20261207",
+  "updatedAt": "2026-12-08T02:58:26Z",
+  "dateFrom": "20251208",
+  "dateTo": "20261208",
   "count": 75,
   "companies": [
     {
@@ -3098,17 +3098,17 @@
           "spinoff": "HONA",
           "spinoffDate": "2026-06-29",
           "parentPriceAtSpin": 226.407,
-          "parentPriceNow": 232.74,
-          "parentChangePct": 2.8,
+          "parentPriceNow": 230.25,
+          "parentChangePct": 1.7,
           "spinoffPriceAtSpin": 219.66,
-          "spinoffPriceNow": 164.92,
-          "spinoffChangePct": -24.9,
-          "updatedAt": "2026-12-07"
+          "spinoffPriceNow": 163.38,
+          "spinoffChangePct": -25.6,
+          "updatedAt": "2026-12-08"
         }
       ],
       "greenblattNote": {
-        "zh": "分拆标的市值约为母公司的71.8%，规模不算典型的'机构抛售'目标，上市后表现为-24.9%。",
-        "en": "At roughly 71.8% of parent market cap, this isn't the classic small-orphan target for institutional dumping. Post-listing performance is -24.9%."
+        "zh": "分拆标的市值约为母公司的71.8%，规模不算典型的'机构抛售'目标，上市后表现为-25.6%。",
+        "en": "At roughly 71.8% of parent market cap, this isn't the classic small-orphan target for institutional dumping. Post-listing performance is -25.6%."
       }
     },
     {
