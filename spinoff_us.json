@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-08T02:58:26Z",
-  "dateFrom": "20251208",
-  "dateTo": "20261208",
-  "count": 75,
+  "updatedAt": "2026-12-09T00:07:03Z",
+  "dateFrom": "20251209",
+  "dateTo": "20261209",
+  "count": 76,
   "companies": [
     {
       "ticker": "FDX",
@@ -2000,6 +2000,43 @@
       }
     },
     {
+      "ticker": "PRDO",
+      "name": "PERDOCEO EDUCATION Corp  (PRDO)",
+      "spinoffName": "",
+      "spinoffTicker": "",
+      "type": "spinoff",
+      "exchange": "NYSE/Nasdaq",
+      "recordDate": "",
+      "distributionDate": "",
+      "announcements": [
+        {
+          "date": "2026-09-14",
+          "title": "重大协议签订、投资者关系公告（2026-09-14）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046568&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-05-27",
+          "title": "SEC 8-K: PERDOCEO EDUCATION Corp  (PRDO) spin-off filing",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046568&type=8-K&dateb=&owner=include&count=10"
+        },
+        {
+          "date": "2026-01-05",
+          "title": "投资者关系公告、分拆进展公告（2026-01-05）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046568&type=8-K&dateb=&owner=include&count=40"
+        }
+      ],
+      "status": "in_progress",
+      "source": "edgar",
+      "cik": "1046568",
+      "parentMarketCap": 17.4,
+      "nameCN": "",
+      "lastUpdated": "2026-12-09T00:07:56Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无独立市值和上市后价格数据，暂不构成可判断的格林布拉特信号。",
+        "en": "The spinoff is still in progress — no independent market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals."
+      }
+    },
+    {
       "ticker": "DD",
       "name": "DuPont de Nemours, Inc.  (DD)",
       "spinoffName": "",
@@ -3090,7 +3127,7 @@
       "cik": "773840",
       "aiSummary": "霍尼韦尔推进纯分拆，签署协议并完成交割，子公司将独立运营上市。",
       "parentMarketCap": 728.3,
-      "marketCap": 522.8,
+      "marketCap": 518.0,
       "nameCN": "霍尼韦尔",
       "spinoffPricePerf": [
         {
@@ -3098,17 +3135,17 @@
           "spinoff": "HONA",
           "spinoffDate": "2026-06-29",
           "parentPriceAtSpin": 226.407,
-          "parentPriceNow": 230.25,
-          "parentChangePct": 1.7,
+          "parentPriceNow": 231.7,
+          "parentChangePct": 2.3,
           "spinoffPriceAtSpin": 219.66,
-          "spinoffPriceNow": 163.38,
-          "spinoffChangePct": -25.6,
-          "updatedAt": "2026-12-08"
+          "spinoffPriceNow": 164.95,
+          "spinoffChangePct": -24.9,
+          "updatedAt": "2026-12-09"
         }
       ],
       "greenblattNote": {
-        "zh": "分拆标的市值约为母公司的71.8%，规模不算典型的'机构抛售'目标，上市后表现为-25.6%。",
-        "en": "At roughly 71.8% of parent market cap, this isn't the classic small-orphan target for institutional dumping. Post-listing performance is -25.6%."
+        "zh": "分拆标的市值约为母公司的71.1%，规模不算典型的'机构抛售'目标，上市后表现为-24.9%。",
+        "en": "At roughly 71.1% of parent market cap, this isn't the classic small-orphan target for institutional dumping. Post-listing performance is -24.9%."
       }
     },
     {
