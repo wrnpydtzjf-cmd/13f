@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T23:54:08.016569Z",
+  "updated": "2026-12-09T09:24:50.087717Z",
   "quotes": {
     "PDD": {
       "c": 89.15,
@@ -183,6 +183,13 @@
       "exitPrice": 55.2,
       "changePct": 146.0
     },
+    "OXY": {
+      "entryQuarter": "2024 Q2",
+      "entryPrice": 57.97,
+      "exitQuarter": "2026 Q1",
+      "exitPrice": 61.61,
+      "changePct": 6.3
+    },
     "TME": {
       "entryQuarter": "2026 Q1",
       "entryPrice": 9.17,
@@ -196,13 +203,6 @@
       "exitQuarter": "2026 Q1",
       "exitPrice": 505.82,
       "changePct": 66.8
-    },
-    "OXY": {
-      "entryQuarter": "2024 Q2",
-      "entryPrice": 57.97,
-      "exitQuarter": "2026 Q1",
-      "exitPrice": 61.61,
-      "changePct": 6.3
     }
   }
 }
