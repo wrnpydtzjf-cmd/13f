@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T09:36:45Z",
-  "dateFrom": "20251209",
-  "dateTo": "20261209",
+  "updatedAt": "2026-12-10T04:06:59Z",
+  "dateFrom": "20251210",
+  "dateTo": "20261210",
   "count": 76,
   "companies": [
     {
@@ -3126,7 +3126,7 @@
       "cik": "773840",
       "aiSummary": "霍尼韦尔推进纯分拆，签署协议并完成交割，子公司将独立运营上市。",
       "parentMarketCap": 728.3,
-      "marketCap": 518.0,
+      "marketCap": 522.9,
       "nameCN": "霍尼韦尔",
       "spinoffPricePerf": [
         {
@@ -3134,17 +3134,17 @@
           "spinoff": "HONA",
           "spinoffDate": "2026-06-29",
           "parentPriceAtSpin": 226.407,
-          "parentPriceNow": 231.7,
-          "parentChangePct": 2.3,
+          "parentPriceNow": 235.83,
+          "parentChangePct": 4.2,
           "spinoffPriceAtSpin": 219.66,
-          "spinoffPriceNow": 164.95,
-          "spinoffChangePct": -24.9,
-          "updatedAt": "2026-12-09"
+          "spinoffPriceNow": 171.39,
+          "spinoffChangePct": -22.0,
+          "updatedAt": "2026-12-10"
         }
       ],
       "greenblattNote": {
-        "zh": "分拆标的市值约为母公司的71.1%，规模不算典型的'机构抛售'目标，上市后表现为-24.9%。",
-        "en": "At roughly 71.1% of parent market cap, this isn't the classic small-orphan target for institutional dumping. Post-listing performance is -24.9%."
+        "zh": "分拆标的市值约为母公司的71.8%，规模不算典型的'机构抛售'目标，上市后表现为-22.0%。",
+        "en": "At roughly 71.8% of parent market cap, this isn't the classic small-orphan target for institutional dumping. Post-listing performance is -22.0%."
       }
     },
     {
