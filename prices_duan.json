@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T06:20:38.889351Z",
+  "updated": "2026-12-13T05:00:54.964332Z",
   "quotes": {
     "AAPL": {
       "c": 338.65,
@@ -368,12 +368,12 @@
     }
   },
   "exitPerf": {
-    "YY": {
-      "entryQuarter": "2020 Q4",
-      "entryPrice": 62.33,
-      "exitQuarter": "2023 Q4",
-      "exitPrice": 39.7,
-      "changePct": -36.3
+    "BABA": {
+      "entryQuarter": "2021 Q2",
+      "entryPrice": 103.63,
+      "exitQuarter": "2026 Q2",
+      "exitPrice": 139.31,
+      "changePct": 34.4
     },
     "BRK.B": {
       "entryQuarter": "2018 Q4",
@@ -396,12 +396,12 @@
       "exitPrice": 109.61,
       "changePct": 181.2
     },
-    "BABA": {
-      "entryQuarter": "2021 Q2",
-      "entryPrice": 103.63,
-      "exitQuarter": "2026 Q2",
-      "exitPrice": 139.31,
-      "changePct": 34.4
+    "YY": {
+      "entryQuarter": "2020 Q4",
+      "entryPrice": 62.33,
+      "exitQuarter": "2023 Q4",
+      "exitPrice": 39.7,
+      "changePct": -36.3
     }
   }
 }
