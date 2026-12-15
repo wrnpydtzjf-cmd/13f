@@ -1,9 +1,52 @@
 {
-  "updatedAt": "2026-12-14T04:18:46Z",
-  "dateFrom": "20251214",
-  "dateTo": "20261214",
-  "count": 76,
+  "updatedAt": "2026-12-15T10:43:48Z",
+  "dateFrom": "20251215",
+  "dateTo": "20261215",
+  "count": 77,
   "companies": [
+    {
+      "ticker": "ANAB",
+      "name": "ANAPTYSBIO, INC  (ANAB)",
+      "spinoffName": "SpinCo",
+      "spinoffTicker": "",
+      "type": "carveout",
+      "exchange": "NYSE/Nasdaq",
+      "recordDate": "",
+      "distributionDate": "",
+      "announcements": [
+        {
+          "date": "2026-12-14",
+          "title": "分拆进展公告（2026-12-14）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1370053&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-06-22",
+          "title": "重大协议签订（2026-06-22）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1370053&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-04-20",
+          "title": "重大协议签订、交割完成（2026-04-20）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1370053&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-03-27",
+          "title": "SEC 8-K: ANAPTYSBIO, INC  (ANAB) spin-off filing",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1370053&type=8-K&dateb=&owner=include&count=10"
+        }
+      ],
+      "status": "completed",
+      "source": "edgar",
+      "cik": "1370053",
+      "aiSummary": "AnaptysBio 完成子公司 IPO 交割，预计 2026 年 6 月 22 日签署重大协议。",
+      "parentMarketCap": 18.8,
+      "nameCN": "AnaptysBio",
+      "lastUpdated": "2026-12-15T10:44:27Z",
+      "greenblattNote": {
+        "zh": "数据尚不足以判断是否符合格林布拉特分拆筛选特征，建议关注后续市值和价格数据。",
+        "en": "Not enough data yet to assess this against Greenblatt's spinoff criteria — worth watching for market-cap and price data as it becomes available."
+      }
+    },
     {
       "ticker": "FLEX",
       "name": "FLEX LTD.  (FLEX)",
@@ -14,6 +57,11 @@
       "recordDate": "",
       "distributionDate": "",
       "announcements": [
+        {
+          "date": "2026-12-14",
+          "title": "SEC 8-K: FLEX LTD.  (FLEX) spin-off filing",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=866374&type=8-K&dateb=&owner=include&count=10"
+        },
         {
           "date": "2026-12-11",
           "title": "SEC 8-K: FLEX LTD.  (FLEX) spin-off filing",
@@ -70,14 +118,179 @@
           "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=866374&type=8-K&dateb=&owner=include&count=40"
         }
       ],
-      "status": "completed",
+      "status": "announced",
       "source": "edgar",
       "cik": "866374",
       "parentMarketCap": 436.4,
       "nameCN": "",
+      "lastUpdated": "2026-12-15T10:44:27Z",
+      "greenblattNote": {
+        "zh": "母公司市值约436亿美元，规模较大，是标普型指数成分股分拆时常见的'机构强制卖压'候选，建议关注分拆完成、独立上市后的股价表现。",
+        "en": "Parent market cap is around $436B — the kind of larger, index-eligible parent where Greenblatt's institutional forced-selling dynamic often plays out post-spinoff. Worth watching price action once the spinoff lists independently."
+      }
+    },
+    {
+      "ticker": "AXM",
+      "name": "Axiom Solutions International, Inc.  (AXM)",
+      "spinoffName": "",
+      "spinoffTicker": "",
+      "type": "spinoff",
+      "exchange": "NYSE/Nasdaq",
+      "recordDate": "",
+      "distributionDate": "",
+      "announcements": [
+        {
+          "date": "2026-12-14",
+          "title": "SEC 8-K: Axiom Solutions International, Inc.  (AXM) spin-off filing",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2130999&type=8-K&dateb=&owner=include&count=10"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "分拆进展公告（2026-12-11）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2130999&type=8-K&dateb=&owner=include&count=40"
+        }
+      ],
+      "status": "completed",
+      "source": "edgar",
+      "cik": "2130999",
+      "nameCN": "",
+      "lastUpdated": "2026-12-15T10:44:27Z",
       "greenblattNote": {
         "zh": "数据尚不足以判断是否符合格林布拉特分拆筛选特征，建议关注后续市值和价格数据。",
         "en": "Not enough data yet to assess this against Greenblatt's spinoff criteria — worth watching for market-cap and price data as it becomes available."
+      }
+    },
+    {
+      "ticker": "VREOF",
+      "name": "Vireo Growth Inc.  (VREOF)",
+      "spinoffName": "",
+      "spinoffTicker": "",
+      "type": "carveout",
+      "exchange": "NYSE/Nasdaq",
+      "recordDate": "",
+      "distributionDate": "",
+      "announcements": [
+        {
+          "date": "2026-12-14",
+          "title": "交割完成、投资者关系公告（2026-12-14）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-11-17",
+          "title": "分拆进展公告（2026-11-17）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-11-16",
+          "title": "交割完成、投资者关系公告（2026-11-16）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-10-08",
+          "title": "重大协议签订、投资者关系公告（2026-10-08）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-08-26",
+          "title": "交割完成、投资者关系公告（2026-08-26）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-08-18",
+          "title": "投资者关系公告、分拆进展公告（2026-08-18）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-08-13",
+          "title": "重大协议签订、交割完成（2026-08-13）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-08-05",
+          "title": "重大协议签订、投资者关系公告（2026-08-05）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-07-30",
+          "title": "重大协议签订（2026-07-30）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-07-27",
+          "title": "分拆进展公告（2026-07-27）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-07-23",
+          "title": "重大协议签订、投资者关系公告（2026-07-23）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-06-18",
+          "title": "重大协议签订、投资者关系公告（2026-06-18）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-06-11",
+          "title": "重大协议签订、投资者关系公告（2026-06-11）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-05-29",
+          "title": "重大协议签订、投资者关系公告（2026-05-29）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-05-05",
+          "title": "重大协议签订、投资者关系公告（2026-05-05）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-04-14",
+          "title": "SEC 8-K: Vireo Growth Inc.  (VREOF) spin-off filing",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=10"
+        },
+        {
+          "date": "2026-04-06",
+          "title": "重大协议签订、交割完成（2026-04-06）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-03-30",
+          "title": "投资者关系公告、分拆进展公告（2026-03-30）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-03-25",
+          "title": "重大协议签订、交割完成（2026-03-25）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2025-12-30",
+          "title": "重大协议签订、投资者关系公告（2025-12-30）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2025-12-29",
+          "title": "投资者关系公告、分拆进展公告（2025-12-29）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2025-12-22",
+          "title": "重大协议签订、投资者关系公告（2025-12-22）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
+        }
+      ],
+      "status": "in_progress",
+      "source": "edgar",
+      "cik": "1771706",
+      "aiSummary": "维雷奥增长推进分拆，子公司将独立运营，预计近期完成 SEC 分拆申报文件提交。",
+      "parentMarketCap": 7.0,
+      "nameCN": "维雷奥增长公司",
+      "lastUpdated": "2026-12-15T10:44:27Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无独立市值和上市后价格数据，暂不构成可判断的格林布拉特信号。",
+        "en": "The spinoff is still in progress — no independent market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals."
       }
     },
     {
@@ -505,133 +718,6 @@
       "greenblattNote": {
         "zh": "数据尚不足以判断是否符合格林布拉特分拆筛选特征，建议关注后续市值和价格数据。",
         "en": "Not enough data yet to assess this against Greenblatt's spinoff criteria — worth watching for market-cap and price data as it becomes available."
-      }
-    },
-    {
-      "ticker": "VREOF",
-      "name": "Vireo Growth Inc.  (VREOF)",
-      "spinoffName": "",
-      "spinoffTicker": "",
-      "type": "carveout",
-      "exchange": "NYSE/Nasdaq",
-      "recordDate": "",
-      "distributionDate": "",
-      "announcements": [
-        {
-          "date": "2026-11-17",
-          "title": "分拆进展公告（2026-11-17）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-11-16",
-          "title": "交割完成、投资者关系公告（2026-11-16）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-10-08",
-          "title": "重大协议签订、投资者关系公告（2026-10-08）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-08-26",
-          "title": "交割完成、投资者关系公告（2026-08-26）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-08-18",
-          "title": "投资者关系公告、分拆进展公告（2026-08-18）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-08-13",
-          "title": "重大协议签订、交割完成（2026-08-13）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-08-05",
-          "title": "重大协议签订、投资者关系公告（2026-08-05）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-07-30",
-          "title": "重大协议签订（2026-07-30）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-07-27",
-          "title": "分拆进展公告（2026-07-27）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-07-23",
-          "title": "重大协议签订、投资者关系公告（2026-07-23）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-06-18",
-          "title": "重大协议签订、投资者关系公告（2026-06-18）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-06-11",
-          "title": "重大协议签订、投资者关系公告（2026-06-11）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-05-29",
-          "title": "重大协议签订、投资者关系公告（2026-05-29）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-05-05",
-          "title": "重大协议签订、投资者关系公告（2026-05-05）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-04-14",
-          "title": "SEC 8-K: Vireo Growth Inc.  (VREOF) spin-off filing",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=10"
-        },
-        {
-          "date": "2026-04-06",
-          "title": "重大协议签订、交割完成（2026-04-06）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-03-30",
-          "title": "投资者关系公告、分拆进展公告（2026-03-30）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-03-25",
-          "title": "重大协议签订、交割完成（2026-03-25）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2025-12-30",
-          "title": "重大协议签订、投资者关系公告（2025-12-30）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2025-12-29",
-          "title": "投资者关系公告、分拆进展公告（2025-12-29）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2025-12-22",
-          "title": "重大协议签订、投资者关系公告（2025-12-22）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
-        }
-      ],
-      "status": "in_progress",
-      "source": "edgar",
-      "cik": "1771706",
-      "aiSummary": "维雷奥增长推进分拆，子公司将独立运营，预计近期完成 SEC 分拆申报文件提交。",
-      "parentMarketCap": 7.0,
-      "nameCN": "维雷奥增长公司",
-      "greenblattNote": {
-        "zh": "分拆尚在进行中，暂无独立市值和上市后价格数据，暂不构成可判断的格林布拉特信号。",
-        "en": "The spinoff is still in progress — no independent market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals."
       }
     },
     {
@@ -3141,12 +3227,12 @@
           "spinoff": "HONA",
           "spinoffDate": "2026-06-29",
           "parentPriceAtSpin": 226.407,
-          "parentPriceNow": 227.76,
-          "parentChangePct": 0.6,
+          "parentPriceNow": 224.17,
+          "parentChangePct": -1.0,
           "spinoffPriceAtSpin": 219.66,
-          "spinoffPriceNow": 162.01,
+          "spinoffPriceNow": 162.15,
           "spinoffChangePct": -26.2,
-          "updatedAt": "2026-12-14"
+          "updatedAt": "2026-12-15"
         }
       ],
       "greenblattNote": {
@@ -3330,43 +3416,6 @@
       "greenblattNote": {
         "zh": "母公司市值约453亿美元，规模较大，是标普型指数成分股分拆时常见的'机构强制卖压'候选，建议关注分拆完成、独立上市后的股价表现。",
         "en": "Parent market cap is around $453B — the kind of larger, index-eligible parent where Greenblatt's institutional forced-selling dynamic often plays out post-spinoff. Worth watching price action once the spinoff lists independently."
-      }
-    },
-    {
-      "ticker": "ANAB",
-      "name": "ANAPTYSBIO, INC  (ANAB)",
-      "spinoffName": "SpinCo",
-      "spinoffTicker": "",
-      "type": "carveout",
-      "exchange": "NYSE/Nasdaq",
-      "recordDate": "",
-      "distributionDate": "",
-      "announcements": [
-        {
-          "date": "2026-06-22",
-          "title": "重大协议签订（2026-06-22）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1370053&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-04-20",
-          "title": "重大协议签订、交割完成（2026-04-20）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1370053&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-03-27",
-          "title": "SEC 8-K: ANAPTYSBIO, INC  (ANAB) spin-off filing",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1370053&type=8-K&dateb=&owner=include&count=10"
-        }
-      ],
-      "status": "completed",
-      "source": "edgar",
-      "cik": "1370053",
-      "aiSummary": "AnaptysBio 完成子公司 IPO 交割，预计 2026 年 6 月 22 日签署重大协议。",
-      "parentMarketCap": 18.8,
-      "nameCN": "AnaptysBio",
-      "greenblattNote": {
-        "zh": "数据尚不足以判断是否符合格林布拉特分拆筛选特征，建议关注后续市值和价格数据。",
-        "en": "Not enough data yet to assess this against Greenblatt's spinoff criteria — worth watching for market-cap and price data as it becomes available."
       }
     },
     {
