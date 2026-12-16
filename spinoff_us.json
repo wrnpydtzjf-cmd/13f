@@ -1,51 +1,9 @@
 {
-  "updatedAt": "2026-12-16T06:31:19Z",
+  "updatedAt": "2026-12-16T21:42:47Z",
   "dateFrom": "20251216",
   "dateTo": "20261216",
   "count": 77,
   "companies": [
-    {
-      "ticker": "ANAB",
-      "name": "ANAPTYSBIO, INC  (ANAB)",
-      "spinoffName": "SpinCo",
-      "spinoffTicker": "",
-      "type": "carveout",
-      "exchange": "NYSE/Nasdaq",
-      "recordDate": "",
-      "distributionDate": "",
-      "announcements": [
-        {
-          "date": "2026-12-14",
-          "title": "分拆进展公告（2026-12-14）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1370053&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-06-22",
-          "title": "重大协议签订（2026-06-22）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1370053&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-04-20",
-          "title": "重大协议签订、交割完成（2026-04-20）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1370053&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-03-27",
-          "title": "SEC 8-K: ANAPTYSBIO, INC  (ANAB) spin-off filing",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1370053&type=8-K&dateb=&owner=include&count=10"
-        }
-      ],
-      "status": "completed",
-      "source": "edgar",
-      "cik": "1370053",
-      "aiSummary": "AnaptysBio 完成子公司 IPO 交割，预计 2026 年 6 月 22 日签署重大协议。",
-      "parentMarketCap": 18.8,
-      "nameCN": "AnaptysBio",
-      "greenblattNote": {
-        "zh": "数据尚不足以判断是否符合格林布拉特分拆筛选特征，建议关注后续市值和价格数据。",
-        "en": "Not enough data yet to assess this against Greenblatt's spinoff criteria — worth watching for market-cap and price data as it becomes available."
-      }
-    },
     {
       "ticker": "FLEX",
       "name": "FLEX LTD.  (FLEX)",
@@ -56,6 +14,11 @@
       "recordDate": "",
       "distributionDate": "",
       "announcements": [
+        {
+          "date": "2026-12-16",
+          "title": "分拆进展公告（2026-12-16）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=866374&type=8-K&dateb=&owner=include&count=40"
+        },
         {
           "date": "2026-12-14",
           "title": "SEC 8-K: FLEX LTD.  (FLEX) spin-off filing",
@@ -122,6 +85,7 @@
       "cik": "866374",
       "parentMarketCap": 436.4,
       "nameCN": "",
+      "lastUpdated": "2026-12-16T21:43:49Z",
       "greenblattNote": {
         "zh": "母公司市值约436亿美元，规模较大，是标普型指数成分股分拆时常见的'机构强制卖压'候选，建议关注分拆完成、独立上市后的股价表现。",
         "en": "Parent market cap is around $436B — the kind of larger, index-eligible parent where Greenblatt's institutional forced-selling dynamic often plays out post-spinoff. Worth watching price action once the spinoff lists independently."
@@ -138,6 +102,11 @@
       "distributionDate": "",
       "announcements": [
         {
+          "date": "2026-12-16",
+          "title": "SEC 8-K: Axiom Solutions International, Inc.  (AXM) spin-off filing",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2130999&type=8-K&dateb=&owner=include&count=10"
+        },
+        {
           "date": "2026-12-14",
           "title": "SEC 8-K: Axiom Solutions International, Inc.  (AXM) spin-off filing",
           "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2130999&type=8-K&dateb=&owner=include&count=10"
@@ -152,6 +121,174 @@
       "source": "edgar",
       "cik": "2130999",
       "nameCN": "",
+      "lastUpdated": "2026-12-16T21:43:49Z",
+      "greenblattNote": {
+        "zh": "数据尚不足以判断是否符合格林布拉特分拆筛选特征，建议关注后续市值和价格数据。",
+        "en": "Not enough data yet to assess this against Greenblatt's spinoff criteria — worth watching for market-cap and price data as it becomes available."
+      }
+    },
+    {
+      "ticker": "VYLR",
+      "name": "Vylor Inc.  (VYLR)",
+      "spinoffName": "",
+      "spinoffTicker": "",
+      "type": "spinoff",
+      "exchange": "NYSE/Nasdaq",
+      "recordDate": "",
+      "distributionDate": "",
+      "announcements": [
+        {
+          "date": "2026-12-16",
+          "title": "分拆进展公告（2026-12-16）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2128626&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-10-13",
+          "title": "分拆进展公告（2026-10-13）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2128626&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-10-07",
+          "title": "重大协议签订（2026-10-07）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2128626&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-10-05",
+          "title": "重大协议签订、股东权益变动（2026-10-05）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2128626&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-10-01",
+          "title": "分拆进展公告（2026-10-01）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2128626&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-09-30",
+          "title": "分拆进展公告（2026-09-30）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2128626&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-09-25",
+          "title": "SEC 8-K: Vylor Inc.  (VYLR) spin-off filing",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2128626&type=8-K&dateb=&owner=include&count=10"
+        }
+      ],
+      "status": "completed",
+      "source": "edgar",
+      "cik": "2128626",
+      "parentMarketCap": 468.0,
+      "nameCN": "",
+      "lastUpdated": "2026-12-16T21:43:49Z",
+      "greenblattNote": {
+        "zh": "数据尚不足以判断是否符合格林布拉特分拆筛选特征，建议关注后续市值和价格数据。",
+        "en": "Not enough data yet to assess this against Greenblatt's spinoff criteria — worth watching for market-cap and price data as it becomes available."
+      }
+    },
+    {
+      "ticker": "KBR",
+      "name": "KBR, INC.  (KBR)",
+      "spinoffName": "",
+      "spinoffTicker": "",
+      "type": "spinoff",
+      "exchange": "NYSE/Nasdaq",
+      "recordDate": "",
+      "distributionDate": "",
+      "announcements": [
+        {
+          "date": "2026-12-16",
+          "title": "管理层变动、分拆进展公告（2026-12-16）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1357615&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "SEC 8-K: KBR, INC.  (KBR) spin-off filing",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1357615&type=8-K&dateb=&owner=include&count=10"
+        },
+        {
+          "date": "2026-11-24",
+          "title": "重大协议签订、分拆进展公告（2026-11-24）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1357615&type=8-K&dateb=&owner=include&count=40"
+        }
+      ],
+      "status": "completed",
+      "source": "edgar",
+      "cik": "1357615",
+      "parentMarketCap": 47.2,
+      "nameCN": "",
+      "lastUpdated": "2026-12-16T21:43:49Z",
+      "greenblattNote": {
+        "zh": "数据尚不足以判断是否符合格林布拉特分拆筛选特征，建议关注后续市值和价格数据。",
+        "en": "Not enough data yet to assess this against Greenblatt's spinoff criteria — worth watching for market-cap and price data as it becomes available."
+      }
+    },
+    {
+      "ticker": "TZIC",
+      "name": "Trinzic, Inc.  (TZIC)",
+      "spinoffName": "",
+      "spinoffTicker": "",
+      "type": "spinoff",
+      "exchange": "NYSE/Nasdaq",
+      "recordDate": "",
+      "distributionDate": "",
+      "announcements": [
+        {
+          "date": "2026-12-16",
+          "title": "SEC 8-K: Trinzic, Inc.  (TZIC) spin-off filing",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2101664&type=8-K&dateb=&owner=include&count=10"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "SEC 8-K: Trinzic, Inc.  (TZIC) spin-off filing",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2101664&type=8-K&dateb=&owner=include&count=10"
+        }
+      ],
+      "status": "completed",
+      "source": "edgar",
+      "cik": "2101664",
+      "nameCN": "",
+      "lastUpdated": "2026-12-16T21:43:49Z",
+      "greenblattNote": {
+        "zh": "数据尚不足以判断是否符合格林布拉特分拆筛选特征，建议关注后续市值和价格数据。",
+        "en": "Not enough data yet to assess this against Greenblatt's spinoff criteria — worth watching for market-cap and price data as it becomes available."
+      }
+    },
+    {
+      "ticker": "ANAB",
+      "name": "ANAPTYSBIO, INC  (ANAB)",
+      "spinoffName": "SpinCo",
+      "spinoffTicker": "",
+      "type": "carveout",
+      "exchange": "NYSE/Nasdaq",
+      "recordDate": "",
+      "distributionDate": "",
+      "announcements": [
+        {
+          "date": "2026-12-14",
+          "title": "分拆进展公告（2026-12-14）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1370053&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-06-22",
+          "title": "重大协议签订（2026-06-22）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1370053&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-04-20",
+          "title": "重大协议签订、交割完成（2026-04-20）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1370053&type=8-K&dateb=&owner=include&count=40"
+        },
+        {
+          "date": "2026-03-27",
+          "title": "SEC 8-K: ANAPTYSBIO, INC  (ANAB) spin-off filing",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1370053&type=8-K&dateb=&owner=include&count=10"
+        }
+      ],
+      "status": "completed",
+      "source": "edgar",
+      "cik": "1370053",
+      "aiSummary": "AnaptysBio 完成子公司 IPO 交割，预计 2026 年 6 月 22 日签署重大协议。",
+      "parentMarketCap": 18.8,
+      "nameCN": "AnaptysBio",
       "greenblattNote": {
         "zh": "数据尚不足以判断是否符合格林布拉特分拆筛选特征，建议关注后续市值和价格数据。",
         "en": "Not enough data yet to assess this against Greenblatt's spinoff criteria — worth watching for market-cap and price data as it becomes available."
@@ -506,62 +643,6 @@
       "aiSummary": "联邦快递完成分拆交割，预计 2026 年 6 月 25 日公告进展并推进上市。",
       "parentMarketCap": 746.8,
       "nameCN": "联邦快递",
-      "greenblattNote": {
-        "zh": "数据尚不足以判断是否符合格林布拉特分拆筛选特征，建议关注后续市值和价格数据。",
-        "en": "Not enough data yet to assess this against Greenblatt's spinoff criteria — worth watching for market-cap and price data as it becomes available."
-      }
-    },
-    {
-      "ticker": "KBR",
-      "name": "KBR, INC.  (KBR)",
-      "spinoffName": "",
-      "spinoffTicker": "",
-      "type": "spinoff",
-      "exchange": "NYSE/Nasdaq",
-      "recordDate": "",
-      "distributionDate": "",
-      "announcements": [
-        {
-          "date": "2026-12-04",
-          "title": "SEC 8-K: KBR, INC.  (KBR) spin-off filing",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1357615&type=8-K&dateb=&owner=include&count=10"
-        },
-        {
-          "date": "2026-11-24",
-          "title": "重大协议签订、分拆进展公告（2026-11-24）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1357615&type=8-K&dateb=&owner=include&count=40"
-        }
-      ],
-      "status": "completed",
-      "source": "edgar",
-      "cik": "1357615",
-      "parentMarketCap": 47.2,
-      "nameCN": "",
-      "greenblattNote": {
-        "zh": "数据尚不足以判断是否符合格林布拉特分拆筛选特征，建议关注后续市值和价格数据。",
-        "en": "Not enough data yet to assess this against Greenblatt's spinoff criteria — worth watching for market-cap and price data as it becomes available."
-      }
-    },
-    {
-      "ticker": "TZIC",
-      "name": "Trinzic, Inc.  (TZIC)",
-      "spinoffName": "",
-      "spinoffTicker": "",
-      "type": "spinoff",
-      "exchange": "NYSE/Nasdaq",
-      "recordDate": "",
-      "distributionDate": "",
-      "announcements": [
-        {
-          "date": "2026-12-04",
-          "title": "SEC 8-K: Trinzic, Inc.  (TZIC) spin-off filing",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2101664&type=8-K&dateb=&owner=include&count=10"
-        }
-      ],
-      "status": "completed",
-      "source": "edgar",
-      "cik": "2101664",
-      "nameCN": "",
       "greenblattNote": {
         "zh": "数据尚不足以判断是否符合格林布拉特分拆筛选特征，建议关注后续市值和价格数据。",
         "en": "Not enough data yet to assess this against Greenblatt's spinoff criteria — worth watching for market-cap and price data as it becomes available."
@@ -1610,57 +1691,6 @@
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无独立市值和上市后价格数据，暂不构成可判断的格林布拉特信号。",
         "en": "The spinoff is still in progress — no independent market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals."
-      }
-    },
-    {
-      "ticker": "VYLR",
-      "name": "Vylor Inc.  (VYLR)",
-      "spinoffName": "",
-      "spinoffTicker": "",
-      "type": "spinoff",
-      "exchange": "NYSE/Nasdaq",
-      "recordDate": "",
-      "distributionDate": "",
-      "announcements": [
-        {
-          "date": "2026-10-13",
-          "title": "分拆进展公告（2026-10-13）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2128626&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-10-07",
-          "title": "重大协议签订（2026-10-07）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2128626&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-10-05",
-          "title": "重大协议签订、股东权益变动（2026-10-05）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2128626&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-10-01",
-          "title": "分拆进展公告（2026-10-01）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2128626&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-09-30",
-          "title": "分拆进展公告（2026-09-30）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2128626&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2026-09-25",
-          "title": "SEC 8-K: Vylor Inc.  (VYLR) spin-off filing",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2128626&type=8-K&dateb=&owner=include&count=10"
-        }
-      ],
-      "status": "completed",
-      "source": "edgar",
-      "cik": "2128626",
-      "parentMarketCap": 468.0,
-      "nameCN": "",
-      "greenblattNote": {
-        "zh": "数据尚不足以判断是否符合格林布拉特分拆筛选特征，建议关注后续市值和价格数据。",
-        "en": "Not enough data yet to assess this against Greenblatt's spinoff criteria — worth watching for market-cap and price data as it becomes available."
       }
     },
     {
@@ -3223,17 +3253,17 @@
           "spinoff": "HONA",
           "spinoffDate": "2026-06-29",
           "parentPriceAtSpin": 226.407,
-          "parentPriceNow": 224.17,
-          "parentChangePct": -1.0,
+          "parentPriceNow": 215.94,
+          "parentChangePct": -4.6,
           "spinoffPriceAtSpin": 219.66,
-          "spinoffPriceNow": 162.15,
-          "spinoffChangePct": -26.2,
+          "spinoffPriceNow": 166.48,
+          "spinoffChangePct": -24.2,
           "updatedAt": "2026-12-16"
         }
       ],
       "greenblattNote": {
-        "zh": "分拆标的市值约为母公司的70.6%，规模不算典型的'机构抛售'目标，上市后表现为-26.2%。",
-        "en": "At roughly 70.6% of parent market cap, this isn't the classic small-orphan target for institutional dumping. Post-listing performance is -26.2%."
+        "zh": "分拆标的市值约为母公司的70.6%，规模不算典型的'机构抛售'目标，上市后表现为-24.2%。",
+        "en": "At roughly 70.6% of parent market cap, this isn't the classic small-orphan target for institutional dumping. Post-listing performance is -24.2%."
       }
     },
     {
