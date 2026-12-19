@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T03:44:13.220362Z",
+  "updated": "2026-12-19T17:27:10.074614Z",
   "quotes": {
     "PDD": {
       "c": 87.51,
@@ -183,13 +183,6 @@
       "exitPrice": 9.57,
       "changePct": 4.4
     },
-    "BAC": {
-      "entryQuarter": "2020 Q1",
-      "entryPrice": 22.44,
-      "exitQuarter": "2026 Q1",
-      "exitPrice": 55.2,
-      "changePct": 146.0
-    },
     "BRK.B": {
       "entryQuarter": "2022 Q1",
       "entryPrice": 303.26,
@@ -203,6 +196,13 @@
       "exitQuarter": "2026 Q1",
       "exitPrice": 61.61,
       "changePct": 6.3
+    },
+    "BAC": {
+      "entryQuarter": "2020 Q1",
+      "entryPrice": 22.44,
+      "exitQuarter": "2026 Q1",
+      "exitPrice": 55.2,
+      "changePct": 146.0
     }
   }
 }
