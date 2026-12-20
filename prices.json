@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:27:10.074614Z",
+  "updated": "2026-12-20T03:30:35.152350Z",
   "quotes": {
     "PDD": {
       "c": 87.51,
@@ -176,13 +176,6 @@
     }
   },
   "exitPerf": {
-    "TME": {
-      "entryQuarter": "2026 Q1",
-      "entryPrice": 9.17,
-      "exitQuarter": "2026 Q3",
-      "exitPrice": 9.57,
-      "changePct": 4.4
-    },
     "BRK.B": {
       "entryQuarter": "2022 Q1",
       "entryPrice": 303.26,
@@ -196,6 +189,13 @@
       "exitQuarter": "2026 Q1",
       "exitPrice": 61.61,
       "changePct": 6.3
+    },
+    "TME": {
+      "entryQuarter": "2026 Q1",
+      "entryPrice": 9.17,
+      "exitQuarter": "2026 Q3",
+      "exitPrice": 9.57,
+      "changePct": 4.4
     },
     "BAC": {
       "entryQuarter": "2020 Q1",
