@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-20T17:47:12Z",
-  "dateFrom": "20251220",
-  "dateTo": "20261220",
+  "updatedAt": "2026-12-21T04:00:55Z",
+  "dateFrom": "20251221",
+  "dateTo": "20261221",
   "count": 40,
   "companies": [
     {
       "stockCode": "00405",
       "stockName": "越秀房產信託基金",
       "ticker": "00405.HK",
-      "lastPrice": 0.555,
+      "lastPrice": 0.54,
       "latestDate": "2026-12-18",
       "firstDate": "2026-11-23",
       "announcements": [
@@ -45,7 +45,7 @@
       "stockCode": "00123",
       "stockName": "越秀地產",
       "ticker": "00123.HK",
-      "lastPrice": 2.765,
+      "lastPrice": 2.73,
       "latestDate": "2026-12-18",
       "firstDate": "2026-11-23",
       "announcements": [
@@ -82,7 +82,7 @@
       "stockCode": "02161",
       "stockName": "健倍苗苗",
       "ticker": "02161.HK",
-      "lastPrice": 1.395,
+      "lastPrice": 1.365,
       "latestDate": "2026-12-16",
       "firstDate": "2026-07-17",
       "announcements": [
@@ -137,11 +137,11 @@
       "parentMarketCap": 2.1,
       "pricePerf": {
         "priceAtAnnouncement": 1.818,
-        "priceNow": 1.395,
-        "changePct": -23.3,
+        "priceNow": 1.365,
+        "changePct": -24.9,
         "firstAnnouncementDate": "2026-07-17",
         "currency": "HKD",
-        "updatedAt": "2026-12-20"
+        "updatedAt": "2026-12-21"
       },
       "greenblattNote": {
         "zh": "数据尚不足以判断是否符合格林布拉特分拆筛选特征，建议关注后续市值和价格数据。",
@@ -152,7 +152,7 @@
       "stockCode": "00588",
       "stockName": "北京北辰實業股份",
       "ticker": "00588.HK",
-      "lastPrice": 0.525,
+      "lastPrice": 0.505,
       "latestDate": "2026-11-27",
       "firstDate": "2026-11-27",
       "announcements": [
@@ -221,7 +221,7 @@
       "stockCode": "03347",
       "stockName": "泰格醫藥",
       "ticker": "03347.HK",
-      "lastPrice": 30.08,
+      "lastPrice": 30.6,
       "latestDate": "2026-11-17",
       "firstDate": "2026-11-09",
       "announcements": [
@@ -251,11 +251,11 @@
       "parentMarketCap": 42.5,
       "pricePerf": {
         "priceAtAnnouncement": 38.84,
-        "priceNow": 30.08,
-        "changePct": -22.6,
+        "priceNow": 30.84,
+        "changePct": -20.6,
         "firstAnnouncementDate": "2026-11-09",
         "currency": "HKD",
-        "updatedAt": "2026-12-20"
+        "updatedAt": "2026-12-21"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -298,7 +298,7 @@
       "stockCode": "09988",
       "stockName": "阿里巴巴－Ｗ",
       "ticker": "09988.HK",
-      "lastPrice": 81.45,
+      "lastPrice": 84.8,
       "latestDate": "2026-11-10",
       "firstDate": "2026-04-27",
       "announcements": [
@@ -328,11 +328,11 @@
       "parentMarketCap": 2341.7,
       "pricePerf": {
         "priceAtAnnouncement": 130.054,
-        "priceNow": 81.45,
-        "changePct": -37.4,
+        "priceNow": 85.0,
+        "changePct": -34.6,
         "firstAnnouncementDate": "2026-04-27",
         "currency": "HKD",
-        "updatedAt": "2026-12-20"
+        "updatedAt": "2026-12-21"
       },
       "greenblattNote": {
         "zh": "母公司市值约2342亿美元，规模较大，若分拆标的相对较小，未来上市后更可能出现格林布拉特所说的指数基金/机构被动卖压，值得持续关注上市后的价格走势。",
@@ -343,7 +343,7 @@
       "stockCode": "09858",
       "stockName": "優然牧業",
       "ticker": "09858.HK",
-      "lastPrice": 3.615,
+      "lastPrice": 3.495,
       "latestDate": "2026-11-09",
       "firstDate": "2026-11-09",
       "announcements": [
@@ -368,11 +368,11 @@
       "parentMarketCap": 22.9,
       "pricePerf": {
         "priceAtAnnouncement": 3.99,
-        "priceNow": 3.615,
-        "changePct": -9.4,
+        "priceNow": 3.5,
+        "changePct": -12.3,
         "firstAnnouncementDate": "2026-11-09",
         "currency": "HKD",
-        "updatedAt": "2026-12-20"
+        "updatedAt": "2026-12-21"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -383,7 +383,7 @@
       "stockCode": "01030",
       "stockName": "新城發展",
       "ticker": "01030.HK",
-      "lastPrice": 1.325,
+      "lastPrice": 1.31,
       "latestDate": "2026-11-03",
       "firstDate": "2026-03-09",
       "announcements": [
@@ -418,11 +418,11 @@
       "parentMarketCap": 13.0,
       "pricePerf": {
         "priceAtAnnouncement": 2.22,
-        "priceNow": 1.325,
-        "changePct": -40.3,
+        "priceNow": 1.31,
+        "changePct": -41.0,
         "firstAnnouncementDate": "2026-03-09",
         "currency": "HKD",
-        "updatedAt": "2026-12-20"
+        "updatedAt": "2026-12-21"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -433,7 +433,7 @@
       "stockCode": "01821",
       "stockName": "中旅港澳",
       "ticker": "01821.HK",
-      "lastPrice": 1.44,
+      "lastPrice": 1.435,
       "latestDate": "2026-10-30",
       "firstDate": "2026-10-30",
       "announcements": [
@@ -501,7 +501,7 @@
       "stockCode": "00968",
       "stockName": "信義光能",
       "ticker": "00968.HK",
-      "lastPrice": 1.745,
+      "lastPrice": 1.78,
       "latestDate": "2026-09-27",
       "firstDate": "2026-09-27",
       "announcements": [
@@ -533,7 +533,7 @@
       "stockCode": "03868",
       "stockName": "信義能源",
       "ticker": "03868.HK",
-      "lastPrice": 0.83,
+      "lastPrice": 0.8,
       "latestDate": "2026-09-27",
       "firstDate": "2026-09-27",
       "announcements": [
@@ -558,11 +558,11 @@
       "parentMarketCap": 8.5,
       "pricePerf": {
         "priceAtAnnouncement": 0.785,
-        "priceNow": 0.83,
-        "changePct": 5.7,
+        "priceNow": 0.805,
+        "changePct": 2.5,
         "firstAnnouncementDate": "2026-09-27",
         "currency": "HKD",
-        "updatedAt": "2026-12-20"
+        "updatedAt": "2026-12-21"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -573,7 +573,7 @@
       "stockCode": "00902",
       "stockName": "華能國際電力股份",
       "ticker": "00902.HK",
-      "lastPrice": 6.155,
+      "lastPrice": 6.065,
       "latestDate": "2026-09-21",
       "firstDate": "2026-04-28",
       "announcements": [
@@ -610,7 +610,7 @@
       "stockCode": "00017",
       "stockName": "新世界發展",
       "ticker": "00017.HK",
-      "lastPrice": 2.935,
+      "lastPrice": 3.35,
       "latestDate": "2026-09-21",
       "firstDate": "2026-09-17",
       "announcements": [
@@ -647,7 +647,7 @@
       "stockCode": "00688",
       "stockName": "中國海外發展",
       "ticker": "00688.HK",
-      "lastPrice": 10.7,
+      "lastPrice": 10.62,
       "latestDate": "2026-09-11",
       "firstDate": "2026-09-07",
       "announcements": [
@@ -684,7 +684,7 @@
       "stockCode": "01548",
       "stockName": "金斯瑞生物科技",
       "ticker": "01548.HK",
-      "lastPrice": 34.7,
+      "lastPrice": 38.92,
       "latestDate": "2026-09-04",
       "firstDate": "2026-09-04",
       "announcements": [
@@ -709,11 +709,11 @@
       "parentMarketCap": 91.4,
       "pricePerf": {
         "priceAtAnnouncement": 31.46,
-        "priceNow": 34.7,
-        "changePct": 10.3,
+        "priceNow": 38.72,
+        "changePct": 23.1,
         "firstAnnouncementDate": "2026-09-04",
         "currency": "HKD",
-        "updatedAt": "2026-12-20"
+        "updatedAt": "2026-12-21"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -724,7 +724,7 @@
       "stockCode": "00656",
       "stockName": "復星國際",
       "ticker": "00656.HK",
-      "lastPrice": 4.27,
+      "lastPrice": 4.31,
       "latestDate": "2026-08-28",
       "firstDate": "2026-03-26",
       "announcements": [
@@ -771,7 +771,7 @@
       "stockCode": "01070",
       "stockName": "ＴＣＬ電子",
       "ticker": "01070.HK",
-      "lastPrice": 15.91,
+      "lastPrice": 15.63,
       "latestDate": "2026-08-24",
       "firstDate": "2026-08-24",
       "announcements": [
@@ -796,11 +796,11 @@
       "parentMarketCap": 51.9,
       "pricePerf": {
         "priceAtAnnouncement": 16.07,
-        "priceNow": 15.91,
-        "changePct": -1.0,
+        "priceNow": 15.62,
+        "changePct": -2.8,
         "firstAnnouncementDate": "2026-08-24",
         "currency": "HKD",
-        "updatedAt": "2026-12-20"
+        "updatedAt": "2026-12-21"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -811,7 +811,7 @@
       "stockCode": "00358",
       "stockName": "江西銅業股份",
       "ticker": "00358.HK",
-      "lastPrice": 19.71,
+      "lastPrice": 19.53,
       "latestDate": "2026-08-06",
       "firstDate": "2026-04-30",
       "announcements": [
@@ -868,7 +868,7 @@
       "stockCode": "01171",
       "stockName": "兗礦能源",
       "ticker": "01171.HK",
-      "lastPrice": 11.88,
+      "lastPrice": 11.74,
       "latestDate": "2026-06-30",
       "firstDate": "2026-02-13",
       "announcements": [
@@ -903,11 +903,11 @@
       "parentMarketCap": 147.1,
       "pricePerf": {
         "priceAtAnnouncement": 12.771,
-        "priceNow": 11.88,
-        "changePct": -7.0,
+        "priceNow": 11.75,
+        "changePct": -8.0,
         "firstAnnouncementDate": "2026-02-13",
         "currency": "HKD",
-        "updatedAt": "2026-12-20"
+        "updatedAt": "2026-12-21"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -918,7 +918,7 @@
       "stockCode": "03337",
       "stockName": "安東油田服務",
       "ticker": "03337.HK",
-      "lastPrice": 0.655,
+      "lastPrice": 0.66,
       "latestDate": "2026-06-30",
       "firstDate": "2026-06-30",
       "announcements": [
@@ -943,11 +943,11 @@
       "parentMarketCap": 2.9,
       "pricePerf": {
         "priceAtAnnouncement": 0.83,
-        "priceNow": 0.655,
-        "changePct": -21.1,
+        "priceNow": 0.66,
+        "changePct": -20.5,
         "firstAnnouncementDate": "2026-06-30",
         "currency": "HKD",
-        "updatedAt": "2026-12-20"
+        "updatedAt": "2026-12-21"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -958,7 +958,7 @@
       "stockCode": "00836",
       "stockName": "華潤電力",
       "ticker": "00836.HK",
-      "lastPrice": 19.4,
+      "lastPrice": 19.22,
       "latestDate": "2026-06-30",
       "firstDate": "2026-04-29",
       "announcements": [
@@ -1025,7 +1025,7 @@
       "stockCode": "02196",
       "stockName": "復星醫藥",
       "ticker": "02196.HK",
-      "lastPrice": 15.43,
+      "lastPrice": 15.45,
       "latestDate": "2026-06-26",
       "firstDate": "2026-01-22",
       "announcements": [
@@ -1109,7 +1109,7 @@
         "changePct": -21.7,
         "firstAnnouncementDate": "2026-01-22",
         "currency": "HKD",
-        "updatedAt": "2026-12-20"
+        "updatedAt": "2026-12-21"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -1120,7 +1120,7 @@
       "stockCode": "01109",
       "stockName": "華潤置地",
       "ticker": "01109.HK",
-      "lastPrice": 26.42,
+      "lastPrice": 26.3,
       "latestDate": "2026-05-18",
       "firstDate": "2026-04-28",
       "announcements": [
@@ -1150,11 +1150,11 @@
       "parentMarketCap": 293.0,
       "pricePerf": {
         "priceAtAnnouncement": 29.788,
-        "priceNow": 26.42,
-        "changePct": -11.3,
+        "priceNow": 26.34,
+        "changePct": -11.6,
         "firstAnnouncementDate": "2026-04-28",
         "currency": "HKD",
-        "updatedAt": "2026-12-20"
+        "updatedAt": "2026-12-21"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -1194,7 +1194,7 @@
         "changePct": -54.3,
         "firstAnnouncementDate": "2026-05-14",
         "currency": "HKD",
-        "updatedAt": "2026-12-20"
+        "updatedAt": "2026-12-21"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -1205,7 +1205,7 @@
       "stockCode": "02899",
       "stockName": "紫金礦業",
       "ticker": "02899.HK",
-      "lastPrice": 25.04,
+      "lastPrice": 24.62,
       "latestDate": "2026-04-07",
       "firstDate": "2026-04-07",
       "announcements": [
@@ -1226,7 +1226,7 @@
       },
       "summary": "共 1 条相关公告（2026-04-07）",
       "_status": "listed",
-      "marketCap": 416.6,
+      "marketCap": 393.3,
       "parentMarketCap": 1048.3,
       "spinoffPricePerf": [
         {
@@ -1234,26 +1234,26 @@
           "spinoffName": "紫金黃金國際",
           "spinoffDate": "2025-09-30",
           "spinoffPriceAtListing": 118.055,
-          "spinoffPriceNow": 121.6,
-          "spinoffChangePct": 3.0,
+          "spinoffPriceNow": 114.8,
+          "spinoffChangePct": -2.8,
           "currency": "HKD",
           "confidence": 100,
           "autoMatched": false,
           "source": "known_db",
-          "updatedAt": "2026-12-20"
+          "updatedAt": "2026-12-21"
         }
       ],
       "pricePerf": {
         "priceAtAnnouncement": 36.135,
-        "priceNow": 25.04,
-        "changePct": -30.7,
+        "priceNow": 24.58,
+        "changePct": -32.0,
         "firstAnnouncementDate": "2026-04-07",
         "currency": "HKD",
-        "updatedAt": "2026-12-20"
+        "updatedAt": "2026-12-21"
       },
       "greenblattNote": {
-        "zh": "分拆标的市值约为母公司的39.7%，机构强制抛售的特征不算典型，上市后表现为+3.0%，暂未看到明显的格林布拉特式错杀信号。",
-        "en": "At roughly 39.7% of parent market cap, this doesn't strongly fit Greenblatt's 'unwanted small spinoff' profile. Post-listing performance is +3.0%, with no clear sign of the classic forced-selling mispricing yet."
+        "zh": "分拆标的市值约为母公司的37.5%，机构强制抛售的特征不算典型，上市后表现为-2.8%，暂未看到明显的格林布拉特式错杀信号。",
+        "en": "At roughly 37.5% of parent market cap, this doesn't strongly fit Greenblatt's 'unwanted small spinoff' profile. Post-listing performance is -2.8%, with no clear sign of the classic forced-selling mispricing yet."
       }
     },
     {
@@ -1322,7 +1322,7 @@
       "stockCode": "01530",
       "stockName": "三生製藥",
       "ticker": "01530.HK",
-      "lastPrice": 13.97,
+      "lastPrice": 13.96,
       "latestDate": "2026-03-30",
       "firstDate": "2026-03-30",
       "announcements": [
@@ -1347,11 +1347,11 @@
       "parentMarketCap": 62.0,
       "pricePerf": {
         "priceAtAnnouncement": 23.927,
-        "priceNow": 13.97,
-        "changePct": -41.6,
+        "priceNow": 13.91,
+        "changePct": -41.9,
         "firstAnnouncementDate": "2026-03-30",
         "currency": "HKD",
-        "updatedAt": "2026-12-20"
+        "updatedAt": "2026-12-21"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -1362,7 +1362,7 @@
       "stockCode": "00384",
       "stockName": "中國燃氣",
       "ticker": "00384.HK",
-      "lastPrice": 5.14,
+      "lastPrice": 5.16,
       "latestDate": "2026-03-20",
       "firstDate": "2026-03-20",
       "announcements": [
@@ -1394,7 +1394,7 @@
       "stockCode": "01523",
       "stockName": "珩灣科技",
       "ticker": "01523.HK",
-      "lastPrice": 7.12,
+      "lastPrice": 7.155,
       "latestDate": "2026-02-25",
       "firstDate": "2026-02-25",
       "announcements": [
@@ -1419,11 +1419,11 @@
       "parentMarketCap": 10.8,
       "pricePerf": {
         "priceAtAnnouncement": 8.08,
-        "priceNow": 7.12,
-        "changePct": -11.9,
+        "priceNow": 7.16,
+        "changePct": -11.4,
         "firstAnnouncementDate": "2026-02-25",
         "currency": "HKD",
-        "updatedAt": "2026-12-20"
+        "updatedAt": "2026-12-21"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -1434,7 +1434,7 @@
       "stockCode": "00041",
       "stockName": "鷹君",
       "ticker": "00041.HK",
-      "lastPrice": 13.8,
+      "lastPrice": 13.66,
       "latestDate": "2026-02-25",
       "firstDate": "2026-02-25",
       "announcements": [
@@ -1467,7 +1467,7 @@
       "stockCode": "07489",
       "stockName": "嵐圖汽車",
       "ticker": "07489.HK",
-      "lastPrice": 1.15,
+      "lastPrice": 1.17,
       "latestDate": "2026-02-12",
       "firstDate": "2026-02-12",
       "announcements": [
@@ -1488,7 +1488,7 @@
       },
       "summary": "共 1 条相关公告（2026-02-12）",
       "_status": "announced",
-      "marketCap": 5.4,
+      "marketCap": 5.6,
       "parentMarketCap": 13.0,
       "spinoffPricePerf": [
         {
@@ -1496,13 +1496,13 @@
           "spinoffName": "嵐圖汽車",
           "spinoffDate": "2026-02-12",
           "spinoffPriceAtListing": null,
-          "spinoffPriceNow": 1.15,
+          "spinoffPriceNow": 1.18,
           "spinoffChangePct": null,
           "currency": "HKD",
           "confidence": 100,
           "autoMatched": false,
           "source": "known_db",
-          "updatedAt": "2026-12-20",
+          "updatedAt": "2026-12-21",
           "note": "介紹上市，無發行價"
         }
       ],
@@ -1515,7 +1515,7 @@
       "stockCode": "03393",
       "stockName": "威勝控股",
       "ticker": "03393.HK",
-      "lastPrice": 9.23,
+      "lastPrice": 9.255,
       "latestDate": "2026-01-27",
       "firstDate": "2026-01-27",
       "announcements": [
@@ -1540,11 +1540,11 @@
       "parentMarketCap": 29.0,
       "pricePerf": {
         "priceAtAnnouncement": 23.645,
-        "priceNow": 9.23,
-        "changePct": -61.0,
+        "priceNow": 9.185,
+        "changePct": -61.2,
         "firstAnnouncementDate": "2026-01-27",
         "currency": "HKD",
-        "updatedAt": "2026-12-20"
+        "updatedAt": "2026-12-21"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -1555,7 +1555,7 @@
       "stockCode": "02382",
       "stockName": "舜宇光學科技",
       "ticker": "02382.HK",
-      "lastPrice": 66.7,
+      "lastPrice": 68.3,
       "latestDate": "2026-01-27",
       "firstDate": "2026-01-05",
       "announcements": [
@@ -1585,11 +1585,11 @@
       "parentMarketCap": 76.7,
       "pricePerf": {
         "priceAtAnnouncement": 66.756,
-        "priceNow": 66.7,
-        "changePct": -0.1,
+        "priceNow": 68.2,
+        "changePct": 2.2,
         "firstAnnouncementDate": "2026-01-05",
         "currency": "HKD",
-        "updatedAt": "2026-12-20"
+        "updatedAt": "2026-12-21"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -1600,7 +1600,7 @@
       "stockCode": "01357",
       "stockName": "美圖公司",
       "ticker": "01357.HK",
-      "lastPrice": 3.445,
+      "lastPrice": 3.69,
       "latestDate": "2026-01-26",
       "firstDate": "2026-01-26",
       "announcements": [
@@ -1625,11 +1625,11 @@
       "parentMarketCap": 26.0,
       "pricePerf": {
         "priceAtAnnouncement": 7.865,
-        "priceNow": 3.445,
-        "changePct": -56.2,
+        "priceNow": 3.685,
+        "changePct": -53.1,
         "firstAnnouncementDate": "2026-01-26",
         "currency": "HKD",
-        "updatedAt": "2026-12-20"
+        "updatedAt": "2026-12-21"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -1640,7 +1640,7 @@
       "stockCode": "02096",
       "stockName": "先聲藥業",
       "ticker": "02096.HK",
-      "lastPrice": 10.39,
+      "lastPrice": 9.46,
       "latestDate": "2026-01-09",
       "firstDate": "2026-01-09",
       "announcements": [
@@ -1665,11 +1665,11 @@
       "parentMarketCap": 39.3,
       "pricePerf": {
         "priceAtAnnouncement": 11.897,
-        "priceNow": 10.39,
-        "changePct": -12.7,
+        "priceNow": 9.5,
+        "changePct": -20.1,
         "firstAnnouncementDate": "2026-01-09",
         "currency": "HKD",
-        "updatedAt": "2026-12-20"
+        "updatedAt": "2026-12-21"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -1680,7 +1680,7 @@
       "stockCode": "09888",
       "stockName": "百度集團－ＳＷ",
       "ticker": "09888.HK",
-      "lastPrice": 60.2,
+      "lastPrice": 62.7,
       "latestDate": "2026-01-02",
       "firstDate": "2026-01-02",
       "announcements": [
@@ -1705,11 +1705,11 @@
       "parentMarketCap": 382.6,
       "pricePerf": {
         "priceAtAnnouncement": 143.8,
-        "priceNow": 60.2,
-        "changePct": -58.1,
+        "priceNow": 62.75,
+        "changePct": -56.4,
         "firstAnnouncementDate": "2026-01-02",
         "currency": "HKD",
-        "updatedAt": "2026-12-20"
+        "updatedAt": "2026-12-21"
       },
       "greenblattNote": {
         "zh": "母公司市值约383亿美元，规模较大，若分拆标的相对较小，未来上市后更可能出现格林布拉特所说的指数基金/机构被动卖压，值得持续关注上市后的价格走势。",
@@ -1720,7 +1720,7 @@
       "stockCode": "01766",
       "stockName": "中國中車",
       "ticker": "01766.HK",
-      "lastPrice": 5.855,
+      "lastPrice": 5.69,
       "latestDate": "2025-12-28",
       "firstDate": "2025-12-28",
       "announcements": [
@@ -1760,11 +1760,11 @@
       "parentMarketCap": 168.6,
       "pricePerf": {
         "priceAtAnnouncement": 5.732,
-        "priceNow": 5.855,
-        "changePct": 2.1,
+        "priceNow": 5.695,
+        "changePct": -0.6,
         "firstAnnouncementDate": "2025-12-28",
         "currency": "HKD",
-        "updatedAt": "2026-12-20"
+        "updatedAt": "2026-12-21"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
