@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-23T19:27:03.397923Z",
+  "updated": "2026-12-24T04:45:31.888187Z",
   "quotes": {
     "HCC": {
-      "c": 88.8,
+      "c": 88.82,
       "h": 90.19,
       "l": 87.33,
-      "o": 88.47,
+      "o": 88.44,
       "pc": 87.93,
-      "t": 1798053814
+      "t": 1798059600
     },
     "RIG": {
-      "c": 4.8,
+      "c": 4.79,
       "h": 4.87,
       "l": 4.73,
       "o": 4.79,
       "pc": 4.87,
-      "t": 1798054008
+      "t": 1798059600
     },
     "AMR": {
-      "c": 152.83,
+      "c": 152.98,
       "h": 155.03,
       "l": 150.33,
-      "o": 151.73,
+      "o": 151.45,
       "pc": 149.93,
-      "t": 1798053792
+      "t": 1798059600
     },
     "KSPI": {
-      "c": 88.84,
-      "h": 88.98,
+      "c": 88.89,
+      "h": 89.07,
       "l": 88.21,
-      "o": 88.94,
+      "o": 88.93,
       "pc": 88.14,
-      "t": 1798053963
+      "t": 1798059600
     }
   },
   "costBasis": {
@@ -100,13 +100,6 @@
     }
   },
   "exitPerf": {
-    "GS": {
-      "entryQuarter": "2013 Q2",
-      "entryPrice": 151.25,
-      "exitQuarter": "2014 Q2",
-      "exitPrice": 127.4,
-      "changePct": -15.8
-    },
     "CHK": {
       "entryQuarter": "2013 Q2",
       "entryPrice": 20.38,
@@ -121,12 +114,12 @@
       "exitPrice": 50.45,
       "changePct": -93.4
     },
-    "BRK.B": {
-      "entryQuarter": "2014 Q1",
-      "entryPrice": 131.47,
-      "exitQuarter": "2016 Q3",
-      "exitPrice": 146.28,
-      "changePct": 11.3
+    "GS": {
+      "entryQuarter": "2013 Q2",
+      "entryPrice": 151.25,
+      "exitQuarter": "2014 Q2",
+      "exitPrice": 127.4,
+      "changePct": -15.8
     },
     "C": {
       "entryQuarter": "2013 Q2",
@@ -134,6 +127,13 @@
       "exitQuarter": "2015 Q1",
       "exitPrice": 37.55,
       "changePct": -21.7
+    },
+    "BRK.B": {
+      "entryQuarter": "2014 Q1",
+      "entryPrice": 131.47,
+      "exitQuarter": "2016 Q3",
+      "exitPrice": 146.28,
+      "changePct": 11.3
     }
   }
 }

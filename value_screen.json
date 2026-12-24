@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23T19:34:15.895059+00:00",
+  "generatedAt": "2026-12-24T04:52:33.060212+00:00",
   "candidates": [
     {
       "ticker": "KHC",
       "name": "KRAFT HEINZ CO",
       "cnName": "卡夫亨氏",
       "sector": "消费",
-      "mos": 51.5,
-      "price": 23.83,
+      "mos": 51.4,
+      "price": 23.9,
       "buy": 49.17,
       "atAvg": 49.17,
       "investors": [
@@ -26,8 +26,8 @@
       "name": "APPLIED MATLS INC",
       "cnName": "应用材料",
       "sector": "半导体",
-      "mos": 32.4,
-      "price": 297.68,
+      "mos": 31.4,
+      "price": 302.12,
       "buy": 440.27,
       "atAvg": 440.27,
       "investors": [
@@ -46,8 +46,8 @@
       "name": "HERTZ GLOBAL HLDGS INC",
       "cnName": "赫兹全球控股",
       "sector": "消费",
-      "mos": 78.2,
-      "price": 0.94,
+      "mos": 78.0,
+      "price": 0.95,
       "buy": 4.32,
       "atAvg": 3.5,
       "investors": [
@@ -66,8 +66,8 @@
       "name": "LENNAR CORP",
       "cnName": "莱纳建筑",
       "sector": "工业",
-      "mos": 19.2,
-      "price": 62.78,
+      "mos": 18.5,
+      "price": 63.32,
       "buy": 77.69,
       "atAvg": 85.21,
       "investors": [
@@ -93,8 +93,8 @@
       "name": "NVIDIA CORPORATION",
       "cnName": "英伟达",
       "sector": "半导体",
-      "mos": 18.4,
-      "price": 138.68,
+      "mos": 17.1,
+      "price": 140.81,
       "buy": 169.87,
       "atAvg": 169.28,
       "investors": [
@@ -120,8 +120,8 @@
       "name": "GDS HLDGS LTD",
       "cnName": "万国数据",
       "sector": "科技",
-      "mos": 56.8,
-      "price": 13.64,
+      "mos": 56.1,
+      "price": 13.84,
       "buy": 31.54,
       "atAvg": 10.85,
       "investors": [
@@ -140,8 +140,8 @@
       "name": "ACM RESH INC",
       "cnName": "雅客股份",
       "sector": "半导体",
-      "mos": 46.2,
-      "price": 36.69,
+      "mos": 45.5,
+      "price": 37.18,
       "buy": 68.25,
       "atAvg": 38.34,
       "investors": [
@@ -160,8 +160,8 @@
       "name": "UBER TECHNOLOGIES INC",
       "cnName": "优步",
       "sector": "科技",
-      "mos": 11.1,
-      "price": 61.37,
+      "mos": 11.3,
+      "price": 61.22,
       "buy": 69.04,
       "atAvg": 65.66,
       "investors": [
@@ -176,32 +176,12 @@
       "totalHolders": 2
     },
     {
-      "ticker": "LRCX",
-      "name": "LAM RESEARCH CORP",
-      "cnName": "拉姆研究",
-      "sector": "半导体",
-      "mos": 33.3,
-      "price": 179.14,
-      "buy": 268.67,
-      "atAvg": 151.51,
-      "investors": [
-        {
-          "id": "tepper",
-          "name": "大卫·泰珀",
-          "nameEn": "David Tepper",
-          "weight": 2.7,
-          "chg": "added"
-        }
-      ],
-      "totalHolders": 1
-    },
-    {
       "ticker": "NUVB",
       "name": "NUVATION BIO INC",
       "cnName": "努瓦生科",
       "sector": "医药",
-      "mos": 41.0,
-      "price": 5.52,
+      "mos": 41.6,
+      "price": 5.46,
       "buy": 9.35,
       "atAvg": 9.35,
       "investors": [
@@ -216,12 +196,32 @@
       "totalHolders": 1
     },
     {
+      "ticker": "LRCX",
+      "name": "LAM RESEARCH CORP",
+      "cnName": "拉姆研究",
+      "sector": "半导体",
+      "mos": 32.5,
+      "price": 181.28,
+      "buy": 268.67,
+      "atAvg": 151.51,
+      "investors": [
+        {
+          "id": "tepper",
+          "name": "大卫·泰珀",
+          "nameEn": "David Tepper",
+          "weight": 2.7,
+          "chg": "added"
+        }
+      ],
+      "totalHolders": 1
+    },
+    {
       "ticker": "FIS",
       "name": "FIDELITY NATL INFORMATION SV",
       "cnName": "Fidelity 国家信息服务",
       "sector": "金融服务",
       "mos": 30.3,
-      "price": 24.62,
+      "price": 24.6,
       "buy": 35.31,
       "atAvg": 35.39,
       "investors": [
@@ -240,8 +240,8 @@
       "name": "BUILDERS FIRSTSOURCE INC",
       "cnName": "建筑商FirstSource",
       "sector": "工业",
-      "mos": 22.6,
-      "price": 46.62,
+      "mos": 22.2,
+      "price": 46.9,
       "buy": 60.25,
       "atAvg": 103.86,
       "investors": [
@@ -260,8 +260,8 @@
       "name": "SEAPORT ENTMT GROUP INC",
       "cnName": "Seaport 娱乐集团",
       "sector": "地产",
-      "mos": 29.3,
-      "price": 18.8,
+      "mos": 29.0,
+      "price": 18.88,
       "buy": 26.61,
       "atAvg": 25.86,
       "investors": [
@@ -280,8 +280,8 @@
       "name": "TRIPADVISOR INC",
       "cnName": "Tripadvisor, Inc.",
       "sector": "消费",
-      "mos": 18.6,
-      "price": 7.34,
+      "mos": 19.4,
+      "price": 7.27,
       "buy": 9.02,
       "atAvg": 9.02,
       "investors": [
@@ -300,8 +300,8 @@
       "name": "MELCO RESORTS AND ENTMNT LTD",
       "cnName": "美高梅",
       "sector": "娱乐",
-      "mos": 25.4,
-      "price": 3.67,
+      "mos": 26.2,
+      "price": 3.63,
       "buy": 4.92,
       "atAvg": 5.87,
       "investors": [
@@ -320,8 +320,8 @@
       "name": "ASML HLDG NV",
       "cnName": "阿斯麦",
       "sector": "半导体",
-      "mos": 14.7,
-      "price": 1355.87,
+      "mos": 14.1,
+      "price": 1365.01,
       "buy": 1588.88,
       "atAvg": 1289.27,
       "investors": [
@@ -340,8 +340,8 @@
       "name": "BAIDU INC",
       "cnName": "百度",
       "sector": "互联网",
-      "mos": 41.6,
-      "price": 62.77,
+      "mos": 41.5,
+      "price": 62.84,
       "buy": 107.42,
       "atAvg": 104.16,
       "investors": [
@@ -360,8 +360,8 @@
       "name": "SLM CORP",
       "cnName": "萨利美",
       "sector": "金融服务",
-      "mos": 20.6,
-      "price": 15.33,
+      "mos": 21.2,
+      "price": 15.22,
       "buy": 19.31,
       "atAvg": 26.08,
       "investors": [
@@ -380,8 +380,8 @@
       "name": "HDFC BANK LTD",
       "cnName": "印度住房金融",
       "sector": "金融/银行",
-      "mos": 19.0,
-      "price": 28.21,
+      "mos": 18.9,
+      "price": 28.23,
       "buy": 34.83,
       "atAvg": 28.29,
       "investors": [
@@ -400,8 +400,8 @@
       "name": "EAGLE MATLS INC",
       "cnName": "鹰材料",
       "sector": "工业",
-      "mos": 17.1,
-      "price": 169.29,
+      "mos": 16.7,
+      "price": 169.98,
       "buy": 204.1,
       "atAvg": 213.46,
       "investors": [
@@ -420,8 +420,8 @@
       "name": "FAIR ISAAC CORP",
       "cnName": "公平信息公司",
       "sector": "科技",
-      "mos": 16.2,
-      "price": 626.18,
+      "mos": 16.4,
+      "price": 625.23,
       "buy": 747.48,
       "atAvg": 1290.74,
       "investors": [
@@ -436,32 +436,12 @@
       "totalHolders": 1
     },
     {
-      "ticker": "NVR",
-      "name": "NVR INC",
-      "cnName": "NVR, Inc.",
-      "sector": "工业",
-      "mos": 13.6,
-      "price": 4798.91,
-      "buy": 5554.29,
-      "atAvg": 5554.29,
-      "investors": [
-        {
-          "id": "buffett",
-          "name": "巴菲特",
-          "nameEn": "Buffett",
-          "weight": 0.0,
-          "chg": "hold"
-        }
-      ],
-      "totalHolders": 1
-    },
-    {
       "ticker": "MRP",
       "name": "MILLROSE PPTYS INC",
       "cnName": "密罗斯地产",
       "sector": "金融服务",
-      "mos": 13.5,
-      "price": 23.62,
+      "mos": 13.4,
+      "price": 23.66,
       "buy": 27.31,
       "atAvg": 21.27,
       "investors": [
@@ -476,12 +456,32 @@
       "totalHolders": 1
     },
     {
+      "ticker": "NVR",
+      "name": "NVR INC",
+      "cnName": "NVR, Inc.",
+      "sector": "工业",
+      "mos": 13.1,
+      "price": 4828.59,
+      "buy": 5554.29,
+      "atAvg": 5554.29,
+      "investors": [
+        {
+          "id": "buffett",
+          "name": "巴菲特",
+          "nameEn": "Buffett",
+          "weight": 0.0,
+          "chg": "hold"
+        }
+      ],
+      "totalHolders": 1
+    },
+    {
       "ticker": "UHAL.B",
       "name": "U HAUL HOLDING COMPANY",
       "cnName": "U HAUL HOLDING COMPANY",
       "sector": "工业",
-      "mos": 12.9,
-      "price": 46.05,
+      "mos": 12.1,
+      "price": 46.47,
       "buy": 52.85,
       "atAvg": 54.98,
       "investors": [
@@ -500,8 +500,8 @@
       "name": "NEW ORIENTAL ED & TECHNOLOGY",
       "cnName": "新东方",
       "sector": "教育",
-      "mos": 12.2,
-      "price": 45.37,
+      "mos": 12.1,
+      "price": 45.4,
       "buy": 51.67,
       "atAvg": 51.15,
       "investors": [
@@ -520,8 +520,8 @@
       "name": "MACYS INC",
       "cnName": "梅西百货",
       "sector": "消费",
-      "mos": 12.0,
-      "price": 18.18,
+      "mos": 11.7,
+      "price": 18.24,
       "buy": 20.65,
       "atAvg": 17.89,
       "investors": [
@@ -540,8 +540,8 @@
       "name": "LIBERTY CAP CORP",
       "cnName": "自由资本",
       "sector": "通讯",
-      "mos": 20.3,
-      "price": 24.1,
+      "mos": 20.5,
+      "price": 24.04,
       "buy": 30.24,
       "atAvg": 30.24,
       "investors": [
@@ -560,8 +560,8 @@
       "name": "NRG ENERGY INC",
       "cnName": "NRG能源",
       "sector": "能源",
-      "mos": 14.1,
-      "price": 108.9,
+      "mos": 14.2,
+      "price": 108.79,
       "buy": 126.76,
       "atAvg": 80.6,
       "investors": [
@@ -582,7 +582,7 @@
         "investor": "帕伯莱",
         "investorEn": "Pabrai",
         "id": "pabrai",
-        "mos": 4.0
+        "mos": 4.2
       }
     ],
     "AMR": [
@@ -590,7 +590,7 @@
         "investor": "帕伯莱",
         "investorEn": "Pabrai",
         "id": "pabrai",
-        "mos": 9.9
+        "mos": 9.8
       }
     ],
     "CRDO": [
@@ -598,7 +598,7 @@
         "investor": "段永平",
         "investorEn": "Duan",
         "id": "duan",
-        "mos": 2.8
+        "mos": 0.2
       }
     ],
     "MU": [
@@ -606,15 +606,7 @@
         "investor": "大卫·泰珀",
         "investorEn": "David Tepper",
         "id": "tepper",
-        "mos": 4.0
-      }
-    ],
-    "TSM": [
-      {
-        "investor": "大卫·泰珀",
-        "investorEn": "David Tepper",
-        "id": "tepper",
-        "mos": 0.7
+        "mos": 3.7
       }
     ],
     "IEMG": [
@@ -622,7 +614,7 @@
         "investor": "大卫·泰珀",
         "investorEn": "David Tepper",
         "id": "tepper",
-        "mos": 2.8
+        "mos": 2.3
       }
     ],
     "GOOG": [
@@ -630,19 +622,19 @@
         "investor": "大卫·泰珀",
         "investorEn": "David Tepper",
         "id": "tepper",
-        "mos": 7.5
+        "mos": 7.4
       },
       {
         "investor": "巴菲特",
         "investorEn": "Buffett",
         "id": "buffett",
-        "mos": 7.5
+        "mos": 7.4
       },
       {
         "investor": "塞斯·克拉曼",
         "investorEn": "Seth Klarman",
         "id": "klarman",
-        "mos": 7.5
+        "mos": 7.4
       }
     ],
     "ORCL": [
@@ -650,7 +642,7 @@
         "investor": "大卫·泰珀",
         "investorEn": "David Tepper",
         "id": "tepper",
-        "mos": 3.1
+        "mos": 3.4
       }
     ],
     "GOOGL": [
@@ -658,7 +650,7 @@
         "investor": "巴菲特",
         "investorEn": "Buffett",
         "id": "buffett",
-        "mos": 6.9
+        "mos": 6.8
       }
     ],
     "DHI": [
@@ -666,13 +658,13 @@
         "investor": "巴菲特",
         "investorEn": "Buffett",
         "id": "buffett",
-        "mos": 5.3
+        "mos": 4.9
       },
       {
         "investor": "格伦·格林伯格",
         "investorEn": "Glenn Greenberg",
         "id": "greenberg",
-        "mos": 4.7
+        "mos": 4.2
       }
     ],
     "BN": [
@@ -680,13 +672,13 @@
         "investor": "查克·阿克瑞",
         "investorEn": "Chuck Akre",
         "id": "akre",
-        "mos": 2.2
+        "mos": 2.1
       },
       {
         "investor": "比尔·阿克曼",
         "investorEn": "Bill Ackman",
         "id": "ackman",
-        "mos": 2.2
+        "mos": 2.1
       }
     ],
     "NOW": [
@@ -694,7 +686,7 @@
         "investor": "查克·阿克瑞",
         "investorEn": "Chuck Akre",
         "id": "akre",
-        "mos": 9.3
+        "mos": 9.8
       }
     ],
     "CRM": [
@@ -702,7 +694,7 @@
         "investor": "查克·阿克瑞",
         "investorEn": "Chuck Akre",
         "id": "akre",
-        "mos": 9.5
+        "mos": 9.6
       }
     ],
     "GSHD": [
@@ -710,7 +702,7 @@
         "investor": "查克·阿克瑞",
         "investorEn": "Chuck Akre",
         "id": "akre",
-        "mos": 9.0
+        "mos": 8.7
       }
     ],
     "SGI": [
@@ -718,7 +710,7 @@
         "investor": "格伦·格林伯格",
         "investorEn": "Glenn Greenberg",
         "id": "greenberg",
-        "mos": 7.5
+        "mos": 6.6
       }
     ],
     "UBER": [
@@ -726,7 +718,7 @@
         "investor": "比尔·阿克曼",
         "investorEn": "Bill Ackman",
         "id": "ackman",
-        "mos": 5.0
+        "mos": 5.1
       }
     ],
     "LAD": [
@@ -734,7 +726,7 @@
         "investor": "大卫·艾布拉姆斯",
         "investorEn": "David Abrams",
         "id": "abrams",
-        "mos": 1.9
+        "mos": 3.3
       }
     ],
     "ABG": [
@@ -742,7 +734,7 @@
         "investor": "大卫·艾布拉姆斯",
         "investorEn": "David Abrams",
         "id": "abrams",
-        "mos": 6.8
+        "mos": 8.3
       }
     ],
     "OZK": [
@@ -750,7 +742,7 @@
         "investor": "布鲁斯·伯科威茨",
         "investorEn": "Bruce Berkowitz",
         "id": "berkowitz",
-        "mos": 6.3
+        "mos": 5.9
       }
     ],
     "CF": [
@@ -758,7 +750,7 @@
         "investor": "布鲁斯·伯科威茨",
         "investorEn": "Bruce Berkowitz",
         "id": "berkowitz",
-        "mos": 1.5
+        "mos": 2.0
       }
     ],
     "RYN": [
@@ -766,7 +758,7 @@
         "investor": "梅森·霍金斯",
         "investorEn": "Mason Hawkins",
         "id": "hawkins",
-        "mos": 1.8
+        "mos": 1.1
       }
     ],
     "IAC": [
@@ -782,7 +774,7 @@
         "investor": "梅森·霍金斯",
         "investorEn": "Mason Hawkins",
         "id": "hawkins",
-        "mos": 2.7
+        "mos": 3.5
       }
     ],
     "SHEN": [
@@ -790,7 +782,7 @@
         "investor": "梅森·霍金斯",
         "investorEn": "Mason Hawkins",
         "id": "hawkins",
-        "mos": 4.3
+        "mos": 5.9
       }
     ],
     "MGM": [
@@ -798,7 +790,7 @@
         "investor": "梅森·霍金斯",
         "investorEn": "Mason Hawkins",
         "id": "hawkins",
-        "mos": 5.3
+        "mos": 5.7
       }
     ],
     "WTM": [
@@ -806,7 +798,7 @@
         "investor": "梅森·霍金斯",
         "investorEn": "Mason Hawkins",
         "id": "hawkins",
-        "mos": 1.8
+        "mos": 1.6
       }
     ],
     "POST": [
@@ -814,7 +806,7 @@
         "investor": "梅森·霍金斯",
         "investorEn": "Mason Hawkins",
         "id": "hawkins",
-        "mos": 4.8
+        "mos": 4.5
       }
     ],
     "PYPL": [
@@ -822,15 +814,7 @@
         "investor": "梅森·霍金斯",
         "investorEn": "Mason Hawkins",
         "id": "hawkins",
-        "mos": 5.7
-      }
-    ],
-    "LAZ": [
-      {
-        "investor": "梅森·霍金斯",
-        "investorEn": "Mason Hawkins",
-        "id": "hawkins",
-        "mos": 0.3
+        "mos": 5.5
       }
     ]
   }
