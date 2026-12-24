@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T04:56:28Z",
+  "updatedAt": "2026-12-24T19:32:54Z",
   "dateFrom": "20251224",
   "dateTo": "20261224",
   "count": 41,
@@ -169,8 +169,8 @@
       "parentMarketCap": 2.1,
       "pricePerf": {
         "priceAtAnnouncement": 1.818,
-        "priceNow": 1.375,
-        "changePct": -24.4,
+        "priceNow": 1.37,
+        "changePct": -24.6,
         "firstAnnouncementDate": "2026-07-17",
         "currency": "HKD",
         "updatedAt": "2026-12-24"
@@ -283,8 +283,8 @@
       "parentMarketCap": 42.5,
       "pricePerf": {
         "priceAtAnnouncement": 38.84,
-        "priceNow": 31.96,
-        "changePct": -17.7,
+        "priceNow": 31.02,
+        "changePct": -20.1,
         "firstAnnouncementDate": "2026-11-09",
         "currency": "HKD",
         "updatedAt": "2026-12-24"
@@ -360,8 +360,8 @@
       "parentMarketCap": 2341.7,
       "pricePerf": {
         "priceAtAnnouncement": 130.054,
-        "priceNow": 83.75,
-        "changePct": -35.6,
+        "priceNow": 83.85,
+        "changePct": -35.5,
         "firstAnnouncementDate": "2026-04-27",
         "currency": "HKD",
         "updatedAt": "2026-12-24"
@@ -400,8 +400,8 @@
       "parentMarketCap": 22.9,
       "pricePerf": {
         "priceAtAnnouncement": 3.99,
-        "priceNow": 3.58,
-        "changePct": -10.3,
+        "priceNow": 3.61,
+        "changePct": -9.5,
         "firstAnnouncementDate": "2026-11-09",
         "currency": "HKD",
         "updatedAt": "2026-12-24"
@@ -590,8 +590,8 @@
       "parentMarketCap": 8.5,
       "pricePerf": {
         "priceAtAnnouncement": 0.785,
-        "priceNow": 0.775,
-        "changePct": -1.3,
+        "priceNow": 0.78,
+        "changePct": -0.6,
         "firstAnnouncementDate": "2026-09-27",
         "currency": "HKD",
         "updatedAt": "2026-12-24"
@@ -741,8 +741,8 @@
       "parentMarketCap": 91.4,
       "pricePerf": {
         "priceAtAnnouncement": 31.46,
-        "priceNow": 38.2,
-        "changePct": 21.4,
+        "priceNow": 36.94,
+        "changePct": 17.4,
         "firstAnnouncementDate": "2026-09-04",
         "currency": "HKD",
         "updatedAt": "2026-12-24"
@@ -828,8 +828,8 @@
       "parentMarketCap": 51.9,
       "pricePerf": {
         "priceAtAnnouncement": 16.07,
-        "priceNow": 17.13,
-        "changePct": 6.6,
+        "priceNow": 16.63,
+        "changePct": 3.5,
         "firstAnnouncementDate": "2026-08-24",
         "currency": "HKD",
         "updatedAt": "2026-12-24"
@@ -935,8 +935,8 @@
       "parentMarketCap": 147.1,
       "pricePerf": {
         "priceAtAnnouncement": 12.771,
-        "priceNow": 11.91,
-        "changePct": -6.7,
+        "priceNow": 11.98,
+        "changePct": -6.2,
         "firstAnnouncementDate": "2026-02-13",
         "currency": "HKD",
         "updatedAt": "2026-12-24"
@@ -1137,8 +1137,8 @@
       "parentMarketCap": 57.2,
       "pricePerf": {
         "priceAtAnnouncement": 19.704,
-        "priceNow": 16.1,
-        "changePct": -18.3,
+        "priceNow": 15.93,
+        "changePct": -19.2,
         "firstAnnouncementDate": "2026-01-22",
         "currency": "HKD",
         "updatedAt": "2026-12-24"
@@ -1222,8 +1222,8 @@
       "parentMarketCap": 2.7,
       "pricePerf": {
         "priceAtAnnouncement": 2.778,
-        "priceNow": 1.3,
-        "changePct": -53.2,
+        "priceNow": 1.19,
+        "changePct": -57.2,
         "firstAnnouncementDate": "2026-05-14",
         "currency": "HKD",
         "updatedAt": "2026-12-24"
@@ -1266,8 +1266,8 @@
           "spinoffName": "紫金黃金國際",
           "spinoffDate": "2025-09-30",
           "spinoffPriceAtListing": 118.055,
-          "spinoffPriceNow": 114.1,
-          "spinoffChangePct": -3.4,
+          "spinoffPriceNow": 113.3,
+          "spinoffChangePct": -4.0,
           "currency": "HKD",
           "confidence": 100,
           "autoMatched": false,
@@ -1277,15 +1277,15 @@
       ],
       "pricePerf": {
         "priceAtAnnouncement": 36.135,
-        "priceNow": 24.98,
-        "changePct": -30.9,
+        "priceNow": 24.9,
+        "changePct": -31.1,
         "firstAnnouncementDate": "2026-04-07",
         "currency": "HKD",
         "updatedAt": "2026-12-24"
       },
       "greenblattNote": {
-        "zh": "分拆标的市值约为母公司的37.3%，机构强制抛售的特征不算典型，上市后表现为-3.4%，暂未看到明显的格林布拉特式错杀信号。",
-        "en": "At roughly 37.3% of parent market cap, this doesn't strongly fit Greenblatt's 'unwanted small spinoff' profile. Post-listing performance is -3.4%, with no clear sign of the classic forced-selling mispricing yet."
+        "zh": "分拆标的市值约为母公司的37.3%，机构强制抛售的特征不算典型，上市后表现为-4.0%，暂未看到明显的格林布拉特式错杀信号。",
+        "en": "At roughly 37.3% of parent market cap, this doesn't strongly fit Greenblatt's 'unwanted small spinoff' profile. Post-listing performance is -4.0%, with no clear sign of the classic forced-selling mispricing yet."
       }
     },
     {
@@ -1451,8 +1451,8 @@
       "parentMarketCap": 10.8,
       "pricePerf": {
         "priceAtAnnouncement": 8.08,
-        "priceNow": 7.345,
-        "changePct": -9.1,
+        "priceNow": 7.2,
+        "changePct": -10.9,
         "firstAnnouncementDate": "2026-02-25",
         "currency": "HKD",
         "updatedAt": "2026-12-24"
@@ -1528,7 +1528,7 @@
           "spinoffName": "嵐圖汽車",
           "spinoffDate": "2026-02-12",
           "spinoffPriceAtListing": null,
-          "spinoffPriceNow": 1.18,
+          "spinoffPriceNow": 1.145,
           "spinoffChangePct": null,
           "currency": "HKD",
           "confidence": 100,
@@ -1572,8 +1572,8 @@
       "parentMarketCap": 29.0,
       "pricePerf": {
         "priceAtAnnouncement": 23.645,
-        "priceNow": 9.35,
-        "changePct": -60.5,
+        "priceNow": 9.28,
+        "changePct": -60.8,
         "firstAnnouncementDate": "2026-01-27",
         "currency": "HKD",
         "updatedAt": "2026-12-24"
@@ -1617,8 +1617,8 @@
       "parentMarketCap": 76.7,
       "pricePerf": {
         "priceAtAnnouncement": 66.756,
-        "priceNow": 66.85,
-        "changePct": 0.1,
+        "priceNow": 65.2,
+        "changePct": -2.3,
         "firstAnnouncementDate": "2026-01-05",
         "currency": "HKD",
         "updatedAt": "2026-12-24"
@@ -1657,8 +1657,8 @@
       "parentMarketCap": 26.0,
       "pricePerf": {
         "priceAtAnnouncement": 7.865,
-        "priceNow": 3.64,
-        "changePct": -53.7,
+        "priceNow": 3.59,
+        "changePct": -54.4,
         "firstAnnouncementDate": "2026-01-26",
         "currency": "HKD",
         "updatedAt": "2026-12-24"
@@ -1697,8 +1697,8 @@
       "parentMarketCap": 39.3,
       "pricePerf": {
         "priceAtAnnouncement": 11.897,
-        "priceNow": 9.445,
-        "changePct": -20.6,
+        "priceNow": 9.53,
+        "changePct": -19.9,
         "firstAnnouncementDate": "2026-01-09",
         "currency": "HKD",
         "updatedAt": "2026-12-24"
@@ -1737,8 +1737,8 @@
       "parentMarketCap": 382.6,
       "pricePerf": {
         "priceAtAnnouncement": 143.8,
-        "priceNow": 62.05,
-        "changePct": -56.8,
+        "priceNow": 62.55,
+        "changePct": -56.5,
         "firstAnnouncementDate": "2026-01-02",
         "currency": "HKD",
         "updatedAt": "2026-12-24"
@@ -1792,8 +1792,8 @@
       "parentMarketCap": 168.6,
       "pricePerf": {
         "priceAtAnnouncement": 5.732,
-        "priceNow": 5.635,
-        "changePct": -1.7,
+        "priceNow": 5.78,
+        "changePct": 0.8,
         "firstAnnouncementDate": "2025-12-28",
         "currency": "HKD",
         "updatedAt": "2026-12-24"

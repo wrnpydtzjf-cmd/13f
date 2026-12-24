@@ -1,142 +1,142 @@
 {
-  "updated": "2026-12-24T04:46:16.076248Z",
+  "updated": "2026-12-24T19:23:01.595098Z",
   "quotes": {
     "MU": {
-      "c": 771.03,
-      "h": 778.65,
-      "l": 755.5,
-      "o": 760.97,
-      "pc": 773.91,
-      "t": 1798059600
+      "c": 760.23,
+      "h": 783.35,
+      "l": 755.28,
+      "o": 766.46,
+      "pc": 771.03,
+      "t": 1798140131
     },
     "AMZN": {
-      "c": 273.24,
-      "h": 273.5,
-      "l": 270.01,
-      "o": 273.1,
-      "pc": 272.83,
-      "t": 1798059600
+      "c": 274.25,
+      "h": 275.6,
+      "l": 273.15,
+      "o": 274.46,
+      "pc": 273.24,
+      "t": 1798140120
     },
     "TSM": {
-      "c": 349.85,
-      "h": 350.35,
-      "l": 338.97,
-      "o": 339.53,
-      "pc": 347.09,
-      "t": 1798059600
+      "c": 348.15,
+      "h": 352.81,
+      "l": 346.88,
+      "o": 350.34,
+      "pc": 349.85,
+      "t": 1798140022
     },
     "?SPACE EXPLORATION TECHN CORP": {
       "error": true
     },
     "UBER": {
-      "c": 61.22,
-      "h": 61.62,
-      "l": 60.57,
-      "o": 61.01,
-      "pc": 60.92,
-      "t": 1798059600
+      "c": 61.69,
+      "h": 61.73,
+      "l": 61.24,
+      "o": 61.39,
+      "pc": 61.22,
+      "t": 1798139899
     },
     "NVDA": {
-      "c": 140.81,
-      "h": 141.33,
-      "l": 133.61,
-      "o": 133.91,
-      "pc": 134.93,
-      "t": 1798059600
+      "c": 141.86,
+      "h": 143.57,
+      "l": 139.88,
+      "o": 140.41,
+      "pc": 140.81,
+      "t": 1798140131
     },
     "IEMG": {
-      "c": 69.41,
-      "h": 69.43,
-      "l": 68.39,
-      "o": 68.45,
-      "pc": 69.11,
-      "t": 1798059600
+      "c": 69.55,
+      "h": 69.81,
+      "l": 69.19,
+      "o": 69.27,
+      "pc": 69.41,
+      "t": 1798139249
     },
     "META": {
-      "c": 730.22,
-      "h": 737,
-      "l": 722.76,
-      "o": 735.03,
-      "pc": 732.04,
-      "t": 1798059600
+      "c": 736.93,
+      "h": 744.64,
+      "l": 729.51,
+      "o": 731.55,
+      "pc": 730.22,
+      "t": 1798140119
     },
     "GOOG": {
-      "c": 285.5,
-      "h": 286.5,
-      "l": 283.08,
-      "o": 285.85,
-      "pc": 286.02,
-      "t": 1798059600
+      "c": 289.24,
+      "h": 289.39,
+      "l": 286.61,
+      "o": 286.61,
+      "pc": 285.5,
+      "t": 1798140129
     },
     "VST": {
-      "c": 147.92,
-      "h": 151.73,
-      "l": 147.5,
-      "o": 148.22,
-      "pc": 148.22,
-      "t": 1798059600
+      "c": 148.77,
+      "h": 149.69,
+      "l": 147.02,
+      "o": 148.25,
+      "pc": 147.92,
+      "t": 1798139975
     },
     "LRCX": {
-      "c": 181.28,
-      "h": 181.72,
-      "l": 175.3,
-      "o": 177.3,
-      "pc": 180.08,
-      "t": 1798059600
+      "c": 179.08,
+      "h": 181.7,
+      "l": 177.36,
+      "o": 181.09,
+      "pc": 181.28,
+      "t": 1798140150
     },
     "BABA": {
-      "c": 85.12,
-      "h": 85.27,
-      "l": 83.95,
-      "o": 84.82,
-      "pc": 84.65,
-      "t": 1798059600
+      "c": 85.31,
+      "h": 85.98,
+      "l": 85.15,
+      "o": 85.61,
+      "pc": 85.12,
+      "t": 1798140076
     },
     "ORCL": {
-      "c": 117.82,
-      "h": 118.5,
-      "l": 115.61,
-      "o": 117.15,
-      "pc": 118.06,
-      "t": 1798059600
+      "c": 120.07,
+      "h": 120.81,
+      "l": 118.9,
+      "o": 119.67,
+      "pc": 117.82,
+      "t": 1798140154
     },
     "?BOEING CO": {
       "error": true
     },
     "NRG": {
-      "c": 108.79,
-      "h": 109.92,
-      "l": 107.13,
-      "o": 107.85,
-      "pc": 107.82,
-      "t": 1798059600
+      "c": 109.48,
+      "h": 110.5,
+      "l": 108.5,
+      "o": 109.02,
+      "pc": 108.79,
+      "t": 1798139315
     },
     "ASML": {
-      "c": 1365.01,
-      "h": 1368.69,
-      "l": 1333.73,
-      "o": 1339.83,
-      "pc": 1350,
-      "t": 1798059600
+      "c": 1344.58,
+      "h": 1363.46,
+      "l": 1334.28,
+      "o": 1360.62,
+      "pc": 1365.01,
+      "t": 1798140008
     },
     "AMAT": {
-      "c": 302.12,
-      "h": 303.74,
-      "l": 290.6,
-      "o": 295.9,
-      "pc": 299.94,
-      "t": 1798059600
+      "c": 297.56,
+      "h": 302.48,
+      "l": 294.43,
+      "o": 301.52,
+      "pc": 302.12,
+      "t": 1798139494
     },
     "?COREWEAVE INC": {
       "error": true
     },
     "BIDU": {
-      "c": 62.84,
-      "h": 63.49,
-      "l": 62.32,
-      "o": 63.24,
-      "pc": 63.14,
-      "t": 1798059600
+      "c": 63.43,
+      "h": 63.64,
+      "l": 62.83,
+      "o": 63.28,
+      "pc": 62.84,
+      "t": 1798136825
     },
     "?MODINE MFG CO": {
       "error": true
@@ -145,28 +145,28 @@
       "error": true
     },
     "PCG": {
-      "c": 14.79,
-      "h": 14.84,
-      "l": 14.71,
-      "o": 14.79,
-      "pc": 14.74,
-      "t": 1798059600
+      "c": 15,
+      "h": 15.01,
+      "l": 14.82,
+      "o": 14.86,
+      "pc": 14.79,
+      "t": 1798139891
     },
     "ET": {
-      "c": 19.22,
-      "h": 19.29,
-      "l": 19.1,
-      "o": 19.16,
-      "pc": 19.19,
-      "t": 1798059600
+      "c": 19.62,
+      "h": 19.63,
+      "l": 19.18,
+      "o": 19.19,
+      "pc": 19.22,
+      "t": 1798139690
     },
     "MPLX": {
-      "c": 58.64,
-      "h": 59.05,
-      "l": 58.5,
-      "o": 58.5,
-      "pc": 58.44,
-      "t": 1798059600
+      "c": 59.36,
+      "h": 59.59,
+      "l": 58.67,
+      "o": 58.84,
+      "pc": 58.64,
+      "t": 1798135800
     }
   },
   "costBasis": {
@@ -476,26 +476,12 @@
     }
   },
   "exitPerf": {
-    "AVGO": {
-      "entryQuarter": "2019 Q3",
-      "entryPrice": 330.52,
-      "exitQuarter": "2026 Q2",
-      "exitPrice": 465.33,
-      "changePct": 40.8
-    },
-    "FCX": {
-      "entryQuarter": "2020 Q4",
-      "entryPrice": 22.52,
-      "exitQuarter": "2022 Q1",
-      "exitPrice": 46.59,
-      "changePct": 106.9
-    },
-    "DAL": {
-      "entryQuarter": "2016 Q1",
-      "entryPrice": 37.95,
-      "exitQuarter": "2025 Q4",
-      "exitPrice": 68.8,
-      "changePct": 81.3
+    "UPS": {
+      "entryQuarter": "2023 Q4",
+      "entryPrice": 119.93,
+      "exitQuarter": "2024 Q2",
+      "exitPrice": 132.89,
+      "changePct": 10.8
     },
     "QCOM": {
       "entryQuarter": "2016 Q3",
@@ -504,12 +490,19 @@
       "exitPrice": 235.96,
       "changePct": 79.5
     },
-    "LUV": {
-      "entryQuarter": "2016 Q1",
-      "entryPrice": 41.46,
-      "exitQuarter": "2017 Q4",
-      "exitPrice": 57.85,
-      "changePct": 39.5
+    "MSFT": {
+      "entryQuarter": "2020 Q1",
+      "entryPrice": 289.37,
+      "exitQuarter": "2026 Q1",
+      "exitPrice": 466.61,
+      "changePct": 61.3
+    },
+    "PYPL": {
+      "entryQuarter": "2020 Q2",
+      "entryPrice": 103.31,
+      "exitQuarter": "2021 Q1",
+      "exitPrice": 289.69,
+      "changePct": 180.4
     },
     "JD": {
       "entryQuarter": "2023 Q2",
@@ -518,110 +511,12 @@
       "exitPrice": 29.12,
       "changePct": 8.9
     },
-    "WHR": {
+    "LUV": {
       "entryQuarter": "2016 Q1",
-      "entryPrice": 78.95,
-      "exitQuarter": "2026 Q2",
-      "exitPrice": 55.54,
-      "changePct": -29.7
-    },
-    "BALL": {
-      "entryQuarter": "2025 Q4",
-      "entryPrice": 45.66,
-      "exitQuarter": "2026 Q1",
-      "exitPrice": 65.64,
-      "changePct": 43.8
-    },
-    "PDD": {
-      "entryQuarter": "2023 Q2",
-      "entryPrice": 98.2,
-      "exitQuarter": "2026 Q1",
-      "exitPrice": 119.3,
-      "changePct": 21.5
-    },
-    "SPCX": {
-      "entryQuarter": "2026 Q2",
-      "entryPrice": 117.12,
-      "exitQuarter": "2026 Q3",
-      "exitPrice": 161.68,
-      "changePct": 38.0
-    },
-    "SQ": {
-      "entryQuarter": "2020 Q2",
-      "entryPrice": 66340.72,
-      "exitQuarter": "2025 Q3",
-      "exitPrice": 72270.0,
-      "changePct": 8.9
-    },
-    "ADBE": {
-      "entryQuarter": "2019 Q1",
-      "entryPrice": 509.72,
-      "exitQuarter": "2024 Q3",
-      "exitPrice": 576.11,
-      "changePct": 13.0
-    },
-    "DIS": {
-      "entryQuarter": "2020 Q2",
-      "entryPrice": 86.53,
-      "exitQuarter": "2023 Q1",
-      "exitPrice": 109.54,
-      "changePct": 26.6
-    },
-    "KWEB": {
-      "entryQuarter": "2024 Q1",
-      "entryPrice": 27.42,
-      "exitQuarter": "2026 Q1",
-      "exitPrice": 36.26,
-      "changePct": 32.2
-    },
-    "GLW": {
-      "entryQuarter": "2024 Q4",
-      "entryPrice": 43.95,
-      "exitQuarter": "2026 Q1",
-      "exitPrice": 149.09,
-      "changePct": 239.2
-    },
-    "AMD": {
-      "entryQuarter": "2023 Q2",
-      "entryPrice": 89.92,
-      "exitQuarter": "2026 Q2",
-      "exitPrice": 516.25,
-      "changePct": 474.1
-    },
-    "UPS": {
-      "entryQuarter": "2023 Q4",
-      "entryPrice": 119.93,
-      "exitQuarter": "2024 Q2",
-      "exitPrice": 132.89,
-      "changePct": 10.8
-    },
-    "TSLA": {
-      "entryQuarter": "2020 Q1",
-      "entryPrice": 123.44,
-      "exitQuarter": "2023 Q1",
-      "exitPrice": 204.53,
-      "changePct": 65.7
-    },
-    "FDX": {
-      "entryQuarter": "2023 Q1",
-      "entryPrice": 149.83,
-      "exitQuarter": "2024 Q4",
-      "exitPrice": 233.02,
-      "changePct": 55.5
-    },
-    "V": {
-      "entryQuarter": "2020 Q2",
-      "entryPrice": 153.17,
-      "exitQuarter": "2021 Q3",
-      "exitPrice": 238.25,
-      "changePct": 55.5
-    },
-    "RTX": {
-      "entryQuarter": "2025 Q2",
-      "entryPrice": 116.13,
-      "exitQuarter": "2026 Q1",
-      "exitPrice": 208.85,
-      "changePct": 79.8
+      "entryPrice": 41.46,
+      "exitQuarter": "2017 Q4",
+      "exitPrice": 57.85,
+      "changePct": 39.5
     },
     "AAPL": {
       "entryQuarter": "2016 Q3",
@@ -629,20 +524,6 @@
       "exitQuarter": "2026 Q2",
       "exitPrice": 307.44,
       "changePct": 19.5
-    },
-    "CRM": {
-      "entryQuarter": "2019 Q1",
-      "entryPrice": 148.04,
-      "exitQuarter": "2023 Q1",
-      "exitPrice": 186.02,
-      "changePct": 25.7
-    },
-    "GM": {
-      "entryQuarter": "2016 Q1",
-      "entryPrice": 26.93,
-      "exitQuarter": "2023 Q4",
-      "exitPrice": 34.03,
-      "changePct": 26.4
     },
     "UNH": {
       "entryQuarter": "2017 Q1",
@@ -658,12 +539,12 @@
       "exitPrice": 22.94,
       "changePct": 16.4
     },
-    "LYFT": {
-      "entryQuarter": "2024 Q1",
-      "entryPrice": 11.95,
-      "exitQuarter": "2026 Q1",
-      "exitPrice": 18.76,
-      "changePct": 57.0
+    "V": {
+      "entryQuarter": "2020 Q2",
+      "entryPrice": 153.17,
+      "exitQuarter": "2021 Q3",
+      "exitPrice": 238.25,
+      "changePct": 55.5
     },
     "LHX": {
       "entryQuarter": "2025 Q1",
@@ -672,12 +553,19 @@
       "exitPrice": 367.66,
       "changePct": 89.3
     },
-    "BA": {
-      "entryQuarter": "2019 Q3",
-      "entryPrice": 208.38,
-      "exitQuarter": "2026 Q3",
-      "exitPrice": 233.23,
-      "changePct": 11.9
+    "NFLX": {
+      "entryQuarter": "2020 Q1",
+      "entryPrice": 30.92,
+      "exitQuarter": "2022 Q2",
+      "exitPrice": 34.4,
+      "changePct": 11.3
+    },
+    "SQ": {
+      "entryQuarter": "2020 Q2",
+      "entryPrice": 66340.72,
+      "exitQuarter": "2025 Q3",
+      "exitPrice": 72270.0,
+      "changePct": 8.9
     },
     "OXY": {
       "entryQuarter": "2020 Q4",
@@ -686,6 +574,13 @@
       "exitPrice": 65.85,
       "changePct": 479.2
     },
+    "PDD": {
+      "entryQuarter": "2023 Q2",
+      "entryPrice": 98.2,
+      "exitQuarter": "2026 Q1",
+      "exitPrice": 119.3,
+      "changePct": 21.5
+    },
     "AAL": {
       "entryQuarter": "2016 Q4",
       "entryPrice": 11.51,
@@ -693,33 +588,19 @@
       "exitPrice": 17.53,
       "changePct": 52.3
     },
-    "MSFT": {
-      "entryQuarter": "2020 Q1",
-      "entryPrice": 289.37,
+    "CRM": {
+      "entryQuarter": "2019 Q1",
+      "entryPrice": 148.04,
+      "exitQuarter": "2023 Q1",
+      "exitPrice": 186.02,
+      "changePct": 25.7
+    },
+    "GLW": {
+      "entryQuarter": "2024 Q4",
+      "entryPrice": 43.95,
       "exitQuarter": "2026 Q1",
-      "exitPrice": 466.61,
-      "changePct": 61.3
-    },
-    "KMI": {
-      "entryQuarter": "2016 Q1",
-      "entryPrice": 8.7,
-      "exitQuarter": "2020 Q4",
-      "exitPrice": 10.69,
-      "changePct": 22.9
-    },
-    "PYPL": {
-      "entryQuarter": "2020 Q2",
-      "entryPrice": 103.31,
-      "exitQuarter": "2021 Q1",
-      "exitPrice": 289.69,
-      "changePct": 180.4
-    },
-    "CRWV": {
-      "entryQuarter": "2026 Q2",
-      "entryPrice": 82.28,
-      "exitQuarter": "2026 Q3",
-      "exitPrice": 107.85,
-      "changePct": 31.1
+      "exitPrice": 149.09,
+      "changePct": 239.2
     },
     "UAL": {
       "entryQuarter": "2025 Q2",
@@ -728,12 +609,131 @@
       "exitPrice": 111.69,
       "changePct": 90.4
     },
-    "NFLX": {
+    "AVGO": {
+      "entryQuarter": "2019 Q3",
+      "entryPrice": 330.52,
+      "exitQuarter": "2026 Q2",
+      "exitPrice": 465.33,
+      "changePct": 40.8
+    },
+    "SPCX": {
+      "entryQuarter": "2026 Q2",
+      "entryPrice": 117.12,
+      "exitQuarter": "2026 Q3",
+      "exitPrice": 161.68,
+      "changePct": 38.0
+    },
+    "BALL": {
+      "entryQuarter": "2025 Q4",
+      "entryPrice": 45.66,
+      "exitQuarter": "2026 Q1",
+      "exitPrice": 65.64,
+      "changePct": 43.8
+    },
+    "GM": {
+      "entryQuarter": "2016 Q1",
+      "entryPrice": 26.93,
+      "exitQuarter": "2023 Q4",
+      "exitPrice": 34.03,
+      "changePct": 26.4
+    },
+    "FCX": {
+      "entryQuarter": "2020 Q4",
+      "entryPrice": 22.52,
+      "exitQuarter": "2022 Q1",
+      "exitPrice": 46.59,
+      "changePct": 106.9
+    },
+    "KMI": {
+      "entryQuarter": "2016 Q1",
+      "entryPrice": 8.7,
+      "exitQuarter": "2020 Q4",
+      "exitPrice": 10.69,
+      "changePct": 22.9
+    },
+    "TSLA": {
       "entryQuarter": "2020 Q1",
-      "entryPrice": 30.92,
-      "exitQuarter": "2022 Q2",
-      "exitPrice": 34.4,
-      "changePct": 11.3
+      "entryPrice": 123.44,
+      "exitQuarter": "2023 Q1",
+      "exitPrice": 204.53,
+      "changePct": 65.7
+    },
+    "WHR": {
+      "entryQuarter": "2016 Q1",
+      "entryPrice": 78.95,
+      "exitQuarter": "2026 Q2",
+      "exitPrice": 55.54,
+      "changePct": -29.7
+    },
+    "FDX": {
+      "entryQuarter": "2023 Q1",
+      "entryPrice": 149.83,
+      "exitQuarter": "2024 Q4",
+      "exitPrice": 233.02,
+      "changePct": 55.5
+    },
+    "LYFT": {
+      "entryQuarter": "2024 Q1",
+      "entryPrice": 11.95,
+      "exitQuarter": "2026 Q1",
+      "exitPrice": 18.76,
+      "changePct": 57.0
+    },
+    "KWEB": {
+      "entryQuarter": "2024 Q1",
+      "entryPrice": 27.42,
+      "exitQuarter": "2026 Q1",
+      "exitPrice": 36.26,
+      "changePct": 32.2
+    },
+    "DIS": {
+      "entryQuarter": "2020 Q2",
+      "entryPrice": 86.53,
+      "exitQuarter": "2023 Q1",
+      "exitPrice": 109.54,
+      "changePct": 26.6
+    },
+    "DAL": {
+      "entryQuarter": "2016 Q1",
+      "entryPrice": 37.95,
+      "exitQuarter": "2025 Q4",
+      "exitPrice": 68.8,
+      "changePct": 81.3
+    },
+    "ADBE": {
+      "entryQuarter": "2019 Q1",
+      "entryPrice": 509.72,
+      "exitQuarter": "2024 Q3",
+      "exitPrice": 576.11,
+      "changePct": 13.0
+    },
+    "AMD": {
+      "entryQuarter": "2023 Q2",
+      "entryPrice": 89.92,
+      "exitQuarter": "2026 Q2",
+      "exitPrice": 516.25,
+      "changePct": 474.1
+    },
+    "CRWV": {
+      "entryQuarter": "2026 Q2",
+      "entryPrice": 82.28,
+      "exitQuarter": "2026 Q3",
+      "exitPrice": 107.85,
+      "changePct": 31.1
+    },
+    "BA": {
+      "entryQuarter": "2019 Q3",
+      "entryPrice": 208.38,
+      "exitQuarter": "2026 Q3",
+      "exitPrice": 233.23,
+      "changePct": 11.9
+    },
+    "RTX": {
+      "entryQuarter": "2025 Q2",
+      "entryPrice": 116.13,
+      "exitQuarter": "2026 Q1",
+      "exitPrice": 208.85,
+      "changePct": 79.8
     }
   }
 }
