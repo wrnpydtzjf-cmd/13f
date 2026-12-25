@@ -1,7 +1,1848 @@
 {
-  "updatedAt": "2026-12-25T04:36:20Z",
+  "updatedAt": "2026-12-25T19:22:36Z",
   "dateFrom": "20251225",
   "dateTo": "20261225",
-  "count": 0,
-  "companies": []
+  "count": 41,
+  "companies": [
+    {
+      "stockCode": "00363",
+      "stockName": "上海實業控股",
+      "ticker": "00363.HK",
+      "lastPrice": 13.23,
+      "latestDate": "2026-12-22",
+      "firstDate": "2026-12-22",
+      "announcements": [
+        {
+          "date": "2026-12-22",
+          "title": "自願性公告 - 有關青島物業之商業不動產投資信託之建議分拆解及單獨上市",
+          "docUrl": "/listedco/listconews/sehk/2026/1222/2026122200281_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "ipo_other",
+        "exchange_zh": "待定",
+        "exchange_en": "TBD",
+        "label_zh": "分拆·独立上市",
+        "label_en": "Spinoff·IPO",
+        "is_reit": false
+      },
+      "summary": "共 1 条相关公告（2026-12-22）",
+      "_status": "proposed",
+      "marketCap": null,
+      "parentMarketCap": 18.4,
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "00405",
+      "stockName": "越秀房產信託基金",
+      "ticker": "00405.HK",
+      "lastPrice": 0.5,
+      "latestDate": "2026-12-18",
+      "firstDate": "2026-11-23",
+      "announcements": [
+        {
+          "date": "2026-12-18",
+          "title": "公佈 - 重大基金單位持有人作出實物分派的更新",
+          "docUrl": "/listedco/listconews/sehk/2026/1218/2026121801596_c.pdf"
+        },
+        {
+          "date": "2026-11-23",
+          "title": "公佈 - 內幕消息 - 重大基金單位持有人建議作出實物分派",
+          "docUrl": "/listedco/listconews/sehk/2026/1123/2026112301696_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "intro_hk",
+        "exchange_zh": "港交所",
+        "exchange_en": "HKEX",
+        "label_zh": "介紹上市",
+        "label_en": "Intro Listing",
+        "is_reit": false
+      },
+      "summary": "共 2 条相关公告（2026-11-23 ~ 2026-12-18）",
+      "_status": "proposed",
+      "marketCap": null,
+      "parentMarketCap": 3.5,
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "00123",
+      "stockName": "越秀地產",
+      "ticker": "00123.HK",
+      "lastPrice": 2.765,
+      "latestDate": "2026-12-18",
+      "firstDate": "2026-11-23",
+      "announcements": [
+        {
+          "date": "2026-12-18",
+          "title": "以越秀房地產投資信託基金的基金單位的實物分派方式派付特別股息",
+          "docUrl": "/listedco/listconews/sehk/2026/1218/2026121801119_c.pdf"
+        },
+        {
+          "date": "2026-11-23",
+          "title": "(1) 以越秀房地產投資信託基金的基金單位的 實物分派方式派付特別股息 及 (2)記錄日期及暫停登記股東名冊",
+          "docUrl": "/listedco/listconews/sehk/2026/1123/2026112301662_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "intro_hk",
+        "exchange_zh": "港交所",
+        "exchange_en": "HKEX",
+        "label_zh": "介紹上市",
+        "label_en": "Intro Listing",
+        "is_reit": false
+      },
+      "summary": "共 2 条相关公告（2026-11-23 ~ 2026-12-18）",
+      "_status": "announced",
+      "marketCap": null,
+      "parentMarketCap": 14.2,
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "02161",
+      "stockName": "健倍苗苗",
+      "ticker": "02161.HK",
+      "lastPrice": 1.375,
+      "latestDate": "2026-12-16",
+      "firstDate": "2026-07-17",
+      "announcements": [
+        {
+          "date": "2026-12-16",
+          "title": "建議分拆保濟元和(TCM)有限公司於聯交所主板獨立上市的最新資料 保濟元和股份上市及開始買賣",
+          "docUrl": "/listedco/listconews/sehk/2026/1216/2026121600168_c.pdf"
+        },
+        {
+          "date": "2026-12-15",
+          "title": "建議分拆保濟元和(TCM)有限公司於聯交所主板獨立上市的最新資料 全球發售及最終發售價",
+          "docUrl": "/listedco/listconews/sehk/2026/1215/2026121501508_c.pdf"
+        },
+        {
+          "date": "2026-12-08",
+          "title": "建議分拆保濟元和(TCM)有限公司於聯交所主板獨立上市的最新資料 保濟元和刊發招股章程及全球發售的預期規模及發售價",
+          "docUrl": "/listedco/listconews/sehk/2026/1208/2026120800092_c.pdf"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "建議分拆保濟元和(TCM)有限公司於聯交所主板獨立上市的最新資料 合資格股東於優先發售中的保證配額基準",
+          "docUrl": "/listedco/listconews/sehk/2026/1207/2026120701432_c.pdf"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "建議分拆保濟元和(TCM)有限公司於聯交所主板獨立上市的最新資料 聆訊後資料集",
+          "docUrl": "/listedco/listconews/sehk/2026/1207/2026120700163_c.pdf"
+        },
+        {
+          "date": "2026-11-23",
+          "title": "建議分拆保濟元和(TCM)有限公司於聯交所主板獨立上市的最新資料 保證配額的記錄日期及暫停辦理股份過戶登記手續",
+          "docUrl": "/listedco/listconews/sehk/2026/1123/2026112301610_c.pdf"
+        },
+        {
+          "date": "2026-07-17",
+          "title": "建議分拆保濟元和(TCM)有限公司於香港聯合交易所有限公司主板獨立上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0717/2026071701273_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "ipo_hk",
+        "exchange_zh": "港交所",
+        "exchange_en": "HKEX",
+        "label_zh": "分拆·港股IPO",
+        "label_en": "Spinoff·HKEX IPO",
+        "is_reit": false
+      },
+      "summary": "共 7 条相关公告（2026-07-17 ~ 2026-12-16）",
+      "_status": "listed",
+      "marketCap": null,
+      "parentMarketCap": 1.4,
+      "pricePerf": {
+        "priceAtAnnouncement": 1.818,
+        "priceNow": 1.375,
+        "changePct": -24.4,
+        "firstAnnouncementDate": "2026-07-17",
+        "currency": "HKD",
+        "updatedAt": "2026-12-25"
+      },
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "数据尚不足以判断是否符合格林布拉特分拆筛选特征，建议关注后续市值和价格数据。",
+        "en": "Not enough data yet to assess this against Greenblatt's spinoff criteria — worth watching for market-cap and price data as it becomes available."
+      }
+    },
+    {
+      "stockCode": "00588",
+      "stockName": "北京北辰實業股份",
+      "ticker": "00588.HK",
+      "lastPrice": 0.5,
+      "latestDate": "2026-11-27",
+      "firstDate": "2026-11-27",
+      "announcements": [
+        {
+          "date": "2026-11-27",
+          "title": "建議分拆商業不動產證券投資基金並於上海證券交易所獨立上市",
+          "docUrl": "/listedco/listconews/sehk/2026/1127/2026112700383_c.pdf"
+        }
+      ],
+      "spinTarget": "商業不動產證券投資基金",
+      "spinType": {
+        "code": "reit_sh",
+        "exchange_zh": "上交所",
+        "exchange_en": "SSE",
+        "label_zh": "REIT·上交所",
+        "label_en": "REIT·SSE",
+        "is_reit": true
+      },
+      "summary": "分拆标的：商業不動產證券投資基金。共 1 条相关公告（2026-11-27）",
+      "_status": "proposed",
+      "marketCap": null,
+      "parentMarketCap": 2.2,
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "00521",
+      "stockName": "CWT INT'L",
+      "ticker": "00521.HK",
+      "lastPrice": 0.212,
+      "latestDate": "2026-11-19",
+      "firstDate": "2026-11-13",
+      "announcements": [
+        {
+          "date": "2026-11-19",
+          "title": "有關內部重組；建議分拆金融服務業務；及有關涉及收購及視作出售附屬公司少數股東權益的內部重組的關連交易的補充公告",
+          "docUrl": "/listedco/listconews/sehk/2026/1119/2026111900806_c.pdf"
+        },
+        {
+          "date": "2026-11-13",
+          "title": "內部重組；建議分拆金融服務業務；及有關涉及收購及視作出售附屬公司少數股東權益的內部重組的關連交易",
+          "docUrl": "/listedco/listconews/sehk/2026/1113/2026111301407_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "split_direct",
+        "exchange_zh": "直接分拆",
+        "exchange_en": "Direct Split",
+        "label_zh": "直接分拆",
+        "label_en": "Direct Spinoff",
+        "is_reit": false
+      },
+      "summary": "共 2 条相关公告（2026-11-13 ~ 2026-11-19）",
+      "_status": "proposed",
+      "marketCap": null,
+      "parentMarketCap": 3.1,
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "03347",
+      "stockName": "泰格醫藥",
+      "ticker": "03347.HK",
+      "lastPrice": 31.96,
+      "latestDate": "2026-11-17",
+      "firstDate": "2026-11-09",
+      "announcements": [
+        {
+          "date": "2026-11-17",
+          "title": "進展公告 有關方達控股公司私有化及分拆交易之須予披露及關連交易",
+          "docUrl": "/listedco/listconews/sehk/2026/1117/2026111701216_c.pdf"
+        },
+        {
+          "date": "2026-11-09",
+          "title": "有關方達控股公司私有化及分拆交易之須予披露及關連交易",
+          "docUrl": "/listedco/listconews/sehk/2026/1109/2026110901108_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "split_direct",
+        "exchange_zh": "直接分拆",
+        "exchange_en": "Direct Split",
+        "label_zh": "直接分拆",
+        "label_en": "Direct Spinoff",
+        "is_reit": false
+      },
+      "summary": "共 2 条相关公告（2026-11-09 ~ 2026-11-17）",
+      "_status": "progress",
+      "marketCap": null,
+      "parentMarketCap": 35.0,
+      "pricePerf": {
+        "priceAtAnnouncement": 38.84,
+        "priceNow": 31.9,
+        "changePct": -17.9,
+        "firstAnnouncementDate": "2026-11-09",
+        "currency": "HKD",
+        "updatedAt": "2026-12-25"
+      },
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "00191",
+      "stockName": "麗新國際",
+      "ticker": "00191.HK",
+      "lastPrice": 0.238,
+      "latestDate": "2026-11-17",
+      "firstDate": "2026-11-17",
+      "announcements": [
+        {
+          "date": "2026-11-17",
+          "title": "聯合公佈：可能分拆房地產投資信託基金並於上海證券交易所獨立上市",
+          "docUrl": "/listedco/listconews/sehk/2026/1117/2026111700671_c.pdf"
+        }
+      ],
+      "spinTarget": "房地產投資信託基金",
+      "spinType": {
+        "code": "ipo_a_sh",
+        "exchange_zh": "上交所",
+        "exchange_en": "SSE",
+        "label_zh": "分拆·A股上交所",
+        "label_en": "Spinoff·A-Share SSE",
+        "is_reit": false
+      },
+      "summary": "分拆标的：房地產投資信託基金。共 1 条相关公告（2026-11-17）",
+      "_status": "announced",
+      "marketCap": null,
+      "parentMarketCap": 0.3,
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "09988",
+      "stockName": "阿里巴巴－Ｗ",
+      "ticker": "09988.HK",
+      "lastPrice": 83.75,
+      "latestDate": "2026-11-10",
+      "firstDate": "2026-04-27",
+      "announcements": [
+        {
+          "date": "2026-11-10",
+          "title": "建議分拆平頭哥於香港聯合交易所有限公司主板獨立上市",
+          "docUrl": "/listedco/listconews/sehk/2026/1110/2026111001062_c.pdf"
+        },
+        {
+          "date": "2026-04-27",
+          "title": "擬議分拆獲香港聯交所批准",
+          "docUrl": "/listedco/listconews/sehk/2026/0427/2026042702683_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "intro_hk",
+        "exchange_zh": "港交所",
+        "exchange_en": "HKEX",
+        "label_zh": "介紹上市",
+        "label_en": "Intro Listing",
+        "is_reit": false
+      },
+      "summary": "共 2 条相关公告（2026-04-27 ~ 2026-11-10）",
+      "_status": "approved",
+      "marketCap": null,
+      "parentMarketCap": 2135.0,
+      "pricePerf": {
+        "priceAtAnnouncement": 130.054,
+        "priceNow": 83.65,
+        "changePct": -35.7,
+        "firstAnnouncementDate": "2026-04-27",
+        "currency": "HKD",
+        "updatedAt": "2026-12-25"
+      },
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "母公司市值约2135亿美元，规模较大，若分拆标的相对较小，未来上市后更可能出现格林布拉特所说的指数基金/机构被动卖压，值得持续关注上市后的价格走势。",
+        "en": "Parent market cap is around $2135B — large enough that if the spinoff is meaningfully smaller, it could see the index-fund/institutional forced-selling pattern Greenblatt describes once listed. Worth tracking price action after the spinoff completes."
+      }
+    },
+    {
+      "stockCode": "09858",
+      "stockName": "優然牧業",
+      "ticker": "09858.HK",
+      "lastPrice": 3.58,
+      "latestDate": "2026-11-09",
+      "firstDate": "2026-11-09",
+      "announcements": [
+        {
+          "date": "2026-11-09",
+          "title": "有關資產置換交易及建議分拆的須予披露交易",
+          "docUrl": "/listedco/listconews/sehk/2026/1109/2026110901104_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "split_direct",
+        "exchange_zh": "直接分拆",
+        "exchange_en": "Direct Split",
+        "label_zh": "直接分拆",
+        "label_en": "Direct Spinoff",
+        "is_reit": false
+      },
+      "summary": "共 1 条相关公告（2026-11-09）",
+      "_status": "proposed",
+      "marketCap": null,
+      "parentMarketCap": 20.6,
+      "pricePerf": {
+        "priceAtAnnouncement": 3.99,
+        "priceNow": 3.58,
+        "changePct": -10.3,
+        "firstAnnouncementDate": "2026-11-09",
+        "currency": "HKD",
+        "updatedAt": "2026-12-25"
+      },
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "01030",
+      "stockName": "新城發展",
+      "ticker": "01030.HK",
+      "lastPrice": 1.31,
+      "latestDate": "2026-11-03",
+      "firstDate": "2026-03-09",
+      "announcements": [
+        {
+          "date": "2026-11-03",
+          "title": "須予披露交易 有關分拆若干商業物業權益並於上海證券交易所獨立上市 的視作出售事項之工作進展",
+          "docUrl": "/listedco/listconews/sehk/2026/1103/2026110301605_c.pdf"
+        },
+        {
+          "date": "2026-09-04",
+          "title": "須予披露交易 有關建議分拆若干商業物業權益 並於上海證券交易所獨立上市 的視作出售事項",
+          "docUrl": "/listedco/listconews/sehk/2026/0904/2026090402494_c.pdf"
+        },
+        {
+          "date": "2026-03-09",
+          "title": "自願公告 建議分拆商業不動產REITs",
+          "docUrl": "/listedco/listconews/sehk/2026/0309/2026030900004_c.pdf"
+        }
+      ],
+      "spinTarget": "若干商業物業權益",
+      "spinType": {
+        "code": "ipo_a_sh",
+        "exchange_zh": "上交所",
+        "exchange_en": "SSE",
+        "label_zh": "分拆·A股上交所",
+        "label_en": "Spinoff·A-Share SSE",
+        "is_reit": false
+      },
+      "summary": "分拆标的：若干商業物業權益。共 3 条相关公告（2026-03-09 ~ 2026-11-03）",
+      "_status": "progress",
+      "marketCap": null,
+      "parentMarketCap": 12.1,
+      "pricePerf": {
+        "priceAtAnnouncement": 2.22,
+        "priceNow": 1.31,
+        "changePct": -41.0,
+        "firstAnnouncementDate": "2026-03-09",
+        "currency": "HKD",
+        "updatedAt": "2026-12-25"
+      },
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "01821",
+      "stockName": "中旅港澳",
+      "ticker": "01821.HK",
+      "lastPrice": 1.35,
+      "latestDate": "2026-10-30",
+      "firstDate": "2026-10-30",
+      "announcements": [
+        {
+          "date": "2026-10-30",
+          "title": "本公司全部已發行股本以介紹方式於聯交所主板上市",
+          "docUrl": "/listedco/listconews/sehk/2026/1030/2026103000174_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "intro_hk",
+        "exchange_zh": "港交所",
+        "exchange_en": "HKEX",
+        "label_zh": "介紹上市",
+        "label_en": "Intro Listing",
+        "is_reit": false
+      },
+      "summary": "共 1 条相关公告（2026-10-30）",
+      "_status": "announced",
+      "marketCap": null,
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "00308",
+      "stockName": "香港中旅",
+      "ticker": "00308.HK",
+      "lastPrice": 0.69,
+      "latestDate": "2026-10-26",
+      "firstDate": "2026-05-20",
+      "announcements": [
+        {
+          "date": "2026-10-26",
+          "title": "(1)港澳文旅股份之建議分拆及以介紹方式於聯交所主板獨立上市； (2)有條件宣派實物分派； (3)暫停辦理過戶登記日期及記錄日期； (4)港澳文旅股份以介紹方式上市之預期時間表； (5)預期刊發港澳文旅上市文件； (6)港澳文旅股份記存； (7)有關買賣港澳文旅股份零碎股份之安排； (8)有關港澳文旅於無紙證券市場制度下的重要資料；及 (9)持續關連交易",
+          "docUrl": "/listedco/listconews/sehk/2026/1026/2026102601288_c.pdf"
+        },
+        {
+          "date": "2026-05-20",
+          "title": "中旅港澳文旅控股有限公司之建議分拆及於香港聯合交易所有限公司主板獨立上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0520/2026052001869_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "ipo_hk_dist",
+        "exchange_zh": "港交所",
+        "exchange_en": "HKEX",
+        "label_zh": "IPO+实物分派",
+        "label_en": "IPO+Distribution",
+        "is_reit": false
+      },
+      "summary": "共 2 条相关公告（2026-05-20 ~ 2026-10-26）",
+      "_status": "proposed",
+      "marketCap": null,
+      "parentMarketCap": 4.9,
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "00968",
+      "stockName": "信義光能",
+      "ticker": "00968.HK",
+      "lastPrice": 1.795,
+      "latestDate": "2026-09-27",
+      "firstDate": "2026-09-27",
+      "announcements": [
+        {
+          "date": "2026-09-27",
+          "title": "聯合自願公告 - 可能分拆及於深圳證券交易所進行信義能源新能源基金中國上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0927/2026092700034_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "ipo_a_sz",
+        "exchange_zh": "深交所",
+        "exchange_en": "SZSE",
+        "label_zh": "分拆·A股深交所",
+        "label_en": "Spinoff·A-Share SZSE",
+        "is_reit": false
+      },
+      "summary": "共 1 条相关公告（2026-09-27）",
+      "_status": "announced",
+      "marketCap": null,
+      "parentMarketCap": 21.0,
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "03868",
+      "stockName": "信義能源",
+      "ticker": "03868.HK",
+      "lastPrice": 0.775,
+      "latestDate": "2026-09-27",
+      "firstDate": "2026-09-27",
+      "announcements": [
+        {
+          "date": "2026-09-27",
+          "title": "聯合自願公告 - 可能分拆及於深圳證券交易所進行信義能源新能源基金中國上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0927/2026092700032_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "ipo_a_sz",
+        "exchange_zh": "深交所",
+        "exchange_en": "SZSE",
+        "label_zh": "分拆·A股深交所",
+        "label_en": "Spinoff·A-Share SZSE",
+        "is_reit": false
+      },
+      "summary": "共 1 条相关公告（2026-09-27）",
+      "_status": "announced",
+      "marketCap": null,
+      "parentMarketCap": 8.5,
+      "pricePerf": {
+        "priceAtAnnouncement": 0.785,
+        "priceNow": 0.77,
+        "changePct": -1.9,
+        "firstAnnouncementDate": "2026-09-27",
+        "currency": "HKD",
+        "updatedAt": "2026-12-25"
+      },
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "00902",
+      "stockName": "華能國際電力股份",
+      "ticker": "00902.HK",
+      "lastPrice": 6.21,
+      "latestDate": "2026-09-21",
+      "firstDate": "2026-04-28",
+      "announcements": [
+        {
+          "date": "2026-09-21",
+          "title": "公開募集基礎設施領域不動產投資信託基金之建議分拆及於上海證券交易所獨立上市有關監管部門的批准",
+          "docUrl": "/listedco/listconews/sehk/2026/0921/2026092101283_c.pdf"
+        },
+        {
+          "date": "2026-04-28",
+          "title": "擬分拆並在上海證券交易所獨立上市的基礎設施領域不動產投資信託基金及關連交易",
+          "docUrl": "/listedco/listconews/sehk/2026/0428/2026042804564_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "reit_sh",
+        "exchange_zh": "上交所",
+        "exchange_en": "SSE",
+        "label_zh": "REIT·上交所",
+        "label_en": "REIT·SSE",
+        "is_reit": true
+      },
+      "summary": "共 2 条相关公告（2026-04-28 ~ 2026-09-21）",
+      "_status": "approved",
+      "marketCap": null,
+      "parentMarketCap": 125.7,
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "00017",
+      "stockName": "新世界發展",
+      "ticker": "00017.HK",
+      "lastPrice": 3.095,
+      "latestDate": "2026-09-21",
+      "firstDate": "2026-09-17",
+      "announcements": [
+        {
+          "date": "2026-09-21",
+          "title": "有關建議分拆及證券投資基金於上交所獨立上市的可能主要交易及有關證券投資基金認購的可能須予披露交易",
+          "docUrl": "/listedco/listconews/sehk/2026/0921/2026092100138_c.pdf"
+        },
+        {
+          "date": "2026-09-17",
+          "title": "建議分拆及證券投資基金於上交所獨立上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0917/2026091701554_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "ipo_a_sh",
+        "exchange_zh": "上交所",
+        "exchange_en": "SSE",
+        "label_zh": "分拆·A股上交所",
+        "label_en": "Spinoff·A-Share SSE",
+        "is_reit": false
+      },
+      "summary": "共 2 条相关公告（2026-09-17 ~ 2026-09-21）",
+      "_status": "proposed",
+      "marketCap": null,
+      "parentMarketCap": 10.0,
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "00688",
+      "stockName": "中國海外發展",
+      "ticker": "00688.HK",
+      "lastPrice": 10.93,
+      "latestDate": "2026-09-11",
+      "firstDate": "2026-09-07",
+      "announcements": [
+        {
+          "date": "2026-09-11",
+          "title": "建議分拆獲聯交所批准",
+          "docUrl": "/listedco/listconews/sehk/2026/0911/2026091101166_c.pdf"
+        },
+        {
+          "date": "2026-09-07",
+          "title": "公開募集商業不動產投資信託基金之建議分拆及在深圳證券交易所獨立上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0907/2026090700914_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "reit_sz",
+        "exchange_zh": "深交所",
+        "exchange_en": "SZSE",
+        "label_zh": "REIT·深交所",
+        "label_en": "REIT·SZSE",
+        "is_reit": true
+      },
+      "summary": "共 2 条相关公告（2026-09-07 ~ 2026-09-11）",
+      "_status": "approved",
+      "marketCap": null,
+      "parentMarketCap": 153.1,
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "01548",
+      "stockName": "金斯瑞生物科技",
+      "ticker": "01548.HK",
+      "lastPrice": 38.2,
+      "latestDate": "2026-09-04",
+      "firstDate": "2026-09-04",
+      "announcements": [
+        {
+          "date": "2026-09-04",
+          "title": "內幕消息：PROBIO TECHNOLOGY LIMITED建議分拆及獨立上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0904/2026090400068_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "ipo_other",
+        "exchange_zh": "待定",
+        "exchange_en": "TBD",
+        "label_zh": "分拆·独立上市",
+        "label_en": "Spinoff·IPO",
+        "is_reit": false
+      },
+      "summary": "共 1 条相关公告（2026-09-04）",
+      "_status": "proposed",
+      "marketCap": null,
+      "parentMarketCap": 111.5,
+      "pricePerf": {
+        "priceAtAnnouncement": 31.46,
+        "priceNow": 38.16,
+        "changePct": 21.3,
+        "firstAnnouncementDate": "2026-09-04",
+        "currency": "HKD",
+        "updatedAt": "2026-12-25"
+      },
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "00656",
+      "stockName": "復星國際",
+      "ticker": "00656.HK",
+      "lastPrice": 4.365,
+      "latestDate": "2026-08-28",
+      "firstDate": "2026-03-26",
+      "announcements": [
+        {
+          "date": "2026-08-28",
+          "title": "可能進行的須予披露交易 - 有關建議分拆CLUBMED LIFESTYLE並於香港聯交所主板獨立上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0828/2026082804231_c.pdf"
+        },
+        {
+          "date": "2026-06-26",
+          "title": "建議分拆復星安特金並於香港聯交所主板獨立上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0626/2026062601696_c.pdf"
+        },
+        {
+          "date": "2026-03-30",
+          "title": "進展公告 - 擬通過中國商業不動產證券投資基金在上海證券交易所分拆並獨立上市之三亞亞特蘭蒂斯項目",
+          "docUrl": "/listedco/listconews/sehk/2026/0330/2026033001895_c.pdf"
+        },
+        {
+          "date": "2026-03-26",
+          "title": "擬通過中國商業不動產證券投資基金在上海證券交易所分拆並獨立上市之三亞亞特蘭蒂斯項目",
+          "docUrl": "/listedco/listconews/sehk/2026/0326/2026032601745_c.pdf"
+        }
+      ],
+      "spinTarget": "復星安特金",
+      "spinType": {
+        "code": "reit_sh",
+        "exchange_zh": "上交所",
+        "exchange_en": "SSE",
+        "label_zh": "REIT·上交所",
+        "label_en": "REIT·SSE",
+        "is_reit": true
+      },
+      "summary": "分拆标的：復星安特金。共 4 条相关公告（2026-03-26 ~ 2026-08-28）",
+      "_status": "proposed",
+      "marketCap": null,
+      "parentMarketCap": 45.4,
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "01070",
+      "stockName": "ＴＣＬ電子",
+      "ticker": "01070.HK",
+      "lastPrice": 17.13,
+      "latestDate": "2026-08-24",
+      "firstDate": "2026-08-24",
+      "announcements": [
+        {
+          "date": "2026-08-24",
+          "title": "內幕消息 光伏業務擬分立獨立上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0824/2026082401764_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "ipo_other",
+        "exchange_zh": "待定",
+        "exchange_en": "TBD",
+        "label_zh": "分拆·独立上市",
+        "label_en": "Spinoff·IPO",
+        "is_reit": false
+      },
+      "summary": "共 1 条相关公告（2026-08-24）",
+      "_status": "proposed",
+      "marketCap": null,
+      "parentMarketCap": 55.3,
+      "pricePerf": {
+        "priceAtAnnouncement": 16.07,
+        "priceNow": 17.08,
+        "changePct": 6.3,
+        "firstAnnouncementDate": "2026-08-24",
+        "currency": "HKD",
+        "updatedAt": "2026-12-25"
+      },
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "00358",
+      "stockName": "江西銅業股份",
+      "ticker": "00358.HK",
+      "lastPrice": 19.65,
+      "latestDate": "2026-08-06",
+      "firstDate": "2026-04-30",
+      "announcements": [
+        {
+          "date": "2026-08-06",
+          "title": "海外監管公告 - 關於分拆所屬子公司江西省江銅銅箔科技股份有限公司至香港聯合交易所有限公司主板上市相關內幕信息知情人買賣公司股票情況的自查報告、北京德恒律師事務所關於江西銅業股份有限公司分拆所屬子公司江西省江銅銅箔科技股份有限公司至香港聯合交易所有限公司主板上市之股票交易自查期間相關方買賣股票情況的專項核查意見及中國國際金融股份有限公司關於江西銅業股份有限公",
+          "docUrl": "/listedco/listconews/sehk/2026/0806/2026080601575_c.pdf"
+        },
+        {
+          "date": "2026-07-16",
+          "title": "海外監管公告 - 中國國際金融股份有限公司關於江西銅業股份有限公司分拆所屬子公司江西省江銅銅箔科技股份有限公司至香港聯合交易所有限公司主板上市之獨立財務顧問核查意見、北京德恒律師事務所關於江西銅業股份有限公司分拆所屬子公司江西省江銅銅箔科技股份有限公司至香港聯合交易所有限公司主板上市的法律意見及江西銅業股份有限公司分拆所屬子公司江西省江銅銅箔科技股份有限公司",
+          "docUrl": "/listedco/listconews/sehk/2026/0716/2026071601403_c.pdf"
+        },
+        {
+          "date": "2026-07-16",
+          "title": "海外監管公告 - 關於分拆子公司上市的一般風險提示性公告、董事會關於分拆子公司上市董事會決議日前股票價格波動的情況說明及董事會關於公司分拆所屬子公司江西省江銅銅箔科技股份有限公司至香港聯合交易所有限公司主板上市履行法定程序的完備性、合規性及提交法律文件有效性的說明",
+          "docUrl": "/listedco/listconews/sehk/2026/0716/2026071601379_c.pdf"
+        },
+        {
+          "date": "2026-07-16",
+          "title": "海外監管公告 - 關於分拆所屬子公司江西省江銅銅箔科技股份有限公司至香港聯合交易所有限公司主板上市的預案",
+          "docUrl": "/listedco/listconews/sehk/2026/0716/2026071601363_c.pdf"
+        },
+        {
+          "date": "2026-07-16",
+          "title": "內幕消息及海外監管公告 - 有關控股子公司擬分拆上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0716/2026071601326_c.pdf"
+        },
+        {
+          "date": "2026-04-30",
+          "title": "內幕消息及海外監管公告 - 關於擬籌劃控股子公司分拆上市的提示性公告",
+          "docUrl": "/listedco/listconews/sehk/2026/0430/2026043004591_c.pdf"
+        }
+      ],
+      "spinTarget": "所屬子公司江西省江銅銅箔科技股份有限公司",
+      "spinType": {
+        "code": "ipo_hk",
+        "exchange_zh": "港交所",
+        "exchange_en": "HKEX",
+        "label_zh": "分拆·港股IPO",
+        "label_en": "Spinoff·HKEX IPO",
+        "is_reit": false
+      },
+      "summary": "分拆标的：所屬子公司江西省江銅銅箔科技股份有限公司。共 6 条相关公告（2026-04-30 ~ 2026-08-06）",
+      "_status": "announced",
+      "marketCap": null,
+      "parentMarketCap": 87.1,
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "01171",
+      "stockName": "兗礦能源",
+      "ticker": "01171.HK",
+      "lastPrice": 11.91,
+      "latestDate": "2026-06-30",
+      "firstDate": "2026-02-13",
+      "announcements": [
+        {
+          "date": "2026-06-30",
+          "title": "建議分拆物泊科技於香港聯合交易所有限公司主板上市之進展公告",
+          "docUrl": "/listedco/listconews/sehk/2026/0630/2026063003934_c.pdf"
+        },
+        {
+          "date": "2026-03-27",
+          "title": "內幕消息 建議分拆物泊科技於香港聯合交易所有限公司主板上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0327/2026032701577_c.pdf"
+        },
+        {
+          "date": "2026-02-13",
+          "title": "建議分拆卡松科技於全國中小企業股份轉讓系統掛牌之進展",
+          "docUrl": "/listedco/listconews/sehk/2026/0213/2026021300694_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "ipo_hk",
+        "exchange_zh": "港交所",
+        "exchange_en": "HKEX",
+        "label_zh": "分拆·港股IPO",
+        "label_en": "Spinoff·HKEX IPO",
+        "is_reit": false
+      },
+      "summary": "共 3 条相关公告（2026-02-13 ~ 2026-06-30）",
+      "_status": "progress",
+      "marketCap": null,
+      "parentMarketCap": 153.0,
+      "pricePerf": {
+        "priceAtAnnouncement": 12.771,
+        "priceNow": 11.86,
+        "changePct": -7.1,
+        "firstAnnouncementDate": "2026-02-13",
+        "currency": "HKD",
+        "updatedAt": "2026-12-25"
+      },
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "03337",
+      "stockName": "安東油田服務",
+      "ticker": "03337.HK",
+      "lastPrice": 0.665,
+      "latestDate": "2026-06-30",
+      "firstDate": "2026-06-30",
+      "announcements": [
+        {
+          "date": "2026-06-30",
+          "title": "潛在須予披露交易 - 建議分拆通奧檢測集團股份有限公司並於香港聯合交易所有限公司主板獨立上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0630/2026063003740_c.pdf"
+        }
+      ],
+      "spinTarget": "通奧檢測集團股份有限公司",
+      "spinType": {
+        "code": "ipo_hk",
+        "exchange_zh": "港交所",
+        "exchange_en": "HKEX",
+        "label_zh": "分拆·港股IPO",
+        "label_en": "Spinoff·HKEX IPO",
+        "is_reit": false
+      },
+      "summary": "分拆标的：通奧檢測集團股份有限公司。共 1 条相关公告（2026-06-30）",
+      "_status": "proposed",
+      "marketCap": null,
+      "parentMarketCap": 2.3,
+      "pricePerf": {
+        "priceAtAnnouncement": 0.83,
+        "priceNow": 0.665,
+        "changePct": -19.9,
+        "firstAnnouncementDate": "2026-06-30",
+        "currency": "HKD",
+        "updatedAt": "2026-12-25"
+      },
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "00836",
+      "stockName": "華潤電力",
+      "ticker": "00836.HK",
+      "lastPrice": 20.08,
+      "latestDate": "2026-06-30",
+      "firstDate": "2026-04-29",
+      "announcements": [
+        {
+          "date": "2026-06-30",
+          "title": "華潤新能源控股有限公司建議分拆及A股上市之最新情況",
+          "docUrl": "/listedco/listconews/sehk/2026/0630/2026063003120_c.pdf"
+        },
+        {
+          "date": "2026-06-25",
+          "title": "華潤新能源控股有限公司建議分拆及A股上市之最新情況",
+          "docUrl": "/listedco/listconews/sehk/2026/0625/2026062502021_c.pdf"
+        },
+        {
+          "date": "2026-06-18",
+          "title": "華潤新能源控股有限公司建議分拆及A股上市之最新情況",
+          "docUrl": "/listedco/listconews/sehk/2026/0618/2026061801899_c.pdf"
+        },
+        {
+          "date": "2026-06-10",
+          "title": "華潤新能源控股有限公司建議分拆及A股上市之最新情況",
+          "docUrl": "/listedco/listconews/sehk/2026/0610/2026061001663_c.pdf"
+        },
+        {
+          "date": "2026-05-15",
+          "title": "華潤新能源控股有限公司建議分拆及A股上市之最新情況",
+          "docUrl": "/listedco/listconews/sehk/2026/0515/2026051500913_c.pdf"
+        },
+        {
+          "date": "2026-05-06",
+          "title": "華潤新能源控股有限公司建議分拆及A股上市之最新情況",
+          "docUrl": "/listedco/listconews/sehk/2026/0506/2026050600408_c.pdf"
+        },
+        {
+          "date": "2026-04-30",
+          "title": "公開募集基礎設施證券投資基金之建議分拆及在深圳證券交易所獨立上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0430/2026043000905_c.pdf"
+        },
+        {
+          "date": "2026-04-29",
+          "title": "華潤新能源控股有限公司建議分拆及A股上市之最新情況",
+          "docUrl": "/listedco/listconews/sehk/2026/0429/2026042900186_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "reit_sz",
+        "exchange_zh": "深交所",
+        "exchange_en": "SZSE",
+        "label_zh": "REIT·深交所",
+        "label_en": "REIT·SZSE",
+        "is_reit": true
+      },
+      "summary": "共 8 条相关公告（2026-04-29 ~ 2026-06-30）",
+      "_status": "progress",
+      "marketCap": null,
+      "parentMarketCap": 133.1,
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "02196",
+      "stockName": "復星醫藥",
+      "ticker": "02196.HK",
+      "lastPrice": 16.1,
+      "latestDate": "2026-06-26",
+      "firstDate": "2026-01-22",
+      "announcements": [
+        {
+          "date": "2026-06-26",
+          "title": "海外監管公告 - 關於建議分拆子公司並於香港聯合交易所有限公司主板獨立上市的進展公告",
+          "docUrl": "/listedco/listconews/sehk/2026/0626/2026062601537_c.pdf"
+        },
+        {
+          "date": "2026-06-26",
+          "title": "建議分拆復星安特金並於香港聯合交易所有限公司主板獨立上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0626/2026062601458_c.pdf"
+        },
+        {
+          "date": "2026-02-26",
+          "title": "海外監管公告 - 上海市方達律師事務所關於上海復星醫藥（集團）股份有限公司分拆復星安特金（成都）生物製藥股份有限公司至香港聯合交易所有限公司主板上市相關內幕信息知情人買賣股票情況自查報告的專項核查意見",
+          "docUrl": "/listedco/listconews/sehk/2026/0226/2026022600854_c.pdf"
+        },
+        {
+          "date": "2026-02-26",
+          "title": "海外監管公告 - 中國國際金融股份有限公司關於上海復星醫藥（ 集團）股份有限公司分拆所屬子公司復星安特金（ 成都）生物製藥股份有限公司至香港聯合交易所有限公司主板上市相關內幕信息知情人買賣公司股票情況之專項核查意見",
+          "docUrl": "/listedco/listconews/sehk/2026/0226/2026022600844_c.pdf"
+        },
+        {
+          "date": "2026-02-26",
+          "title": "海外監管公告 - 關於分拆所屬子公司至香港聯合交易所有限公司主板上市相關內幕信息知情人買賣本公司股票情況的自查報告",
+          "docUrl": "/listedco/listconews/sehk/2026/0226/2026022600828_c.pdf"
+        },
+        {
+          "date": "2026-01-22",
+          "title": "海外監管公告 - 安永華明會計師事務所（特殊普通合夥）關於上海復星醫藥（集團）股份有限公司分拆所屬子公司復星安特金（ 成都）生物製藥股份有限公司至香港聯合交易所有限公司主板上市的說明及會計師意見函",
+          "docUrl": "/listedco/listconews/sehk/2026/0122/2026012201053_c.pdf"
+        },
+        {
+          "date": "2026-01-22",
+          "title": "海外監管公告 - 上海市方達律師事務所關於上海復星醫藥（集團）股份有限公司分拆復星安特金（成都）生物製藥股份有限公司至香港聯合交易所有限公司主板上市的法律意見書",
+          "docUrl": "/listedco/listconews/sehk/2026/0122/2026012201045_c.pdf"
+        },
+        {
+          "date": "2026-01-22",
+          "title": "海外監管公告 - 中國國際金融股份有限公司關於上海復星醫藥（ 集團）股份有限公司分拆所屬子公司復星安特金（ 成都）生物製藥股份有限公司至香港聯合交易所有限公司主板上市之獨立財務顧問核查意見",
+          "docUrl": "/listedco/listconews/sehk/2026/0122/2026012201041_c.pdf"
+        },
+        {
+          "date": "2026-01-22",
+          "title": "海外監管公告 - 董事會關於公司擬分拆所屬子公司復星安特金（ 成都）生物製藥股份有限公司至香港聯合交易所有限公司主板上市履行法定程序的完備性、合規性及提交的法律文件有效性的說明",
+          "docUrl": "/listedco/listconews/sehk/2026/0122/2026012201033_c.pdf"
+        },
+        {
+          "date": "2026-01-22",
+          "title": "海外監管公告 - 關於分拆子公司上市的一般風險提示性公告",
+          "docUrl": "/listedco/listconews/sehk/2026/0122/2026012201021_c.pdf"
+        },
+        {
+          "date": "2026-01-22",
+          "title": "海外監管公告 - 關於分拆所屬子公司復星安特金（ 成都）生物製藥股份有限公司至香港聯合交易所有限公司主板上市的預案",
+          "docUrl": "/listedco/listconews/sehk/2026/0122/2026012201019_c.pdf"
+        },
+        {
+          "date": "2026-01-22",
+          "title": "自願公告 - 建議分拆本公司附屬公司復星安特金並於聯交所上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0122/2026012200955_c.pdf"
+        }
+      ],
+      "spinTarget": "子公司",
+      "spinType": {
+        "code": "ipo_hk",
+        "exchange_zh": "港交所",
+        "exchange_en": "HKEX",
+        "label_zh": "分拆·港股IPO",
+        "label_en": "Spinoff·HKEX IPO",
+        "is_reit": false
+      },
+      "summary": "分拆标的：子公司。共 12 条相关公告（2026-01-22 ~ 2026-06-26）",
+      "_status": "progress",
+      "marketCap": null,
+      "parentMarketCap": 55.0,
+      "pricePerf": {
+        "priceAtAnnouncement": 19.704,
+        "priceNow": 16.1,
+        "changePct": -18.3,
+        "firstAnnouncementDate": "2026-01-22",
+        "currency": "HKD",
+        "updatedAt": "2026-12-25"
+      },
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "01109",
+      "stockName": "華潤置地",
+      "ticker": "01109.HK",
+      "lastPrice": 26.88,
+      "latestDate": "2026-05-18",
+      "firstDate": "2026-04-28",
+      "announcements": [
+        {
+          "date": "2026-05-18",
+          "title": "建議分拆獲聯交所批准",
+          "docUrl": "/listedco/listconews/sehk/2026/0518/2026051801187_c.pdf"
+        },
+        {
+          "date": "2026-04-28",
+          "title": "公開募集商業不動產投資信託基金之建議分拆及在深圳證券交易所上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0428/2026042803126_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "reit_sz",
+        "exchange_zh": "深交所",
+        "exchange_en": "SZSE",
+        "label_zh": "REIT·深交所",
+        "label_en": "REIT·SZSE",
+        "is_reit": true
+      },
+      "summary": "共 2 条相关公告（2026-04-28 ~ 2026-05-18）",
+      "_status": "approved",
+      "marketCap": null,
+      "parentMarketCap": 245.3,
+      "pricePerf": {
+        "priceAtAnnouncement": 29.788,
+        "priceNow": 26.9,
+        "changePct": -9.7,
+        "firstAnnouncementDate": "2026-04-28",
+        "currency": "HKD",
+        "updatedAt": "2026-12-25"
+      },
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "01979",
+      "stockName": "天寶集團",
+      "ticker": "01979.HK",
+      "lastPrice": 1.3,
+      "latestDate": "2026-05-14",
+      "firstDate": "2026-05-14",
+      "announcements": [
+        {
+          "date": "2026-05-14",
+          "title": "內幕消息 廣東天寶電子科技股份有限公司的 建議分拆並於中國證券交易所進行獨立A股上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0514/2026051401481_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "ipo_a",
+        "exchange_zh": "A股",
+        "exchange_en": "A-Share",
+        "label_zh": "分拆·A股上市",
+        "label_en": "Spinoff·A-Share IPO",
+        "is_reit": false
+      },
+      "summary": "共 1 条相关公告（2026-05-14）",
+      "_status": "proposed",
+      "marketCap": null,
+      "parentMarketCap": 1.7,
+      "pricePerf": {
+        "priceAtAnnouncement": 2.778,
+        "priceNow": 1.3,
+        "changePct": -53.2,
+        "firstAnnouncementDate": "2026-05-14",
+        "currency": "HKD",
+        "updatedAt": "2026-12-25"
+      },
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "02899",
+      "stockName": "紫金礦業",
+      "ticker": "02899.HK",
+      "lastPrice": 24.98,
+      "latestDate": "2026-04-07",
+      "firstDate": "2026-04-07",
+      "announcements": [
+        {
+          "date": "2026-04-07",
+          "title": "中信證券股份有限公司關於紫金礦業集團股份有限公司分拆所屬子公司紫金黃金國際有限公司境外上市之持續督導核查意見",
+          "docUrl": "/listedco/listconews/sehk/2026/0407/2026040700038_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "ipo_other",
+        "exchange_zh": "待定",
+        "exchange_en": "TBD",
+        "label_zh": "分拆·独立上市",
+        "label_en": "Spinoff·IPO",
+        "is_reit": false
+      },
+      "summary": "共 1 条相关公告（2026-04-07）",
+      "_status": "listed",
+      "marketCap": 390.9,
+      "parentMarketCap": 850.4,
+      "spinoffPricePerf": [
+        {
+          "spinoff": "2259.HK",
+          "spinoffName": "紫金黃金國際",
+          "spinoffDate": "2025-09-30",
+          "spinoffPriceAtListing": 118.055,
+          "spinoffPriceNow": 113.6,
+          "spinoffChangePct": -3.8,
+          "currency": "HKD",
+          "confidence": 100,
+          "autoMatched": false,
+          "source": "known_db",
+          "updatedAt": "2026-12-25"
+        }
+      ],
+      "pricePerf": {
+        "priceAtAnnouncement": 36.135,
+        "priceNow": 24.94,
+        "changePct": -31.0,
+        "firstAnnouncementDate": "2026-04-07",
+        "currency": "HKD",
+        "updatedAt": "2026-12-25"
+      },
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆标的市值约为母公司的46.0%，机构强制抛售的特征不算典型，上市后表现为-3.8%，暂未看到明显的格林布拉特式错杀信号。",
+        "en": "At roughly 46.0% of parent market cap, this doesn't strongly fit Greenblatt's 'unwanted small spinoff' profile. Post-listing performance is -3.8%, with no clear sign of the classic forced-selling mispricing yet."
+      }
+    },
+    {
+      "stockCode": "00842",
+      "stockName": "理士國際",
+      "ticker": "00842.HK",
+      "lastPrice": 0.63,
+      "latestDate": "2026-04-01",
+      "firstDate": "2025-12-31",
+      "announcements": [
+        {
+          "date": "2026-04-01",
+          "title": "有關建議分拆及建議分派之最新消息",
+          "docUrl": "/listedco/listconews/sehk/2026/0401/2026040104407_c.pdf"
+        },
+        {
+          "date": "2026-03-30",
+          "title": "有關建議分拆及建議分派之最新消息",
+          "docUrl": "/listedco/listconews/sehk/2026/0330/2026033004043_c.pdf"
+        },
+        {
+          "date": "2026-03-10",
+          "title": "有關建議分拆及建議分派之最新消息",
+          "docUrl": "/listedco/listconews/sehk/2026/0310/2026031000054_c.pdf"
+        },
+        {
+          "date": "2026-02-27",
+          "title": "有關建議分拆及建議分派之最新消息",
+          "docUrl": "/listedco/listconews/sehk/2026/0227/2026022701176_c.pdf"
+        },
+        {
+          "date": "2026-02-02",
+          "title": "有關建議分拆及建議分派之最新消息",
+          "docUrl": "/listedco/listconews/sehk/2026/0202/2026020201305_c.pdf"
+        },
+        {
+          "date": "2026-01-13",
+          "title": "有關建議分拆及建議分派之最新消息",
+          "docUrl": "/listedco/listconews/sehk/2026/0113/2026011301400_c.pdf"
+        },
+        {
+          "date": "2025-12-31",
+          "title": "有關分拆公司的建議分拆及在美國單獨上市之最新消息",
+          "docUrl": "/listedco/listconews/sehk/2025/1231/2025123100006_c.pdf"
+        }
+      ],
+      "spinTarget": "公司的建議分拆及",
+      "spinType": {
+        "code": "ipo_other",
+        "exchange_zh": "待定",
+        "exchange_en": "TBD",
+        "label_zh": "分拆·独立上市",
+        "label_en": "Spinoff·IPO",
+        "is_reit": false
+      },
+      "summary": "分拆标的：公司的建議分拆及。共 7 条相关公告（2025-12-31 ~ 2026-04-01）",
+      "_status": "proposed",
+      "marketCap": null,
+      "parentMarketCap": 1.2,
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "01530",
+      "stockName": "三生製藥",
+      "ticker": "01530.HK",
+      "lastPrice": 13.69,
+      "latestDate": "2026-03-30",
+      "firstDate": "2026-03-30",
+      "announcements": [
+        {
+          "date": "2026-03-30",
+          "title": "建議分拆蔓迪國際 並於香港聯合交易所有限公司主板獨立上市 及 以實物分派方式宣派附條件特別股息",
+          "docUrl": "/listedco/listconews/sehk/2026/0330/2026033002423_c.pdf"
+        }
+      ],
+      "spinTarget": "蔓迪國際",
+      "spinType": {
+        "code": "ipo_hk_dist",
+        "exchange_zh": "港交所",
+        "exchange_en": "HKEX",
+        "label_zh": "IPO+实物分派",
+        "label_en": "IPO+Distribution",
+        "is_reit": false
+      },
+      "summary": "分拆标的：蔓迪國際。共 1 条相关公告（2026-03-30）",
+      "_status": "proposed",
+      "marketCap": null,
+      "parentMarketCap": 43.4,
+      "pricePerf": {
+        "priceAtAnnouncement": 23.927,
+        "priceNow": 13.64,
+        "changePct": -43.0,
+        "firstAnnouncementDate": "2026-03-30",
+        "currency": "HKD",
+        "updatedAt": "2026-12-25"
+      },
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "00384",
+      "stockName": "中國燃氣",
+      "ticker": "00384.HK",
+      "lastPrice": 5.425,
+      "latestDate": "2026-03-20",
+      "firstDate": "2026-03-20",
+      "announcements": [
+        {
+          "date": "2026-03-20",
+          "title": "自願性公告 - 有關建議分拆上市之最新進展",
+          "docUrl": "/listedco/listconews/sehk/2026/0320/2026032001769_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "ipo_other",
+        "exchange_zh": "待定",
+        "exchange_en": "TBD",
+        "label_zh": "分拆·独立上市",
+        "label_en": "Spinoff·IPO",
+        "is_reit": false
+      },
+      "summary": "共 1 条相关公告（2026-03-20）",
+      "_status": "progress",
+      "marketCap": null,
+      "parentMarketCap": 37.8,
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "01523",
+      "stockName": "珩灣科技",
+      "ticker": "01523.HK",
+      "lastPrice": 7.345,
+      "latestDate": "2026-02-25",
+      "firstDate": "2026-02-25",
+      "announcements": [
+        {
+          "date": "2026-02-25",
+          "title": "擬議分拆及將分拆實體於納斯達克獨立上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0225/2026022500599_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "ipo_other",
+        "exchange_zh": "待定",
+        "exchange_en": "TBD",
+        "label_zh": "分拆·独立上市",
+        "label_en": "Spinoff·IPO",
+        "is_reit": false
+      },
+      "summary": "共 1 条相关公告（2026-02-25）",
+      "_status": "proposed",
+      "marketCap": null,
+      "parentMarketCap": 10.4,
+      "pricePerf": {
+        "priceAtAnnouncement": 8.08,
+        "priceNow": 7.4,
+        "changePct": -8.4,
+        "firstAnnouncementDate": "2026-02-25",
+        "currency": "HKD",
+        "updatedAt": "2026-12-25"
+      },
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "00041",
+      "stockName": "鷹君",
+      "ticker": "00041.HK",
+      "lastPrice": 14.15,
+      "latestDate": "2026-02-25",
+      "firstDate": "2026-02-25",
+      "announcements": [
+        {
+          "date": "2026-02-25",
+          "title": "(1) 以實物分派股份合訂單位方式宣派特別股息；及(2) 記錄日期及暫停辦理股份過戶登記手續",
+          "docUrl": "/listedco/listconews/sehk/2026/0225/2026022500757_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "intro_hk",
+        "exchange_zh": "港交所",
+        "exchange_en": "HKEX",
+        "label_zh": "介紹上市",
+        "label_en": "Intro Listing",
+        "is_reit": false
+      },
+      "summary": "共 1 条相关公告（2026-02-25）",
+      "_status": "announced",
+      "distributionDate": "2026-03-16",
+      "marketCap": null,
+      "parentMarketCap": 13.6,
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "07489",
+      "stockName": "嵐圖汽車",
+      "ticker": "07489.HK",
+      "lastPrice": 1.18,
+      "latestDate": "2026-02-12",
+      "firstDate": "2026-02-12",
+      "announcements": [
+        {
+          "date": "2026-02-12",
+          "title": "885,381,529股H股(每股人民幣1.00元)以介紹方式於香港聯合交易所有限公司主板上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0212/2026021201387_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "intro_hk",
+        "exchange_zh": "港交所",
+        "exchange_en": "HKEX",
+        "label_zh": "介紹上市",
+        "label_en": "Intro Listing",
+        "is_reit": false
+      },
+      "summary": "共 1 条相关公告（2026-02-12）",
+      "_status": "announced",
+      "marketCap": 5.6,
+      "parentMarketCap": 5.6,
+      "spinoffPricePerf": [
+        {
+          "spinoff": "7489.HK",
+          "spinoffName": "嵐圖汽車",
+          "spinoffDate": "2026-02-12",
+          "spinoffPriceAtListing": null,
+          "spinoffPriceNow": 1.19,
+          "spinoffChangePct": null,
+          "currency": "HKD",
+          "confidence": 100,
+          "autoMatched": false,
+          "source": "known_db",
+          "updatedAt": "2026-12-25",
+          "note": "介紹上市，無發行價"
+        }
+      ],
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "03393",
+      "stockName": "威勝控股",
+      "ticker": "03393.HK",
+      "lastPrice": 9.35,
+      "latestDate": "2026-01-27",
+      "firstDate": "2026-01-27",
+      "announcements": [
+        {
+          "date": "2026-01-27",
+          "title": "建議分拆惟遠能源技術股份有限公司並於香港聯合交易所有限公司主板獨立上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0127/2026012700892_c.pdf"
+        }
+      ],
+      "spinTarget": "惟遠能源技術股份有限公司",
+      "spinType": {
+        "code": "ipo_hk",
+        "exchange_zh": "港交所",
+        "exchange_en": "HKEX",
+        "label_zh": "分拆·港股IPO",
+        "label_en": "Spinoff·HKEX IPO",
+        "is_reit": false
+      },
+      "summary": "分拆标的：惟遠能源技術股份有限公司。共 1 条相关公告（2026-01-27）",
+      "_status": "proposed",
+      "marketCap": null,
+      "parentMarketCap": 12.2,
+      "pricePerf": {
+        "priceAtAnnouncement": 23.645,
+        "priceNow": 9.34,
+        "changePct": -60.5,
+        "firstAnnouncementDate": "2026-01-27",
+        "currency": "HKD",
+        "updatedAt": "2026-12-25"
+      },
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "02382",
+      "stockName": "舜宇光學科技",
+      "ticker": "02382.HK",
+      "lastPrice": 66.85,
+      "latestDate": "2026-01-27",
+      "firstDate": "2026-01-05",
+      "announcements": [
+        {
+          "date": "2026-01-27",
+          "title": "內幕消息 - 有關建議分拆本集團車載相關光學業務及獨立上市的最新情況",
+          "docUrl": "/listedco/listconews/sehk/2026/0127/2026012700056_c.pdf"
+        },
+        {
+          "date": "2026-01-05",
+          "title": "內幕消息 - 建議分拆本集團車載相關光學業務並在香港聯合交易所有限公司主板獨立上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0105/2026010502011_c.pdf"
+        }
+      ],
+      "spinTarget": "本集團車載相關光學業務並",
+      "spinType": {
+        "code": "ipo_hk",
+        "exchange_zh": "港交所",
+        "exchange_en": "HKEX",
+        "label_zh": "分拆·港股IPO",
+        "label_en": "Spinoff·HKEX IPO",
+        "is_reit": false
+      },
+      "summary": "分拆标的：本集團車載相關光學業務並。共 2 条相关公告（2026-01-05 ~ 2026-01-27）",
+      "_status": "progress",
+      "marketCap": null,
+      "parentMarketCap": 91.9,
+      "pricePerf": {
+        "priceAtAnnouncement": 66.756,
+        "priceNow": 66.85,
+        "changePct": 0.1,
+        "firstAnnouncementDate": "2026-01-05",
+        "currency": "HKD",
+        "updatedAt": "2026-12-25"
+      },
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "01357",
+      "stockName": "美圖公司",
+      "ticker": "01357.HK",
+      "lastPrice": 3.64,
+      "latestDate": "2026-01-26",
+      "firstDate": "2026-01-26",
+      "announcements": [
+        {
+          "date": "2026-01-26",
+          "title": "業務發展最新情況 - 深圳護家科技(集團)股份有限公司之擬獨立上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0126/2026012602065_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "ipo_other",
+        "exchange_zh": "待定",
+        "exchange_en": "TBD",
+        "label_zh": "分拆·独立上市",
+        "label_en": "Spinoff·IPO",
+        "is_reit": false
+      },
+      "summary": "共 1 条相关公告（2026-01-26）",
+      "_status": "progress",
+      "marketCap": null,
+      "parentMarketCap": 21.0,
+      "pricePerf": {
+        "priceAtAnnouncement": 7.865,
+        "priceNow": 3.625,
+        "changePct": -53.9,
+        "firstAnnouncementDate": "2026-01-26",
+        "currency": "HKD",
+        "updatedAt": "2026-12-25"
+      },
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "02096",
+      "stockName": "先聲藥業",
+      "ticker": "02096.HK",
+      "lastPrice": 9.445,
+      "latestDate": "2026-01-09",
+      "firstDate": "2026-01-09",
+      "announcements": [
+        {
+          "date": "2026-01-09",
+          "title": "建議分拆先聲再明醫藥股份有限公司及在香港聯合交易所有限公司主板獨立上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0109/2026010901364_c.pdf"
+        }
+      ],
+      "spinTarget": "先聲再明醫藥股份有限公司及",
+      "spinType": {
+        "code": "ipo_hk",
+        "exchange_zh": "港交所",
+        "exchange_en": "HKEX",
+        "label_zh": "分拆·港股IPO",
+        "label_en": "Spinoff·HKEX IPO",
+        "is_reit": false
+      },
+      "summary": "分拆标的：先聲再明醫藥股份有限公司及。共 1 条相关公告（2026-01-09）",
+      "_status": "proposed",
+      "marketCap": null,
+      "parentMarketCap": 30.8,
+      "pricePerf": {
+        "priceAtAnnouncement": 11.897,
+        "priceNow": 9.43,
+        "changePct": -20.7,
+        "firstAnnouncementDate": "2026-01-09",
+        "currency": "HKD",
+        "updatedAt": "2026-12-25"
+      },
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "09888",
+      "stockName": "百度集團－ＳＷ",
+      "ticker": "09888.HK",
+      "lastPrice": 62.05,
+      "latestDate": "2026-01-02",
+      "firstDate": "2026-01-02",
+      "announcements": [
+        {
+          "date": "2026-01-02",
+          "title": "建議分拆崑崙芯於香港聯合交易所有限公司主板獨立上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0102/2026010200014_c.pdf"
+        }
+      ],
+      "spinTarget": "",
+      "spinType": {
+        "code": "ipo_hk",
+        "exchange_zh": "港交所",
+        "exchange_en": "HKEX",
+        "label_zh": "分拆·港股IPO",
+        "label_en": "Spinoff·HKEX IPO",
+        "is_reit": false
+      },
+      "summary": "共 1 条相关公告（2026-01-02）",
+      "_status": "proposed",
+      "marketCap": null,
+      "parentMarketCap": 215.8,
+      "pricePerf": {
+        "priceAtAnnouncement": 143.8,
+        "priceNow": 62.05,
+        "changePct": -56.8,
+        "firstAnnouncementDate": "2026-01-02",
+        "currency": "HKD",
+        "updatedAt": "2026-12-25"
+      },
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
+    {
+      "stockCode": "01766",
+      "stockName": "中國中車",
+      "ticker": "01766.HK",
+      "lastPrice": 5.635,
+      "latestDate": "2025-12-28",
+      "firstDate": "2025-12-28",
+      "announcements": [
+        {
+          "date": "2025-12-28",
+          "title": "海外監管公告 - 北京市嘉源律師事務所關於中國中車股份有限公司分拆所屬子公司中車戚墅堰機車車輛工藝研 究所股份有限公司至深圳證券交易所創業板上市相關內幕信息知情人買賣公司股票情況之專項核查意見",
+          "docUrl": "/listedco/listconews/sehk/2025/1228/2025122800065_c.pdf"
+        },
+        {
+          "date": "2025-12-28",
+          "title": "海外監管公告 - 中信證券股份有限公司關於中國中車股份有限公司分拆所屬子公司中車戚墅堰機車車輛工藝研 究所股份有限公司至深圳證券交易所創業板上市相關內幕信息知情人買賣公司股票情況之專項核查意見",
+          "docUrl": "/listedco/listconews/sehk/2025/1228/2025122800049_c.pdf"
+        },
+        {
+          "date": "2025-12-28",
+          "title": "海外監管公告 - 中國國際金融股份有限公司關於中國中車股份有限公司分拆所屬子公司中車戚墅堰機車車輛工 藝研究所股份有限公司至深圳證券交易所創業板上市相關內幕信息知情人買賣公司股票情況之專項核查意見",
+          "docUrl": "/listedco/listconews/sehk/2025/1228/2025122800029_c.pdf"
+        },
+        {
+          "date": "2025-12-28",
+          "title": "海外監管公告 - 中國中車股份有限公司關於分拆所屬子公司中車戚墅堰機車車輛工藝研究所股份有限公司至深 圳證券交易所創業板上市相關內幕信息知情人買賣公司股票情況的自查報告",
+          "docUrl": "/listedco/listconews/sehk/2025/1228/2025122800009_c.pdf"
+        }
+      ],
+      "spinTarget": "中車戚墅堰機車車輛工藝研究所股份有限公司",
+      "spinType": {
+        "code": "ipo_a_sz",
+        "exchange_zh": "深交所",
+        "exchange_en": "SZSE",
+        "label_zh": "分拆·A股深交所",
+        "label_en": "Spinoff·A-Share SZSE",
+        "is_reit": false
+      },
+      "summary": "分拆标的：中車戚墅堰機車車輛工藝研究所股份有限公司。共 4 条相关公告（2025-12-28）",
+      "_status": "announced",
+      "marketCap": null,
+      "parentMarketCap": 207.0,
+      "pricePerf": {
+        "priceAtAnnouncement": 5.732,
+        "priceNow": 5.635,
+        "changePct": -1.7,
+        "firstAnnouncementDate": "2025-12-28",
+        "currency": "HKD",
+        "updatedAt": "2026-12-25"
+      },
+      "lastUpdated": "2026-12-25T19:25:02Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    }
+  ]
 }

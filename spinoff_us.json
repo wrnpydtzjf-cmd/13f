@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T04:37:27Z",
+  "updatedAt": "2026-12-25T19:23:43Z",
   "dateFrom": "20251225",
   "dateTo": "20261225",
   "count": 77,
@@ -3227,9 +3227,23 @@
       "parentMarketCap": 728.3,
       "marketCap": 538.0,
       "nameCN": "霍尼韦尔",
+      "spinoffPricePerf": [
+        {
+          "parent": "HON",
+          "spinoff": "HONA",
+          "spinoffDate": "2026-06-29",
+          "parentPriceAtSpin": 226.407,
+          "parentPriceNow": 234.48,
+          "parentChangePct": 3.6,
+          "spinoffPriceAtSpin": 219.66,
+          "spinoffPriceNow": 174.0,
+          "spinoffChangePct": -20.8,
+          "updatedAt": "2026-12-25"
+        }
+      ],
       "greenblattNote": {
-        "zh": "数据尚不足以判断是否符合格林布拉特分拆筛选特征，建议关注后续市值和价格数据。",
-        "en": "Not enough data yet to assess this against Greenblatt's spinoff criteria — worth watching for market-cap and price data as it becomes available."
+        "zh": "分拆标的市值约为母公司的73.9%，规模不算典型的'机构抛售'目标，上市后表现为-20.8%。",
+        "en": "At roughly 73.9% of parent market cap, this isn't the classic small-orphan target for institutional dumping. Post-listing performance is -20.8%."
       }
     },
     {
