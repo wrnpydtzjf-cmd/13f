@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-25T19:11:10.827766Z",
+  "updated": "2026-12-26T04:27:32.520223Z",
   "quotes": {
     "HCC": {
-      "c": 87.93,
+      "c": 87.91,
       "h": 89.45,
       "l": 87.01,
-      "o": 88.14,
+      "o": 88.13,
       "pc": 88.82,
       "t": 1798146000
     },
     "RIG": {
-      "c": 4.79,
+      "c": 4.78,
       "h": 4.82,
       "l": 4.75,
-      "o": 4.8,
+      "o": 4.79,
       "pc": 4.79,
       "t": 1798146000
     },
     "AMR": {
-      "c": 151.35,
+      "c": 151.32,
       "h": 153.32,
       "l": 148,
-      "o": 152.33,
+      "o": 152.32,
       "pc": 152.98,
       "t": 1798146000
     },
     "KSPI": {
-      "c": 89.77,
-      "h": 89.95,
+      "c": 89.75,
+      "h": 89.94,
       "l": 89.05,
-      "o": 89.9,
+      "o": 89.89,
       "pc": 88.89,
       "t": 1798146000
     }
@@ -100,12 +100,19 @@
     }
   },
   "exitPerf": {
-    "CHK": {
+    "GOOG": {
+      "entryQuarter": "2015 Q4",
+      "entryPrice": 758.87,
+      "exitQuarter": "2017 Q4",
+      "exitPrice": 50.45,
+      "changePct": -93.4
+    },
+    "C": {
       "entryQuarter": "2013 Q2",
-      "entryPrice": 20.38,
-      "exitQuarter": "2014 Q2",
-      "exitPrice": 31.08,
-      "changePct": 52.5
+      "entryPrice": 47.97,
+      "exitQuarter": "2015 Q1",
+      "exitPrice": 37.55,
+      "changePct": -21.7
     },
     "BRK.B": {
       "entryQuarter": "2014 Q1",
@@ -114,13 +121,6 @@
       "exitPrice": 146.28,
       "changePct": 11.3
     },
-    "GOOG": {
-      "entryQuarter": "2015 Q4",
-      "entryPrice": 758.87,
-      "exitQuarter": "2017 Q4",
-      "exitPrice": 50.45,
-      "changePct": -93.4
-    },
     "GS": {
       "entryQuarter": "2013 Q2",
       "entryPrice": 151.25,
@@ -128,12 +128,12 @@
       "exitPrice": 127.4,
       "changePct": -15.8
     },
-    "C": {
+    "CHK": {
       "entryQuarter": "2013 Q2",
-      "entryPrice": 47.97,
-      "exitQuarter": "2015 Q1",
-      "exitPrice": 37.55,
-      "changePct": -21.7
+      "entryPrice": 20.38,
+      "exitQuarter": "2014 Q2",
+      "exitPrice": 31.08,
+      "changePct": 52.5
     }
   }
 }
