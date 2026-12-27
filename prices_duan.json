@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:55:46.862607Z",
+  "updated": "2026-12-27T04:07:16.525321Z",
   "quotes": {
     "AAPL": {
       "c": 345.67,
@@ -375,12 +375,12 @@
       "exitPrice": 39.7,
       "changePct": -36.3
     },
-    "BRK.B": {
-      "entryQuarter": "2018 Q4",
-      "entryPrice": 364.77,
-      "exitQuarter": "2026 Q1",
-      "exitPrice": 505.82,
-      "changePct": 38.7
+    "INOD": {
+      "entryQuarter": "2026 Q1",
+      "entryPrice": 38.98,
+      "exitQuarter": "2026 Q2",
+      "exitPrice": 109.61,
+      "changePct": 181.2
     },
     "CRCL": {
       "entryQuarter": "2026 Q1",
@@ -389,19 +389,19 @@
       "exitPrice": 127.37,
       "changePct": 111.2
     },
-    "INOD": {
-      "entryQuarter": "2026 Q1",
-      "entryPrice": 38.98,
-      "exitQuarter": "2026 Q2",
-      "exitPrice": 109.61,
-      "changePct": 181.2
-    },
     "BABA": {
       "entryQuarter": "2021 Q2",
       "entryPrice": 103.63,
       "exitQuarter": "2026 Q2",
       "exitPrice": 139.31,
       "changePct": 34.4
+    },
+    "BRK.B": {
+      "entryQuarter": "2018 Q4",
+      "entryPrice": 364.77,
+      "exitQuarter": "2026 Q1",
+      "exitPrice": 505.82,
+      "changePct": 38.7
     }
   }
 }
