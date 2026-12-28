@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T18:21:08.626430Z",
+  "updated": "2026-12-28T04:36:25.419670Z",
   "quotes": {
     "AAPL": {
       "c": 345.67,
@@ -375,6 +375,13 @@
       "exitPrice": 127.37,
       "changePct": 111.2
     },
+    "BABA": {
+      "entryQuarter": "2021 Q2",
+      "entryPrice": 103.63,
+      "exitQuarter": "2026 Q2",
+      "exitPrice": 139.31,
+      "changePct": 34.4
+    },
     "YY": {
       "entryQuarter": "2020 Q4",
       "entryPrice": 62.33,
@@ -388,13 +395,6 @@
       "exitQuarter": "2026 Q2",
       "exitPrice": 109.61,
       "changePct": 181.2
-    },
-    "BABA": {
-      "entryQuarter": "2021 Q2",
-      "entryPrice": 103.63,
-      "exitQuarter": "2026 Q2",
-      "exitPrice": 139.31,
-      "changePct": 34.4
     },
     "BRK.B": {
       "entryQuarter": "2018 Q4",
