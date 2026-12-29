@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T23:11:39.568101Z",
+  "updated": "2026-12-29T05:48:21.412583Z",
   "quotes": {
     "AAPL": {
       "c": 343.76,
@@ -368,6 +368,13 @@
     }
   },
   "exitPerf": {
+    "CRCL": {
+      "entryQuarter": "2026 Q1",
+      "entryPrice": 60.31,
+      "exitQuarter": "2026 Q2",
+      "exitPrice": 127.37,
+      "changePct": 111.2
+    },
     "INOD": {
       "entryQuarter": "2026 Q1",
       "entryPrice": 38.98,
@@ -381,13 +388,6 @@
       "exitQuarter": "2026 Q1",
       "exitPrice": 505.82,
       "changePct": 38.7
-    },
-    "CRCL": {
-      "entryQuarter": "2026 Q1",
-      "entryPrice": 60.31,
-      "exitQuarter": "2026 Q2",
-      "exitPrice": 127.37,
-      "changePct": 111.2
     },
     "BABA": {
       "entryQuarter": "2021 Q2",
