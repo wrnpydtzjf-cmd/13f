@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-29T05:48:01.371394Z",
+  "updated": "2026-12-29T20:36:53.873924Z",
   "quotes": {
     "HCC": {
-      "c": 88.45,
-      "h": 88.93,
-      "l": 87.01,
-      "o": 87.98,
-      "pc": 87.91,
-      "t": 1798491600
+      "c": 88.27,
+      "h": 89.5,
+      "l": 87.39,
+      "o": 89.31,
+      "pc": 88.45,
+      "t": 1798576541
     },
     "RIG": {
-      "c": 4.88,
-      "h": 4.88,
+      "c": 4.8,
+      "h": 4.93,
       "l": 4.78,
-      "o": 4.79,
-      "pc": 4.78,
-      "t": 1798491600
+      "o": 4.93,
+      "pc": 4.88,
+      "t": 1798576595
     },
     "AMR": {
-      "c": 150.17,
-      "h": 150.96,
-      "l": 147,
-      "o": 149.98,
-      "pc": 151.32,
-      "t": 1798491600
+      "c": 150.59,
+      "h": 152.28,
+      "l": 148.86,
+      "o": 149.99,
+      "pc": 150.17,
+      "t": 1798576524
     },
     "KSPI": {
-      "c": 89.2,
-      "h": 89.69,
-      "l": 88.61,
-      "o": 89.69,
-      "pc": 89.75,
-      "t": 1798491600
+      "c": 88.86,
+      "h": 89.66,
+      "l": 88.17,
+      "o": 89.59,
+      "pc": 89.2,
+      "t": 1798576593
     }
   },
   "costBasis": {
@@ -107,12 +107,12 @@
       "exitPrice": 127.4,
       "changePct": -15.8
     },
-    "BRK.B": {
-      "entryQuarter": "2014 Q1",
-      "entryPrice": 131.47,
-      "exitQuarter": "2016 Q3",
-      "exitPrice": 146.28,
-      "changePct": 11.3
+    "CHK": {
+      "entryQuarter": "2013 Q2",
+      "entryPrice": 20.38,
+      "exitQuarter": "2014 Q2",
+      "exitPrice": 31.08,
+      "changePct": 52.5
     },
     "GOOG": {
       "entryQuarter": "2015 Q4",
@@ -121,19 +121,19 @@
       "exitPrice": 50.45,
       "changePct": -93.4
     },
-    "CHK": {
-      "entryQuarter": "2013 Q2",
-      "entryPrice": 20.38,
-      "exitQuarter": "2014 Q2",
-      "exitPrice": 31.08,
-      "changePct": 52.5
-    },
     "C": {
       "entryQuarter": "2013 Q2",
       "entryPrice": 47.97,
       "exitQuarter": "2015 Q1",
       "exitPrice": 37.55,
       "changePct": -21.7
+    },
+    "BRK.B": {
+      "entryQuarter": "2014 Q1",
+      "entryPrice": 131.47,
+      "exitQuarter": "2016 Q3",
+      "exitPrice": 146.28,
+      "changePct": 11.3
     }
   }
 }
