@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-29T20:36:53.873924Z",
+  "updated": "2026-12-30T04:48:49.912134Z",
   "quotes": {
     "HCC": {
-      "c": 88.27,
+      "c": 88.72,
       "h": 89.5,
       "l": 87.39,
-      "o": 89.31,
+      "o": 89.1,
       "pc": 88.45,
-      "t": 1798576541
+      "t": 1798578000
     },
     "RIG": {
-      "c": 4.8,
+      "c": 4.79,
       "h": 4.93,
       "l": 4.78,
-      "o": 4.93,
+      "o": 4.92,
       "pc": 4.88,
-      "t": 1798576595
+      "t": 1798578000
     },
     "AMR": {
-      "c": 150.59,
+      "c": 151.42,
       "h": 152.28,
       "l": 148.86,
-      "o": 149.99,
+      "o": 149.98,
       "pc": 150.17,
-      "t": 1798576524
+      "t": 1798578000
     },
     "KSPI": {
-      "c": 88.86,
-      "h": 89.66,
+      "c": 88.88,
+      "h": 89.65,
       "l": 88.17,
-      "o": 89.59,
+      "o": 89.65,
       "pc": 89.2,
-      "t": 1798576593
+      "t": 1798578000
     }
   },
   "costBasis": {
@@ -100,13 +100,6 @@
     }
   },
   "exitPerf": {
-    "GS": {
-      "entryQuarter": "2013 Q2",
-      "entryPrice": 151.25,
-      "exitQuarter": "2014 Q2",
-      "exitPrice": 127.4,
-      "changePct": -15.8
-    },
     "CHK": {
       "entryQuarter": "2013 Q2",
       "entryPrice": 20.38,
@@ -114,19 +107,26 @@
       "exitPrice": 31.08,
       "changePct": 52.5
     },
-    "GOOG": {
-      "entryQuarter": "2015 Q4",
-      "entryPrice": 758.87,
-      "exitQuarter": "2017 Q4",
-      "exitPrice": 50.45,
-      "changePct": -93.4
-    },
     "C": {
       "entryQuarter": "2013 Q2",
       "entryPrice": 47.97,
       "exitQuarter": "2015 Q1",
       "exitPrice": 37.55,
       "changePct": -21.7
+    },
+    "GS": {
+      "entryQuarter": "2013 Q2",
+      "entryPrice": 151.25,
+      "exitQuarter": "2014 Q2",
+      "exitPrice": 127.4,
+      "changePct": -15.8
+    },
+    "GOOG": {
+      "entryQuarter": "2015 Q4",
+      "entryPrice": 758.87,
+      "exitQuarter": "2017 Q4",
+      "exitPrice": 50.45,
+      "changePct": -93.4
     },
     "BRK.B": {
       "entryQuarter": "2014 Q1",
