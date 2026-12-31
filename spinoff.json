@@ -1,9 +1,62 @@
 {
-  "updatedAt": "2026-12-31T05:04:39Z",
+  "updatedAt": "2026-12-31T20:34:05Z",
   "dateFrom": "20251231",
   "dateTo": "20261231",
   "count": 40,
   "companies": [
+    {
+      "stockCode": "00656",
+      "stockName": "復星國際",
+      "ticker": "00656.HK",
+      "lastPrice": 4.435,
+      "latestDate": "2026-12-31",
+      "firstDate": "2026-03-26",
+      "announcements": [
+        {
+          "date": "2026-12-31",
+          "title": "進展公告 - 擬通過中國商業不動產證券投資基金在上海證券交易所分拆並獨立上市之三亞亞特蘭蒂斯項目",
+          "docUrl": "/listedco/listconews/sehk/2026/1231/2026123101972_c.pdf"
+        },
+        {
+          "date": "2026-08-28",
+          "title": "可能進行的須予披露交易 - 有關建議分拆CLUBMED LIFESTYLE並於香港聯交所主板獨立上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0828/2026082804231_c.pdf"
+        },
+        {
+          "date": "2026-06-26",
+          "title": "建議分拆復星安特金並於香港聯交所主板獨立上市",
+          "docUrl": "/listedco/listconews/sehk/2026/0626/2026062601696_c.pdf"
+        },
+        {
+          "date": "2026-03-30",
+          "title": "進展公告 - 擬通過中國商業不動產證券投資基金在上海證券交易所分拆並獨立上市之三亞亞特蘭蒂斯項目",
+          "docUrl": "/listedco/listconews/sehk/2026/0330/2026033001895_c.pdf"
+        },
+        {
+          "date": "2026-03-26",
+          "title": "擬通過中國商業不動產證券投資基金在上海證券交易所分拆並獨立上市之三亞亞特蘭蒂斯項目",
+          "docUrl": "/listedco/listconews/sehk/2026/0326/2026032601745_c.pdf"
+        }
+      ],
+      "spinTarget": "復星安特金",
+      "spinType": {
+        "code": "reit_sh",
+        "exchange_zh": "上交所",
+        "exchange_en": "SSE",
+        "label_zh": "REIT·上交所",
+        "label_en": "REIT·SSE",
+        "is_reit": true
+      },
+      "summary": "分拆标的：復星安特金。共 5 条相关公告（2026-03-26 ~ 2026-12-31）",
+      "_status": "progress",
+      "marketCap": null,
+      "parentMarketCap": 45.4,
+      "lastUpdated": "2026-12-31T20:36:13Z",
+      "greenblattNote": {
+        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
+        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
+      }
+    },
     {
       "stockCode": "03347",
       "stockName": "泰格醫藥",
@@ -43,8 +96,8 @@
       "parentMarketCap": 35.0,
       "pricePerf": {
         "priceAtAnnouncement": 38.84,
-        "priceNow": 31.48,
-        "changePct": -18.9,
+        "priceNow": 30.9,
+        "changePct": -20.4,
         "firstAnnouncementDate": "2026-11-09",
         "currency": "HKD",
         "updatedAt": "2026-12-31"
@@ -365,8 +418,8 @@
       "parentMarketCap": 2135.0,
       "pricePerf": {
         "priceAtAnnouncement": 130.054,
-        "priceNow": 81.4,
-        "changePct": -37.4,
+        "priceNow": 81.6,
+        "changePct": -37.3,
         "firstAnnouncementDate": "2026-04-27",
         "currency": "HKD",
         "updatedAt": "2026-12-31"
@@ -405,8 +458,8 @@
       "parentMarketCap": 20.6,
       "pricePerf": {
         "priceAtAnnouncement": 3.99,
-        "priceNow": 3.57,
-        "changePct": -10.5,
+        "priceNow": 3.54,
+        "changePct": -11.3,
         "firstAnnouncementDate": "2026-11-09",
         "currency": "HKD",
         "updatedAt": "2026-12-31"
@@ -455,8 +508,8 @@
       "parentMarketCap": 12.1,
       "pricePerf": {
         "priceAtAnnouncement": 2.22,
-        "priceNow": 1.23,
-        "changePct": -44.6,
+        "priceNow": 1.225,
+        "changePct": -44.8,
         "firstAnnouncementDate": "2026-03-09",
         "currency": "HKD",
         "updatedAt": "2026-12-31"
@@ -595,8 +648,8 @@
       "parentMarketCap": 8.5,
       "pricePerf": {
         "priceAtAnnouncement": 0.785,
-        "priceNow": 0.76,
-        "changePct": -3.2,
+        "priceNow": 0.765,
+        "changePct": -2.5,
         "firstAnnouncementDate": "2026-09-27",
         "currency": "HKD",
         "updatedAt": "2026-12-31"
@@ -746,59 +799,12 @@
       "parentMarketCap": 111.5,
       "pricePerf": {
         "priceAtAnnouncement": 31.46,
-        "priceNow": 38.42,
-        "changePct": 22.1,
+        "priceNow": 37.54,
+        "changePct": 19.3,
         "firstAnnouncementDate": "2026-09-04",
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "greenblattNote": {
-        "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
-        "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
-      }
-    },
-    {
-      "stockCode": "00656",
-      "stockName": "復星國際",
-      "ticker": "00656.HK",
-      "lastPrice": 4.435,
-      "latestDate": "2026-08-28",
-      "firstDate": "2026-03-26",
-      "announcements": [
-        {
-          "date": "2026-08-28",
-          "title": "可能進行的須予披露交易 - 有關建議分拆CLUBMED LIFESTYLE並於香港聯交所主板獨立上市",
-          "docUrl": "/listedco/listconews/sehk/2026/0828/2026082804231_c.pdf"
-        },
-        {
-          "date": "2026-06-26",
-          "title": "建議分拆復星安特金並於香港聯交所主板獨立上市",
-          "docUrl": "/listedco/listconews/sehk/2026/0626/2026062601696_c.pdf"
-        },
-        {
-          "date": "2026-03-30",
-          "title": "進展公告 - 擬通過中國商業不動產證券投資基金在上海證券交易所分拆並獨立上市之三亞亞特蘭蒂斯項目",
-          "docUrl": "/listedco/listconews/sehk/2026/0330/2026033001895_c.pdf"
-        },
-        {
-          "date": "2026-03-26",
-          "title": "擬通過中國商業不動產證券投資基金在上海證券交易所分拆並獨立上市之三亞亞特蘭蒂斯項目",
-          "docUrl": "/listedco/listconews/sehk/2026/0326/2026032601745_c.pdf"
-        }
-      ],
-      "spinTarget": "復星安特金",
-      "spinType": {
-        "code": "reit_sh",
-        "exchange_zh": "上交所",
-        "exchange_en": "SSE",
-        "label_zh": "REIT·上交所",
-        "label_en": "REIT·SSE",
-        "is_reit": true
-      },
-      "summary": "分拆标的：復星安特金。共 4 条相关公告（2026-03-26 ~ 2026-08-28）",
-      "_status": "proposed",
-      "marketCap": null,
-      "parentMarketCap": 45.4,
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
         "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
@@ -833,8 +839,8 @@
       "parentMarketCap": 55.3,
       "pricePerf": {
         "priceAtAnnouncement": 16.07,
-        "priceNow": 17.85,
-        "changePct": 11.1,
+        "priceNow": 17.7,
+        "changePct": 10.1,
         "firstAnnouncementDate": "2026-08-24",
         "currency": "HKD",
         "updatedAt": "2026-12-31"
@@ -940,8 +946,8 @@
       "parentMarketCap": 153.0,
       "pricePerf": {
         "priceAtAnnouncement": 12.771,
-        "priceNow": 12.3,
-        "changePct": -3.7,
+        "priceNow": 12.06,
+        "changePct": -5.6,
         "firstAnnouncementDate": "2026-02-13",
         "currency": "HKD",
         "updatedAt": "2026-12-31"
@@ -980,8 +986,8 @@
       "parentMarketCap": 2.3,
       "pricePerf": {
         "priceAtAnnouncement": 0.83,
-        "priceNow": 0.76,
-        "changePct": -8.4,
+        "priceNow": 0.66,
+        "changePct": -20.5,
         "firstAnnouncementDate": "2026-06-30",
         "currency": "HKD",
         "updatedAt": "2026-12-31"
@@ -1142,8 +1148,8 @@
       "parentMarketCap": 55.0,
       "pricePerf": {
         "priceAtAnnouncement": 19.704,
-        "priceNow": 15.8,
-        "changePct": -19.8,
+        "priceNow": 15.7,
+        "changePct": -20.3,
         "firstAnnouncementDate": "2026-01-22",
         "currency": "HKD",
         "updatedAt": "2026-12-31"
@@ -1187,8 +1193,8 @@
       "parentMarketCap": 245.3,
       "pricePerf": {
         "priceAtAnnouncement": 29.816,
-        "priceNow": 26.54,
-        "changePct": -11.0,
+        "priceNow": 26.76,
+        "changePct": -10.2,
         "firstAnnouncementDate": "2026-04-28",
         "currency": "HKD",
         "updatedAt": "2026-12-31"
@@ -1227,8 +1233,8 @@
       "parentMarketCap": 1.7,
       "pricePerf": {
         "priceAtAnnouncement": 2.778,
-        "priceNow": 1.395,
-        "changePct": -49.8,
+        "priceNow": 1.35,
+        "changePct": -51.4,
         "firstAnnouncementDate": "2026-05-14",
         "currency": "HKD",
         "updatedAt": "2026-12-31"
@@ -1271,8 +1277,8 @@
           "spinoffName": "紫金黃金國際",
           "spinoffDate": "2025-09-30",
           "spinoffPriceAtListing": 118.055,
-          "spinoffPriceNow": 111.7,
-          "spinoffChangePct": -5.4,
+          "spinoffPriceNow": 110.4,
+          "spinoffChangePct": -6.5,
           "currency": "HKD",
           "confidence": 100,
           "autoMatched": false,
@@ -1282,15 +1288,15 @@
       ],
       "pricePerf": {
         "priceAtAnnouncement": 36.135,
-        "priceNow": 26.46,
-        "changePct": -26.8,
+        "priceNow": 24.76,
+        "changePct": -31.5,
         "firstAnnouncementDate": "2026-04-07",
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
       "greenblattNote": {
-        "zh": "分拆标的市值约为母公司的45.0%，机构强制抛售的特征不算典型，上市后表现为-5.4%，暂未看到明显的格林布拉特式错杀信号。",
-        "en": "At roughly 45.0% of parent market cap, this doesn't strongly fit Greenblatt's 'unwanted small spinoff' profile. Post-listing performance is -5.4%, with no clear sign of the classic forced-selling mispricing yet."
+        "zh": "分拆标的市值约为母公司的45.0%，机构强制抛售的特征不算典型，上市后表现为-6.5%，暂未看到明显的格林布拉特式错杀信号。",
+        "en": "At roughly 45.0% of parent market cap, this doesn't strongly fit Greenblatt's 'unwanted small spinoff' profile. Post-listing performance is -6.5%, with no clear sign of the classic forced-selling mispricing yet."
       }
     },
     {
@@ -1384,8 +1390,8 @@
       "parentMarketCap": 43.4,
       "pricePerf": {
         "priceAtAnnouncement": 23.927,
-        "priceNow": 13.1,
-        "changePct": -45.3,
+        "priceNow": 12.81,
+        "changePct": -46.5,
         "firstAnnouncementDate": "2026-03-30",
         "currency": "HKD",
         "updatedAt": "2026-12-31"
@@ -1456,8 +1462,8 @@
       "parentMarketCap": 10.4,
       "pricePerf": {
         "priceAtAnnouncement": 8.08,
-        "priceNow": 7.65,
-        "changePct": -5.3,
+        "priceNow": 7.45,
+        "changePct": -7.8,
         "firstAnnouncementDate": "2026-02-25",
         "currency": "HKD",
         "updatedAt": "2026-12-31"
@@ -1577,8 +1583,8 @@
       "parentMarketCap": 12.2,
       "pricePerf": {
         "priceAtAnnouncement": 23.645,
-        "priceNow": 9.39,
-        "changePct": -60.3,
+        "priceNow": 9.24,
+        "changePct": -60.9,
         "firstAnnouncementDate": "2026-01-27",
         "currency": "HKD",
         "updatedAt": "2026-12-31"
@@ -1622,8 +1628,8 @@
       "parentMarketCap": 91.9,
       "pricePerf": {
         "priceAtAnnouncement": 66.756,
-        "priceNow": 68.95,
-        "changePct": 3.3,
+        "priceNow": 66.5,
+        "changePct": -0.4,
         "firstAnnouncementDate": "2026-01-05",
         "currency": "HKD",
         "updatedAt": "2026-12-31"
@@ -1662,8 +1668,8 @@
       "parentMarketCap": 21.0,
       "pricePerf": {
         "priceAtAnnouncement": 7.865,
-        "priceNow": 3.545,
-        "changePct": -54.9,
+        "priceNow": 3.43,
+        "changePct": -56.4,
         "firstAnnouncementDate": "2026-01-26",
         "currency": "HKD",
         "updatedAt": "2026-12-31"
@@ -1702,8 +1708,8 @@
       "parentMarketCap": 30.8,
       "pricePerf": {
         "priceAtAnnouncement": 11.897,
-        "priceNow": 9.49,
-        "changePct": -20.2,
+        "priceNow": 9.295,
+        "changePct": -21.9,
         "firstAnnouncementDate": "2026-01-09",
         "currency": "HKD",
         "updatedAt": "2026-12-31"
@@ -1742,8 +1748,8 @@
       "parentMarketCap": 215.8,
       "pricePerf": {
         "priceAtAnnouncement": 143.667,
-        "priceNow": 56.8,
-        "changePct": -60.5,
+        "priceNow": 58.25,
+        "changePct": -59.5,
         "firstAnnouncementDate": "2026-01-02",
         "currency": "HKD",
         "updatedAt": "2026-12-31"
