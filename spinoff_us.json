@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T20:14:12Z",
-  "dateFrom": "20251230",
-  "dateTo": "20261230",
+  "updatedAt": "2026-12-31T05:05:49Z",
+  "dateFrom": "20251231",
+  "dateTo": "20261231",
   "count": 76,
   "companies": [
     {
@@ -455,11 +455,6 @@
           "date": "2026-03-25",
           "title": "重大协议签订、交割完成（2026-03-25）",
           "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2025-12-30",
-          "title": "重大协议签订、投资者关系公告（2025-12-30）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1771706&type=8-K&dateb=&owner=include&count=40"
         }
       ],
       "status": "in_progress",
@@ -468,6 +463,7 @@
       "aiSummary": "维雷奥增长推进分拆，子公司将独立运营，预计近期完成 SEC 分拆申报文件提交。",
       "parentMarketCap": 7.0,
       "nameCN": "维雷奥增长公司",
+      "lastUpdated": "2026-12-31T05:06:50Z",
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无独立市值和上市后价格数据，暂不构成可判断的格林布拉特信号。",
         "en": "The spinoff is still in progress — no independent market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals."
@@ -3663,11 +3659,6 @@
           "date": "2026-01-26",
           "title": "业绩公布、投资者关系公告（2026-01-26）",
           "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1680247&type=8-K&dateb=&owner=include&count=40"
-        },
-        {
-          "date": "2025-12-30",
-          "title": "重大协议签订（2025-12-30）",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1680247&type=8-K&dateb=&owner=include&count=40"
         }
       ],
       "status": "in_progress",
@@ -3676,6 +3667,7 @@
       "aiSummary": "ProPetro 推进纯分拆，子公司聚焦石油天然气服务，预计 2026 年 5 月完成。",
       "parentMarketCap": 13.3,
       "nameCN": "ProPetro控股",
+      "lastUpdated": "2026-12-31T05:06:50Z",
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无独立市值和上市后价格数据，暂不构成可判断的格林布拉特信号。",
         "en": "The spinoff is still in progress — no independent market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals."
