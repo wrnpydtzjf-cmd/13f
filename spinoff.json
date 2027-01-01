@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T20:34:05Z",
-  "dateFrom": "20251231",
-  "dateTo": "20261231",
+  "updatedAt": "2027-01-01T05:23:37Z",
+  "dateFrom": "20260101",
+  "dateTo": "20270101",
   "count": 40,
   "companies": [
     {
@@ -51,7 +51,6 @@
       "_status": "progress",
       "marketCap": null,
       "parentMarketCap": 45.4,
-      "lastUpdated": "2026-12-31T20:36:13Z",
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
         "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
@@ -96,11 +95,11 @@
       "parentMarketCap": 35.0,
       "pricePerf": {
         "priceAtAnnouncement": 38.84,
-        "priceNow": 30.9,
-        "changePct": -20.4,
+        "priceNow": 31.46,
+        "changePct": -19.0,
         "firstAnnouncementDate": "2026-11-09",
         "currency": "HKD",
-        "updatedAt": "2026-12-31"
+        "updatedAt": "2027-01-01"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -276,7 +275,7 @@
         "changePct": -24.9,
         "firstAnnouncementDate": "2026-07-17",
         "currency": "HKD",
-        "updatedAt": "2026-12-31"
+        "updatedAt": "2027-01-01"
       },
       "greenblattNote": {
         "zh": "数据尚不足以判断是否符合格林布拉特分拆筛选特征，建议关注后续市值和价格数据。",
@@ -418,11 +417,11 @@
       "parentMarketCap": 2135.0,
       "pricePerf": {
         "priceAtAnnouncement": 130.054,
-        "priceNow": 81.6,
-        "changePct": -37.3,
+        "priceNow": 81.05,
+        "changePct": -37.7,
         "firstAnnouncementDate": "2026-04-27",
         "currency": "HKD",
-        "updatedAt": "2026-12-31"
+        "updatedAt": "2027-01-01"
       },
       "greenblattNote": {
         "zh": "母公司市值约2135亿美元，规模较大，若分拆标的相对较小，未来上市后更可能出现格林布拉特所说的指数基金/机构被动卖压，值得持续关注上市后的价格走势。",
@@ -458,11 +457,11 @@
       "parentMarketCap": 20.6,
       "pricePerf": {
         "priceAtAnnouncement": 3.99,
-        "priceNow": 3.54,
-        "changePct": -11.3,
+        "priceNow": 3.575,
+        "changePct": -10.4,
         "firstAnnouncementDate": "2026-11-09",
         "currency": "HKD",
-        "updatedAt": "2026-12-31"
+        "updatedAt": "2027-01-01"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -508,11 +507,11 @@
       "parentMarketCap": 12.1,
       "pricePerf": {
         "priceAtAnnouncement": 2.22,
-        "priceNow": 1.225,
-        "changePct": -44.8,
+        "priceNow": 1.23,
+        "changePct": -44.6,
         "firstAnnouncementDate": "2026-03-09",
         "currency": "HKD",
-        "updatedAt": "2026-12-31"
+        "updatedAt": "2027-01-01"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -648,11 +647,11 @@
       "parentMarketCap": 8.5,
       "pricePerf": {
         "priceAtAnnouncement": 0.785,
-        "priceNow": 0.765,
-        "changePct": -2.5,
+        "priceNow": 0.755,
+        "changePct": -3.8,
         "firstAnnouncementDate": "2026-09-27",
         "currency": "HKD",
-        "updatedAt": "2026-12-31"
+        "updatedAt": "2027-01-01"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -799,11 +798,11 @@
       "parentMarketCap": 111.5,
       "pricePerf": {
         "priceAtAnnouncement": 31.46,
-        "priceNow": 37.54,
-        "changePct": 19.3,
+        "priceNow": 38.28,
+        "changePct": 21.7,
         "firstAnnouncementDate": "2026-09-04",
         "currency": "HKD",
-        "updatedAt": "2026-12-31"
+        "updatedAt": "2027-01-01"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -839,11 +838,11 @@
       "parentMarketCap": 55.3,
       "pricePerf": {
         "priceAtAnnouncement": 16.07,
-        "priceNow": 17.7,
-        "changePct": 10.1,
+        "priceNow": 17.75,
+        "changePct": 10.5,
         "firstAnnouncementDate": "2026-08-24",
         "currency": "HKD",
-        "updatedAt": "2026-12-31"
+        "updatedAt": "2027-01-01"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -946,11 +945,11 @@
       "parentMarketCap": 153.0,
       "pricePerf": {
         "priceAtAnnouncement": 12.771,
-        "priceNow": 12.06,
-        "changePct": -5.6,
+        "priceNow": 12.24,
+        "changePct": -4.2,
         "firstAnnouncementDate": "2026-02-13",
         "currency": "HKD",
-        "updatedAt": "2026-12-31"
+        "updatedAt": "2027-01-01"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -986,11 +985,11 @@
       "parentMarketCap": 2.3,
       "pricePerf": {
         "priceAtAnnouncement": 0.83,
-        "priceNow": 0.66,
-        "changePct": -20.5,
+        "priceNow": 0.725,
+        "changePct": -12.7,
         "firstAnnouncementDate": "2026-06-30",
         "currency": "HKD",
-        "updatedAt": "2026-12-31"
+        "updatedAt": "2027-01-01"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -1148,11 +1147,11 @@
       "parentMarketCap": 55.0,
       "pricePerf": {
         "priceAtAnnouncement": 19.704,
-        "priceNow": 15.7,
-        "changePct": -20.3,
+        "priceNow": 15.77,
+        "changePct": -20.0,
         "firstAnnouncementDate": "2026-01-22",
         "currency": "HKD",
-        "updatedAt": "2026-12-31"
+        "updatedAt": "2027-01-01"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -1193,11 +1192,11 @@
       "parentMarketCap": 245.3,
       "pricePerf": {
         "priceAtAnnouncement": 29.816,
-        "priceNow": 26.76,
-        "changePct": -10.2,
+        "priceNow": 26.46,
+        "changePct": -11.3,
         "firstAnnouncementDate": "2026-04-28",
         "currency": "HKD",
-        "updatedAt": "2026-12-31"
+        "updatedAt": "2027-01-01"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -1233,11 +1232,11 @@
       "parentMarketCap": 1.7,
       "pricePerf": {
         "priceAtAnnouncement": 2.778,
-        "priceNow": 1.35,
-        "changePct": -51.4,
+        "priceNow": 1.395,
+        "changePct": -49.8,
         "firstAnnouncementDate": "2026-05-14",
         "currency": "HKD",
-        "updatedAt": "2026-12-31"
+        "updatedAt": "2027-01-01"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -1277,26 +1276,26 @@
           "spinoffName": "紫金黃金國際",
           "spinoffDate": "2025-09-30",
           "spinoffPriceAtListing": 118.055,
-          "spinoffPriceNow": 110.4,
-          "spinoffChangePct": -6.5,
+          "spinoffPriceNow": 111.2,
+          "spinoffChangePct": -5.8,
           "currency": "HKD",
           "confidence": 100,
           "autoMatched": false,
           "source": "known_db",
-          "updatedAt": "2026-12-31"
+          "updatedAt": "2027-01-01"
         }
       ],
       "pricePerf": {
         "priceAtAnnouncement": 36.135,
-        "priceNow": 24.76,
-        "changePct": -31.5,
+        "priceNow": 26.38,
+        "changePct": -27.0,
         "firstAnnouncementDate": "2026-04-07",
         "currency": "HKD",
-        "updatedAt": "2026-12-31"
+        "updatedAt": "2027-01-01"
       },
       "greenblattNote": {
-        "zh": "分拆标的市值约为母公司的45.0%，机构强制抛售的特征不算典型，上市后表现为-6.5%，暂未看到明显的格林布拉特式错杀信号。",
-        "en": "At roughly 45.0% of parent market cap, this doesn't strongly fit Greenblatt's 'unwanted small spinoff' profile. Post-listing performance is -6.5%, with no clear sign of the classic forced-selling mispricing yet."
+        "zh": "分拆标的市值约为母公司的45.0%，机构强制抛售的特征不算典型，上市后表现为-5.8%，暂未看到明显的格林布拉特式错杀信号。",
+        "en": "At roughly 45.0% of parent market cap, this doesn't strongly fit Greenblatt's 'unwanted small spinoff' profile. Post-listing performance is -5.8%, with no clear sign of the classic forced-selling mispricing yet."
       }
     },
     {
@@ -1305,7 +1304,7 @@
       "ticker": "00842.HK",
       "lastPrice": 0.66,
       "latestDate": "2026-04-01",
-      "firstDate": "2025-12-31",
+      "firstDate": "2026-01-13",
       "announcements": [
         {
           "date": "2026-04-01",
@@ -1336,26 +1335,22 @@
           "date": "2026-01-13",
           "title": "有關建議分拆及建議分派之最新消息",
           "docUrl": "/listedco/listconews/sehk/2026/0113/2026011301400_c.pdf"
-        },
-        {
-          "date": "2025-12-31",
-          "title": "有關分拆公司的建議分拆及在美國單獨上市之最新消息",
-          "docUrl": "/listedco/listconews/sehk/2025/1231/2025123100006_c.pdf"
         }
       ],
-      "spinTarget": "公司的建議分拆及",
+      "spinTarget": "",
       "spinType": {
-        "code": "ipo_other",
-        "exchange_zh": "待定",
-        "exchange_en": "TBD",
-        "label_zh": "分拆·独立上市",
-        "label_en": "Spinoff·IPO",
+        "code": "split_direct",
+        "exchange_zh": "直接分拆",
+        "exchange_en": "Direct Split",
+        "label_zh": "直接分拆",
+        "label_en": "Direct Spinoff",
         "is_reit": false
       },
-      "summary": "分拆标的：公司的建議分拆及。共 7 条相关公告（2025-12-31 ~ 2026-04-01）",
+      "summary": "共 6 条相关公告（2026-01-13 ~ 2026-04-01）",
       "_status": "proposed",
       "marketCap": null,
       "parentMarketCap": 1.2,
+      "lastUpdated": "2027-01-01T05:25:54Z",
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
         "en": "The spinoff is still in progress — no market-cap or post-listing price data yet, so it's too early to apply Greenblatt's screening signals. Best to revisit once the listing completes."
@@ -1390,11 +1385,11 @@
       "parentMarketCap": 43.4,
       "pricePerf": {
         "priceAtAnnouncement": 23.927,
-        "priceNow": 12.81,
-        "changePct": -46.5,
+        "priceNow": 13.02,
+        "changePct": -45.6,
         "firstAnnouncementDate": "2026-03-30",
         "currency": "HKD",
-        "updatedAt": "2026-12-31"
+        "updatedAt": "2027-01-01"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -1462,11 +1457,11 @@
       "parentMarketCap": 10.4,
       "pricePerf": {
         "priceAtAnnouncement": 8.08,
-        "priceNow": 7.45,
-        "changePct": -7.8,
+        "priceNow": 7.65,
+        "changePct": -5.3,
         "firstAnnouncementDate": "2026-02-25",
         "currency": "HKD",
-        "updatedAt": "2026-12-31"
+        "updatedAt": "2027-01-01"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -1545,7 +1540,7 @@
           "confidence": 100,
           "autoMatched": false,
           "source": "known_db",
-          "updatedAt": "2026-12-31",
+          "updatedAt": "2027-01-01",
           "note": "介紹上市，無發行價"
         }
       ],
@@ -1583,11 +1578,11 @@
       "parentMarketCap": 12.2,
       "pricePerf": {
         "priceAtAnnouncement": 23.645,
-        "priceNow": 9.24,
-        "changePct": -60.9,
+        "priceNow": 9.375,
+        "changePct": -60.4,
         "firstAnnouncementDate": "2026-01-27",
         "currency": "HKD",
-        "updatedAt": "2026-12-31"
+        "updatedAt": "2027-01-01"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -1628,11 +1623,11 @@
       "parentMarketCap": 91.9,
       "pricePerf": {
         "priceAtAnnouncement": 66.756,
-        "priceNow": 66.5,
-        "changePct": -0.4,
+        "priceNow": 68.9,
+        "changePct": 3.2,
         "firstAnnouncementDate": "2026-01-05",
         "currency": "HKD",
-        "updatedAt": "2026-12-31"
+        "updatedAt": "2027-01-01"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -1668,11 +1663,11 @@
       "parentMarketCap": 21.0,
       "pricePerf": {
         "priceAtAnnouncement": 7.865,
-        "priceNow": 3.43,
-        "changePct": -56.4,
+        "priceNow": 3.525,
+        "changePct": -55.2,
         "firstAnnouncementDate": "2026-01-26",
         "currency": "HKD",
-        "updatedAt": "2026-12-31"
+        "updatedAt": "2027-01-01"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -1708,11 +1703,11 @@
       "parentMarketCap": 30.8,
       "pricePerf": {
         "priceAtAnnouncement": 11.897,
-        "priceNow": 9.295,
-        "changePct": -21.9,
+        "priceNow": 9.43,
+        "changePct": -20.7,
         "firstAnnouncementDate": "2026-01-09",
         "currency": "HKD",
-        "updatedAt": "2026-12-31"
+        "updatedAt": "2027-01-01"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
@@ -1748,11 +1743,11 @@
       "parentMarketCap": 215.8,
       "pricePerf": {
         "priceAtAnnouncement": 143.667,
-        "priceNow": 58.25,
-        "changePct": -59.5,
+        "priceNow": 56.6,
+        "changePct": -60.6,
         "firstAnnouncementDate": "2026-01-02",
         "currency": "HKD",
-        "updatedAt": "2026-12-31"
+        "updatedAt": "2027-01-01"
       },
       "greenblattNote": {
         "zh": "分拆尚在进行中，暂无分拆标的市值和上市后价格数据，暂不构成可判断的格林布拉特信号，建议等待上市后再评估。",
