@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T04:43:48.767509Z",
+  "updated": "2027-01-02T18:50:41.082726Z",
   "quotes": {
     "HCC": {
       "c": 86.34,
@@ -107,6 +107,13 @@
       "exitPrice": 127.4,
       "changePct": -15.8
     },
+    "BRK.B": {
+      "entryQuarter": "2014 Q1",
+      "entryPrice": 131.47,
+      "exitQuarter": "2016 Q3",
+      "exitPrice": 146.28,
+      "changePct": 11.3
+    },
     "CHK": {
       "entryQuarter": "2013 Q2",
       "entryPrice": 20.38,
@@ -120,13 +127,6 @@
       "exitQuarter": "2015 Q1",
       "exitPrice": 37.55,
       "changePct": -21.7
-    },
-    "BRK.B": {
-      "entryQuarter": "2014 Q1",
-      "entryPrice": 131.47,
-      "exitQuarter": "2016 Q3",
-      "exitPrice": 146.28,
-      "changePct": 11.3
     },
     "GOOG": {
       "entryQuarter": "2015 Q4",
